@@ -4918,6 +4918,139 @@
       "check_frequency": "manual",
       "limitations": "Zie het redactioneel dossier.",
       "channels": []
+    },
+    {
+      "source_id": "nieuwsinalphen-nl",
+      "organization_id": "nieuwsinalphen-nl",
+      "name": "Nieuws in Alphen",
+      "website": "https://www.nieuwsinalphen.nl/",
+      "category": "B",
+      "topics": [
+        "Mens"
+      ],
+      "geography": "nl",
+      "source_type": "publication",
+      "reliability_notes": "Per editie gecontroleerde publicatie.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "5.145 pakketten is de capaciteit op basis van vijf per pakket, geen uitgiftecijfer.",
+      "register_ids": [],
+      "channels": [],
+      "enabled": false
+    },
+    {
+      "source_id": "knvvn-nl",
+      "organization_id": "knvvn-nl",
+      "name": "KNVvN",
+      "website": "https://www.knvvn.nl/",
+      "category": "B",
+      "topics": [
+        "Natuur & klimaat"
+      ],
+      "geography": "nl",
+      "source_type": "publication",
+      "reliability_notes": "Per editie gecontroleerde publicatie.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Territoria zijn een maat voor broedactiviteit, geen telling van afzonderlijke dieren.",
+      "register_ids": [],
+      "channels": [],
+      "enabled": false
+    },
+    {
+      "source_id": "forensischinstituut-nl",
+      "organization_id": "forensischinstituut-nl",
+      "name": "Nederlands Forensisch Instituut",
+      "website": "https://www.forensischinstituut.nl/",
+      "category": "A",
+      "topics": [
+        "Wetenschap"
+      ],
+      "geography": "nl",
+      "source_type": "publication",
+      "reliability_notes": "Per editie gecontroleerde publicatie.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Een identificatie of onderzoeksdoorbraak staat los van een veroordeling.",
+      "register_ids": [],
+      "channels": [],
+      "enabled": false
+    },
+    {
+      "source_id": "schaatsen-nl",
+      "organization_id": "schaatsen-nl",
+      "name": "Schaatsen.nl",
+      "website": "https://www.schaatsen.nl/",
+      "category": "B",
+      "topics": [
+        "Sport"
+      ],
+      "geography": "nl",
+      "source_type": "publication",
+      "reliability_notes": "Per editie gecontroleerde publicatie.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Uitslagen gelden voor de World Tour-wedstrijd in Shanghai.",
+      "register_ids": [],
+      "channels": [],
+      "enabled": false
+    },
+    {
+      "source_id": "theglobalfund-org",
+      "organization_id": "theglobalfund-org",
+      "name": "The Global Fund",
+      "website": "https://www.theglobalfund.org/",
+      "category": "A",
+      "topics": [
+        "Gezondheid"
+      ],
+      "geography": "int",
+      "source_type": "publication",
+      "reliability_notes": "Per editie gecontroleerde publicatie.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Een levering is geen bewijs van landelijke beschikbaarheid.",
+      "register_ids": [],
+      "channels": [],
+      "enabled": false
+    },
+    {
+      "source_id": "tidal-com",
+      "organization_id": "tidal-com",
+      "name": "Tidal",
+      "website": "https://tidal.com/",
+      "category": "A",
+      "topics": [
+        "Cultuur"
+      ],
+      "geography": "int",
+      "source_type": "publication",
+      "reliability_notes": "Per editie gecontroleerde publicatie.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Aankondiging van toekomstig beleid. De detectiecijfers komen van Tidal zelf.",
+      "register_ids": [],
+      "channels": [],
+      "enabled": false
+    },
+    {
+      "source_id": "reuters-com",
+      "organization_id": "reuters-com",
+      "name": "Reuters",
+      "website": "https://www.reuters.com/",
+      "category": "B",
+      "topics": [
+        "Actualiteit"
+      ],
+      "geography": "int",
+      "source_type": "publication",
+      "reliability_notes": "Per editie gecontroleerde publicatie.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "De precieze regels moeten worden uitgewerkt.",
+      "register_ids": [],
+      "channels": [],
+      "enabled": false
     }
   ]
 }
