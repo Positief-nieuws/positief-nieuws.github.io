@@ -16,7 +16,7 @@ class WinterSeasonTests(unittest.TestCase):
         season = (ROOT / "winter-season.css").read_text(encoding="utf-8")
         self.assertIn("html body.pn-home,", season)
         self.assertIn("html body:not(.pn-home) {", season)
-        self.assertIn("@media (min-width: 1400px)", season)
+        self.assertIn("@media (min-width: 1240px)", season)
         self.assertIn("background-repeat: repeat-y", season)
         self.assertEqual(season.count("data:image/svg+xml,"), 2)
         self.assertIn("pointer-events: none", season)
