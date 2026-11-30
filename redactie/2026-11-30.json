@@ -1,0 +1,613 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-11-30",
+  "news_sha256": "500f9ecd1f60604fd0a0a87ffd2cd46d9f283d84117bbbbe4793cf51871dcb39",
+  "approved": true,
+  "approved_by": "Tom de Haas",
+  "variation_exception_reason": "",
+  "articles": {
+    "nl:schiphol-zonnepark": {
+      "source_id": "nos",
+      "organization_id": "nos",
+      "article_url": "https://nos.nl/artikel/2641201-zonnepark-bij-schiphol-dat-piloten-verblindde-weer-in-gebruik-met-reflectiearme-panelen",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "checked_on": "2026-11-30",
+      "dates_checked": true,
+      "new_development": "De heropening met 228.696 reflectiearme panelen volgt op tests in de zomer.",
+      "older_exception_reason": "",
+      "topic_id": "schiphol-zonnepark",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://nos.nl/artikel/2641201-zonnepark-bij-schiphol-dat-piloten-verblindde-weer-in-gebruik-met-reflectiearme-panelen",
+        "claim": "Een van de grootste zonneparken van Nederland is weer volledig in bedrijf. Bij Schiphol zijn 228.696 panelen vervangen door reflectiearme exemplaren. Het park kan volgens de eigenaar op jaarbasis ongeveer evenveel stroom leveren als 40.000 huishoudens gebruiken.",
+        "support": "De heropening met 228.696 reflectiearme panelen volgt op tests in de zomer.",
+        "limitations": "De jaaropbrengst voor 40.000 huishoudens is een raming van de eigenaar.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, titel en onderwerp.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De heropening met 228.696 reflectiearme panelen volgt op tests in de zomer.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:sintvoorieder1": {
+      "source_id": "nieuwsinalphen-nl",
+      "organization_id": "nieuwsinalphen-nl",
+      "article_url": "https://www.nieuwsinalphen.nl/regio-nieuws/params/post/5355291/sintvoorieder1-haalt-duizenden-cadeaus-op-maar-groeiende-hulpvraag-blijft-z",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "checked_on": "2026-11-30",
+      "dates_checked": true,
+      "new_development": "Studio Alphen rapporteert de definitieve eindstand van 25.728 cadeaus na 1.262 extra bijdragen.",
+      "older_exception_reason": "",
+      "topic_id": "sintvoorieder1",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.nieuwsinalphen.nl/regio-nieuws/params/post/5355291/sintvoorieder1-haalt-duizenden-cadeaus-op-maar-groeiende-hulpvraag-blijft-z",
+        "claim": "De actie Sintvoorieder1 heeft in de regio rond Alphen aan den Rijn 25.728 cadeaus opgehaald. Daarmee kunnen vrijwilligers volgens de organisatie 5.145 pakketten van vijf cadeaus samenstellen voor kinderen bij wie thuis weinig geld is voor pakjesavond.",
+        "support": "Studio Alphen rapporteert de definitieve eindstand van 25.728 cadeaus na 1.262 extra bijdragen.",
+        "limitations": "5.145 pakketten is de capaciteit op basis van vijf per pakket, geen uitgiftecijfer.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "https://www.pexels.com/photo/close-up-photo-of-a-christmas-gift-5802155/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, titel en onderwerp.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Studio Alphen rapporteert de definitieve eindstand van 25.728 cadeaus na 1.262 extra bijdragen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:broedvogels-onlanden": {
+      "source_id": "knvvn-nl",
+      "organization_id": "knvvn-nl",
+      "article_url": "https://www.knvvn.nl/broedvogels-floreren-in-de-onlanden-we-mogen-in-het-noorden-erg-blij-zijn-met-dit-natuurgebied/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-11-29",
+      "event_date": "2026-11-29",
+      "checked_on": "2026-11-30",
+      "dates_checked": true,
+      "new_development": "De publicatie meldt 12.151 territoria tegen ongeveer 11.400 bij de vorige telling.",
+      "older_exception_reason": "",
+      "topic_id": "broedvogels-onlanden",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.knvvn.nl/broedvogels-floreren-in-de-onlanden-we-mogen-in-het-noorden-erg-blij-zijn-met-dit-natuurgebied/",
+        "claim": "In het natuurgebied De Onlanden zijn dit jaar minstens 12.151 broedvogelterritoria geteld. Zes jaar geleden waren dat er circa 11.400.",
+        "support": "De publicatie meldt 12.151 territoria tegen ongeveer 11.400 bij de vorige telling.",
+        "limitations": "Territoria zijn een maat voor broedactiviteit, geen telling van afzonderlijke dieren.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "https://pixabay.com/photos/black-tailed-godwit-icelandic-4173271/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, titel en onderwerp.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De publicatie meldt 12.151 territoria tegen ongeveer 11.400 bij de vorige telling.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:dna-oude-zedenzaken": {
+      "source_id": "forensischinstituut-nl",
+      "organization_id": "forensischinstituut-nl",
+      "article_url": "https://www.forensischinstituut.nl/nieuws/doorbraken-vijf-onopgeloste-zedenzaken-door-nieuw-verwantschapsonderzoek-nfi",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-11-26",
+      "event_date": "2026-11-26",
+      "checked_on": "2026-11-30",
+      "dates_checked": true,
+      "new_development": "Het NFI maakte vijf doorbraken met nieuw verwantschapsonderzoek bekend.",
+      "older_exception_reason": "",
+      "topic_id": "dna-oude-zedenzaken",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.forensischinstituut.nl/nieuws/doorbraken-vijf-onopgeloste-zedenzaken-door-nieuw-verwantschapsonderzoek-nfi",
+        "claim": "De politie en het Nederlands Forensisch Instituut melden doorbraken in vijf zedenzaken die lang onopgelost waren. De oudste zaak dateert uit 1993.",
+        "support": "Het NFI maakte vijf doorbraken met nieuw verwantschapsonderzoek bekend.",
+        "limitations": "Een identificatie of onderzoeksdoorbraak staat los van een veroordeling.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "https://pixabay.com/photos/lab-experiment-test-chemistry-3498584/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, titel en onderwerp.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Het NFI maakte vijf doorbraken met nieuw verwantschapsonderzoek bekend.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:begaafd-talent-onderwijs": {
+      "source_id": "radboud-universiteit",
+      "organization_id": "radboud-universiteit",
+      "article_url": "https://www.ru.nl/onderzoek/onderzoeksnieuws/nieuw-onderwijsprogramma-voor-vaak-vergeten-groep-begaafde-kinderen",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-11-23",
+      "event_date": "2026-11-23",
+      "checked_on": "2026-11-30",
+      "dates_checked": true,
+      "new_development": "Radboud beschrijft selectie met een niet-talige test, interviews en individuele routekaarten.",
+      "older_exception_reason": "",
+      "topic_id": "begaafd-talent-onderwijs",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.ru.nl/onderzoek/onderzoeksnieuws/nieuw-onderwijsprogramma-voor-vaak-vergeten-groep-begaafde-kinderen",
+        "claim": "Begaafde leerlingen uit gezinnen met minder sociaaleconomische kansen worden volgens Radboud-onderzoeker Lineke van Tricht minder snel als zodanig herkend. Voor haar promotie ontwikkelde ze een onderwijsprogramma voor deze groep.",
+        "support": "Radboud beschrijft selectie met een niet-talige test, interviews en individuele routekaarten.",
+        "limitations": "Het onderzoek bewijst geen algemene stijging van schoolprestaties.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "https://pixabay.com/photos/teacher-learning-school-teaching-4784916/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, titel en onderwerp.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Radboud beschrijft selectie met een niet-talige test, interviews en individuele routekaarten.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:shorttrack-shanghai": {
+      "source_id": "schaatsen-nl",
+      "organization_id": "schaatsen-nl",
+      "article_url": "https://www.schaatsen.nl/nieuws/xandra-velzeboer-perfectioneert-haar-shorttrackintu%C3%AFtie/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-11-29",
+      "event_date": "2026-11-29",
+      "checked_on": "2026-11-30",
+      "dates_checked": true,
+      "new_development": "De ISU bevestigt goud op de mannenaflossing over 5.000 meter en op de 500 meter voor Velzeboer.",
+      "older_exception_reason": "",
+      "topic_id": "shorttrack-shanghai",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://isu-skating.com/en/news/dutch-dominance-and-a-head-to-head-crystal-globe-battle-headline-shanghai/",
+        "claim": "De Nederlandse mannen wonnen in Shanghai voor het eerst dit World Tour-seizoen goud op de aflossing. Op dezelfde slotdag pakte Xandra Velzeboer goud op de 500 meter.",
+        "support": "De ISU bevestigt goud op de mannenaflossing over 5.000 meter en op de 500 meter voor Velzeboer.",
+        "limitations": "Uitslagen gelden voor de World Tour-wedstrijd in Shanghai.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "https://commons.wikimedia.org/wiki/File:Lillehammer_2016_-_Short_track_1000m_-_Men_Finals_-_Stijn_Desmet_and_Kazuki_Yoshinaga.JPG"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, titel en onderwerp.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De ISU bevestigt goud op de mannenaflossing over 5.000 meter en op de 500 meter voor Velzeboer.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:mazelensterfte": {
+      "source_id": "who",
+      "organization_id": "who",
+      "article_url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-11-27",
+      "event_date": "2025-12-31",
+      "checked_on": "2026-11-30",
+      "dates_checked": true,
+      "new_development": "WHO schat 72.000 sterfgevallen in 2025, een daling van 91 procent sinds 2000.",
+      "older_exception_reason": "",
+      "topic_id": "mazelensterfte",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+        "claim": "Wereldwijd stierven in 2025 naar schatting 72.000 mensen aan mazelen. Dat is volgens de Wereldgezondheidsorganisatie het laagste aantal ooit gemeld en 91 procent minder dan in 2000.",
+        "support": "WHO schat 72.000 sterfgevallen in 2025, een daling van 91 procent sinds 2000.",
+        "limitations": "Het is een modelschatting. Vaccinatieverschillen blijven bestaan.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "https://pixabay.com/photos/nurse-syringe-doctor-medical-527621/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, titel en onderwerp.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "WHO schat 72.000 sterfgevallen in 2025, een daling van 91 procent sinds 2000.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:hiv-preventie-zambia": {
+      "source_id": "theglobalfund-org",
+      "organization_id": "theglobalfund-org",
+      "article_url": "https://www.theglobalfund.org/en/news/2026/2026-11-25-first-deliveries-generic-lenacapavir-hiv-prevention-arrive/",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-11-25",
+      "event_date": "2026-11-25",
+      "checked_on": "2026-11-30",
+      "dates_checked": true,
+      "new_development": "Het Global Fund meldt de eerste levering van generieke lenacapavir in Zambia.",
+      "older_exception_reason": "",
+      "topic_id": "hiv-preventie-zambia",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.theglobalfund.org/en/news/2026/2026-11-25-first-deliveries-generic-lenacapavir-hiv-prevention-arrive/",
+        "claim": "In Zambia is de eerste levering van een generieke versie van lenacapavir aangekomen. Met het middel kunnen mensen zich met twee injecties per jaar tegen hiv beschermen.",
+        "support": "Het Global Fund meldt de eerste levering van generieke lenacapavir in Zambia.",
+        "limitations": "Een levering is geen bewijs van landelijke beschikbaarheid.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "https://pixabay.com/photos/laboratory-test-cure-vaccine-5722327/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, titel en onderwerp.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Het Global Fund meldt de eerste levering van generieke lenacapavir in Zambia.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:tidal-ai-muziek": {
+      "source_id": "tidal-com",
+      "organization_id": "tidal-com",
+      "article_url": "https://tidal.com/magazine/article/ai-music-is-banned/1-99745",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-11-25",
+      "event_date": "2026-11-25",
+      "checked_on": "2026-11-30",
+      "dates_checked": true,
+      "new_development": "Tidal kondigt de uitsluiting vanaf 9 december aan en geeft cijfers uit eigen detectie.",
+      "older_exception_reason": "",
+      "topic_id": "tidal-ai-muziek",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://tidal.com/magazine/article/ai-music-is-banned/1-99745",
+        "claim": "Muziekdienst Tidal gaat vanaf 9 december volledig door AI gegenereerde nummers weren. Het platform zegt ongeveer 27 miljoen nummers in de huidige catalogus als zodanig te hebben aangemerkt.",
+        "support": "Tidal kondigt de uitsluiting vanaf 9 december aan en geeft cijfers uit eigen detectie.",
+        "limitations": "Aankondiging van toekomstig beleid. De detectiecijfers komen van Tidal zelf.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "https://www.pexels.com/photo/black-wireless-headphones-3394650/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, titel en onderwerp.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Tidal kondigt de uitsluiting vanaf 9 december aan en geeft cijfers uit eigen detectie.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:samenleven-wolven": {
+      "source_id": "mongabay",
+      "organization_id": "mongabay",
+      "article_url": "https://news.mongabay.com/short-article/2026/11/relearning-how-to-live-with-wolves-in-europe/",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-11-26",
+      "event_date": "2026-11-26",
+      "checked_on": "2026-11-30",
+      "dates_checked": true,
+      "new_development": "Mongabay publiceert een gesprek met de onderzoeker over kennisuitwisseling en bescherming van vee.",
+      "older_exception_reason": "",
+      "topic_id": "samenleven-wolven",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://news.mongabay.com/short-article/2026/11/relearning-how-to-live-with-wolves-in-europe/",
+        "claim": "Hoe bescherm je vee als de wolf terugkeert? Mongabay sprak de onderzoeker Emu-Felicitas Ostermann-Miyashita over lessen uit Duitsland en andere Europese gebieden.",
+        "support": "Mongabay publiceert een gesprek met de onderzoeker over kennisuitwisseling en bescherming van vee.",
+        "limitations": "Het gesprek geeft handelingsopties. Het meldt geen nieuwe daling van het aantal aanvallen.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "https://www.pexels.com/photo/close-up-of-a-gray-wolf-in-natural-habitat-28541402/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, titel en onderwerp.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Mongabay publiceert een gesprek met de onderzoeker over kennisuitwisseling en bescherming van vee.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:elektrisch-cement": {
+      "source_id": "nature",
+      "organization_id": "nature",
+      "article_url": "https://www.nature.com/articles/s41586-026-11313-w",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-11-25",
+      "event_date": "2026-11-25",
+      "checked_on": "2026-11-30",
+      "dates_checked": true,
+      "new_development": "De Nature-studie beschrijft een elektrische vloeistofroute en hergebruik van materiaal uit beton.",
+      "older_exception_reason": "",
+      "topic_id": "elektrisch-cement",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.nature.com/articles/s41586-026-11313-w",
+        "claim": "Onderzoekers beschrijven in Nature een elektrische route om het halffabricaat voor cement te maken. In hun proef konden ze ook materiaal uit oud beton gebruiken.",
+        "support": "De Nature-studie beschrijft een elektrische vloeistofroute en hergebruik van materiaal uit beton.",
+        "limitations": "Onderzoeksresultaat. Toepassing op industriële schaal moet nog blijken.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "https://www.pexels.com/photo/close-up-of-cement-being-mixed-with-shovel-39998305/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, titel en onderwerp.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De Nature-studie beschrijft een elektrische vloeistofroute en hergebruik van materiaal uit beton.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:elektrisch-vaartuig": {
+      "source_id": "mit-news",
+      "organization_id": "mit-news",
+      "article_url": "https://news.mit.edu/2026/electric-seaglider-from-mit-alumni-takes-flight-1125",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-11-25",
+      "event_date": "2026-09-30",
+      "checked_on": "2026-11-30",
+      "dates_checked": true,
+      "new_development": "MIT News beschrijft op 25 november de gedemonstreerde overgang tussen drijven, foilen en vliegen. De openbare demonstratie is op 30 september door de fabrikant gedocumenteerd.",
+      "older_exception_reason": "",
+      "topic_id": "elektrisch-vaartuig",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://news.mit.edu/2026/electric-seaglider-from-mit-alumni-takes-flight-1125",
+        "claim": "Een elektrisch prototype van oud-MIT-studenten is bij een demonstratie losgekomen van het water. Het vaartuig kan drijven, op draagvleugels varen en vlak boven het water vliegen.",
+        "support": "MIT beschrijft de overgang van drijven en varen op draagvleugels naar vliegen bij een recente demonstratie.",
+        "limitations": "De openbare demonstratie was op 30 september. De publicatie van MIT is van 25 november. Een proef is nog geen reguliere passagiersdienst.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "https://unsplash.com/es/fotos/una-lancha-rapida-corre-a-traves-del-oceano-brillante-LXdIj0wkAeU"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, titel en onderwerp.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "MIT beschrijft de overgang van drijven en varen op draagvleugels naar vliegen bij een recente demonstratie.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "headlines:0": {
+      "source_id": "apnews-com",
+      "organization_id": "apnews-com",
+      "article_url": "https://apnews.com/article/7402f1781700ef73454a2042c18c89ea",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-11-29",
+      "event_date": "2026-11-29",
+      "checked_on": "2026-11-30",
+      "dates_checked": true,
+      "new_development": "AP meldt dodelijke aanvallen in beide landen op basis van verklaringen van autoriteiten.",
+      "older_exception_reason": "",
+      "topic_id": "oekraïne-rusland-aanvallen",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://apnews.com/article/7402f1781700ef73454a2042c18c89ea",
+        "claim": "Aanvallen in Oekraïne en Rusland hebben opnieuw levens geëist.",
+        "support": "AP meldt dodelijke aanvallen in beide landen op basis van verklaringen van autoriteiten.",
+        "limitations": "De berichtgeving is een momentopname.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, titel en onderwerp.",
+        "new_fact": ""
+      }
+    },
+    "headlines:1": {
+      "source_id": "reuters-com",
+      "organization_id": "reuters-com",
+      "article_url": "https://www.reuters.com/world/swiss-vote-ban-noisy-fireworks-2026-11-29/",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-11-29",
+      "event_date": "2026-11-29",
+      "checked_on": "2026-11-30",
+      "dates_checked": true,
+      "new_development": "De Zwitserse regering bevestigt de stemming over de beperking op vuurwerk. Reuters meldt de acceptatie.",
+      "older_exception_reason": "",
+      "topic_id": "zwitsers-vuurwerkreferendum",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.admin.ch/en/popular-vote-on-29-november-2026",
+        "claim": "Zwitserse kiezers stemden voor beperkingen op knalvuurwerk. De regering en het parlement werken de regels verder uit.",
+        "support": "De Zwitserse regering bevestigt de stemming over de beperking op vuurwerk. Reuters meldt de acceptatie.",
+        "limitations": "De precieze regels moeten worden uitgewerkt.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, titel en onderwerp.",
+        "new_fact": ""
+      }
+    },
+    "headlines:2": {
+      "source_id": "the-guardian",
+      "organization_id": "the-guardian",
+      "article_url": "https://www.theguardian.com/us-news/2026/nov/25/california-flooding-high-tides",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-11-25",
+      "event_date": "2026-11-25",
+      "checked_on": "2026-11-30",
+      "dates_checked": true,
+      "new_development": "The Guardian beschrijft wateroverlast bij bedrijven en op wegen en meldt uitzonderlijk hoge getijden.",
+      "older_exception_reason": "",
+      "topic_id": "californië-hoogwater",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.theguardian.com/us-news/2026/nov/25/california-flooding-high-tides",
+        "claim": "Uitzonderlijk hoogwater heeft aan de kust van Californië wegen en bedrijven onder water gezet.",
+        "support": "The Guardian beschrijft wateroverlast bij bedrijven en op wegen en meldt uitzonderlijk hoge getijden.",
+        "limitations": "De gevolgen verschillen per kustplaats.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, titel en onderwerp.",
+        "new_fact": ""
+      }
+    }
+  }
+}

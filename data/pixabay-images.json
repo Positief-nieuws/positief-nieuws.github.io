@@ -2144,5 +2144,107 @@
     "image_path": "/images/artikelen/2026-11-26/lymfoom-vermoeidheid.jpg",
     "page_url": "https://commons.wikimedia.org/wiki/File:Physiotherapie.jpg",
     "caption": "Fysiotherapie, illustratief beeld · SEppl · publiek domein"
+  },
+  "2026-11-30/schiphol-zonnepark": {
+    "query": "preview:schiphol-zonnepark",
+    "pixabay_id": 2138992,
+    "image_path": "/images/artikelen/2026-11-30/schiphol-zonnepark.jpg",
+    "page_url": "https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/",
+    "photographer": "andreas160578",
+    "tags": "photovoltaic, photovoltaic system, solar system, solar, solar energy, solar cell, power generation, solar panel, energy transition, energy, electricity, solar power, renewable, solar field, solar cells, nature, sun, heaven, voltage, technology, environment, power supply, light, clouds, renewable energy",
+    "width": 4288,
+    "height": 2820
+  },
+  "2026-11-30/sintvoorieder1": {
+    "page_url": "https://www.pexels.com/photo/close-up-photo-of-a-christmas-gift-5802155/",
+    "source": "Pexels",
+    "photographer": "Pexels",
+    "query": "preview:sintvoorieder1",
+    "image_path": "/images/artikelen/2026-11-30/sintvoorieder1.jpg"
+  },
+  "2026-11-30/broedvogels-onlanden": {
+    "query": "preview:broedvogels-onlanden",
+    "pixabay_id": 4173271,
+    "image_path": "/images/artikelen/2026-11-30/broedvogels-onlanden.jpg",
+    "page_url": "https://pixabay.com/photos/black-tailed-godwit-icelandic-4173271/",
+    "photographer": "marliesplatvoet",
+    "tags": "black-tailed godwit, icelandic, red light, meadow bird, birds, waders, nature, animals, bird, pasture, wild, water, flight, godwits, flying, short-tempered, winter, afternoon, golden hour, migrate, migration, herd, swarm",
+    "width": 5472,
+    "height": 3648
+  },
+  "2026-11-30/dna-oude-zedenzaken": {
+    "query": "preview:dna-oude-zedenzaken",
+    "pixabay_id": 3498584,
+    "image_path": "/images/artikelen/2026-11-30/dna-oude-zedenzaken.jpg",
+    "page_url": "https://pixabay.com/photos/lab-experiment-test-chemistry-3498584/",
+    "photographer": "fernandozhiminaicela",
+    "tags": "lab, experiment, test, chemistry, test tubes, laboratory, hands, gloves, surgical gloves, blood samples, lab, lab, lab, lab, lab, chemistry, laboratory, laboratory, laboratory, laboratory",
+    "width": 3872,
+    "height": 2592
+  },
+  "2026-11-30/begaafd-talent-onderwijs": {
+    "query": "preview:begaafd-talent-onderwijs",
+    "pixabay_id": 4784916,
+    "image_path": "/images/artikelen/2026-11-30/begaafd-talent-onderwijs.jpg",
+    "page_url": "https://pixabay.com/photos/teacher-learning-school-teaching-4784916/",
+    "photographer": "14995841",
+    "tags": "teacher, learning, school, teaching, classroom, education, learn, tutor, homework, improvement, kids, studying, class, students",
+    "width": 5184,
+    "height": 3456
+  },
+  "2026-11-30/shorttrack-shanghai": {
+    "query": "preview:shorttrack-shanghai",
+    "image_path": "/images/artikelen/2026-11-30/shorttrack-shanghai.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Lillehammer_2016_-_Short_track_1000m_-_Men_Finals_-_Stijn_Desmet_and_Kazuki_Yoshinaga.JPG",
+    "source": "Wikimedia Commons",
+    "photographer": "VateGV, © ABYOG2016 / Le Discobole (CC BY-SA 2.0)"
+  },
+  "2026-11-30/mazelensterfte": {
+    "query": "preview:mazelensterfte",
+    "pixabay_id": 527621,
+    "image_path": "/images/artikelen/2026-11-30/mazelensterfte.jpg",
+    "page_url": "https://pixabay.com/photos/nurse-syringe-doctor-medical-527621/",
+    "photographer": "jaytaix",
+    "tags": "nurse, syringe, doctor, medical, hospital, health, clinic, care, needle, injection, vaccination, medicine",
+    "width": 2000,
+    "height": 3008
+  },
+  "2026-11-30/hiv-preventie-zambia": {
+    "query": "preview:hiv-preventie-zambia",
+    "pixabay_id": 5722327,
+    "image_path": "/images/artikelen/2026-11-30/hiv-preventie-zambia.jpg",
+    "page_url": "https://pixabay.com/photos/laboratory-test-cure-vaccine-5722327/",
+    "photographer": "fernandozhiminaicela",
+    "tags": "laboratory, test, cure, vaccine, covid-19, medicine, research, healthcare, biotechnology, microbiology, analysis, scientist, laboratory, laboratory, vaccine, vaccine, biotechnology, scientist, scientist, scientist, scientist, scientist",
+    "width": 3051,
+    "height": 2037
+  },
+  "2026-11-30/tidal-ai-muziek": {
+    "page_url": "https://www.pexels.com/photo/black-wireless-headphones-3394650/",
+    "source": "Pexels",
+    "photographer": "Pexels",
+    "query": "preview:tidal-ai-muziek",
+    "image_path": "/images/artikelen/2026-11-30/tidal-ai-muziek.jpg"
+  },
+  "2026-11-30/samenleven-wolven": {
+    "page_url": "https://www.pexels.com/photo/close-up-of-a-gray-wolf-in-natural-habitat-28541402/",
+    "source": "Pexels",
+    "photographer": "Pexels",
+    "query": "preview:samenleven-wolven",
+    "image_path": "/images/artikelen/2026-11-30/samenleven-wolven.jpg"
+  },
+  "2026-11-30/elektrisch-cement": {
+    "page_url": "https://www.pexels.com/photo/close-up-of-cement-being-mixed-with-shovel-39998305/",
+    "source": "Pexels",
+    "photographer": "Pexels",
+    "query": "preview:elektrisch-cement",
+    "image_path": "/images/artikelen/2026-11-30/elektrisch-cement.jpg"
+  },
+  "2026-11-30/elektrisch-vaartuig": {
+    "page_url": "https://unsplash.com/es/fotos/una-lancha-rapida-corre-a-traves-del-oceano-brillante-LXdIj0wkAeU",
+    "source": "Unsplash",
+    "photographer": "Unsplash",
+    "query": "preview:elektrisch-vaartuig",
+    "image_path": "/images/artikelen/2026-11-30/elektrisch-vaartuig.jpg"
   }
 }
