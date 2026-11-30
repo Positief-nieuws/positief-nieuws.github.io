@@ -1,4 +1,4 @@
-@import url("/winter-season.css?v=20261125-1");
+@import url("/winter-season.css?v=20261130-1");
 :root{--paper:#fffcf7;--ink:#182e35;--green:#176e5c;--green-dark:#0e5947;--accent:#f57900;--muted:#657570;--line: #dfe8e2;--line2:#e4ebe6;--header:1120px}
 body{background:#fffcf7;color:#182e35;font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 body.topics-index h1,body.topics-index h2,body.topics-index h3,body h1,body h2,body h3,body h4,body .archive-title,body .topic-title{font-family:inherit!important;font-weight:800;letter-spacing:-.035em}
