@@ -14,6 +14,7 @@ from datetime import datetime
 from pathlib import Path
 from simple_analytics_badge import badge_html
 from tip_invitation import block as tip_invitation, apply_home as apply_home_tip
+from reader_discoveries import is_reader_tip, collect as collect_reader_discoveries, refresh as refresh_reader_discoveries
 from categories import (CATEGORY_ORDER, CATEGORY_ALIASES, canonical_category,
                         category_label, slugify_category)
 
@@ -341,8 +342,7 @@ def category_meta_html(item):
 
 
 def reader_tip_html(item, date_value=None, detail=False):
-    historical = ["bewust-vaderschap","schagen","pip-glimlach-reist-wereld"]
-    if item.get("reader_tip") is not True and item.get("article_slug") not in historical:
+    if not is_reader_tip(item, date_value):
         return ""
     badge = "<span class=\"reader-tip\" style=\"display:table;width:fit-content;margin:8px 0 0;padding:3px 8px;border-radius:5px;background:#fff1e2;color:#914900;font:600 12px/1.5 Arial,sans-serif\">Getipt door een lezer</span>"
     return badge + "<p style=\"margin:5px 0 0;font:14px/1.5 Arial,sans-serif;color:#536c64\">Ook een nieuwstip? <a href=\"/tip/\" style=\"color:#176e5c;text-decoration:underline;text-underline-offset:3px\">Laat het ons weten.</a></p>" if detail else badge
@@ -1930,6 +1930,7 @@ def build_site():
     if current is not None:
         update_homepage(current)
 
+    refresh_reader_discoveries(collect_reader_discoveries(related_article_records(edition_records), _load_pixabay_cache()))
     latest = max(dates) if dates else datetime.now().strftime("%Y-%m-%d")
     sitemap_urls = [
         (f"{SITE_URL}/", latest),
@@ -1937,6 +1938,7 @@ def build_site():
         (f"{SITE_URL}/partners/", None),
         (f"{SITE_URL}/contact/", None),
         (f"{SITE_URL}/tip/", None),
+        (f"{SITE_URL}/door-lezers-ontdekt/", latest),
         (f"{SITE_URL}/edities/", latest),
         (f"{SITE_URL}/onderwerpen/", latest),
     ]

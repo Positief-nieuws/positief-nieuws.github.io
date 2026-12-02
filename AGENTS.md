@@ -19,3 +19,6 @@ Behoud `winter-season.css` en de import bovenaan `site-theme.css` bij alle build
 
 ## Redactionele aanspreekvorm
 Gebruik voor algemene website- en nieuwsbriefteksten altijd de wij-vorm (we, ons, onze redactie), niet ik, mij of me. Persoonlijke columns en expliciet ondertekende persoonlijke noten behouden hun eigen stem.
+
+## Door lezers ontdekt
+Het blok vervangt de uitgelichte special op de homepage. Behoud de specialpagina's zelf. De nieuwste drie bevestigde lezerstips en het volledige overzicht op /door-lezers-ontdekt/ worden bij iedere sitebuild automatisch bijgewerkt; geen historische editiedossiers aanpassen.
