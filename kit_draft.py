@@ -428,8 +428,9 @@ def build_body(data, nl, international, headlines):
         f'<p style="margin:0;font:15px/1.5 Arial,Helvetica,sans-serif;color:{MUTED};">Geniet van je dag.</p></td></tr>')
     tip = email_table(
         f'<tr><td align="center" style="padding:18px 14px;border:1px solid #dfe8e2;background-color:#ffffff;">'
-        f'<h2 style="margin:0 0 8px;font:700 18px/1.3 Arial,Helvetica,sans-serif;color:{INK};">Goed nieuws gezien?</h2>'
-        f'<p style="margin:0;font:14px/1.5 Arial,Helvetica,sans-serif;color:{MUTED};">Draag een verhaal aan voor een volgende editie. <a href="{SITE_URL}tip/" style="color:{GREEN_DARK};text-decoration:underline;">Tip de redactie.</a></p></td></tr>', bg="#ffffff")
+        f'<h2 style="margin:0 0 8px;font:700 18px/1.3 Arial,Helvetica,sans-serif;color:{INK};">We horen graag van je.</h2>'
+        f'<p style="margin:0 0 10px;font:14px/1.6 Arial,Helvetica,sans-serif;color:{INK};">Wat vond je van deze editie? Heb je een tip, een vraag of een verhaal dat je met ons wilt delen? Antwoord gewoon op deze mail.</p>'
+        f'<p style="margin:0;font:13px/1.5 Arial,Helvetica,sans-serif;color:{MUTED};">Liever een formulier gebruiken? <a href="{SITE_URL}tip/" style="color:{GREEN_DARK};text-decoration:underline;">Tip de redactie.</a></p></td></tr>', bg="#ffffff")
     footer = email_table(
         f'<tr><td align="center" bgcolor="#f5f7f5" style="padding:20px 12px;font:12px/1.6 Arial,Helvetica,sans-serif;color:{MUTED};">'
         f'Positief nieuws · Dit gebeurt ook.<br>{{{{ address }}}}<br>'

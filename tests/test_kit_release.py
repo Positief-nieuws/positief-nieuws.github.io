@@ -84,3 +84,13 @@ class KitReleaseTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "Claim exists"):
                 kit.create_draft("test", "Subject", "{{ unsubscribe_url }}", self.data, "Preview")
             request.assert_not_called()
+
+    def test_reply_invitation_in_generated_newsletter(self):
+        data = json.loads(Path("nieuws.json").read_text(encoding="utf-8"))
+        body = kit.build_body(data, data["nl"], data["int"], data["headlines"])
+        self.assertEqual(body.count("Antwoord gewoon op deze mail."), 1)
+        self.assertIn("We horen graag van je.", body)
+        self.assertIn("https://positief-nieuws.nl/tip/", body)
+        self.assertIn("{{ unsubscribe_url }}", body)
+        self.assertLess(body.index("Deel een beetje hoop."), body.index("Antwoord gewoon op deze mail."))
+        self.assertLess(body.index("Antwoord gewoon op deze mail."), body.index("Afmelden"))
