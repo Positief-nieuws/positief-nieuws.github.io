@@ -13,6 +13,7 @@ from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
 from simple_analytics_badge import badge_html
+from reader_mail import edition_markup as reader_mail_edition, home_markup as reader_mail_home
 from reader_question import edition_markup as reader_question_edition, home_markup as reader_question_home
 from tip_invitation import block as tip_invitation, apply_home as apply_home_tip
 from reader_discoveries import is_reader_tip, collect as collect_reader_discoveries, refresh as refresh_reader_discoveries
@@ -1041,7 +1042,7 @@ def render_edition(data, date_value):
     return f"""<!DOCTYPE html><html lang="nl"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canonical}">
-<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="article"><meta property="og:url" content="{canonical}"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#17382b"><link rel="manifest" href="/manifest.json?v=6"><link rel="apple-touch-icon" href="/sun-apple-touch-icon.png?v=6"><script type="application/ld+json">{schema}</script><style>{BASE_CSS}.banner{{margin-top:18px;padding:10px 13px;border:1px solid var(--line);color:var(--green-dark);font-size:.75rem}}.end{{padding:72px 0 64px;text-align:center}}.end h2{{max-width:620px;margin:auto;font-size:clamp(2.2rem,5vw,3.3rem);line-height:1;letter-spacing:-.045em}}.back{{display:inline-flex;margin-top:18px;padding:9px 15px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:.72rem;font-weight:700}}</style><link rel="stylesheet" href="{SITE_THEME_HREF}"><link rel="stylesheet" href="/reader-question.css?v=1"></head><body>
+<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="article"><meta property="og:url" content="{canonical}"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#17382b"><link rel="manifest" href="/manifest.json?v=6"><link rel="apple-touch-icon" href="/sun-apple-touch-icon.png?v=6"><script type="application/ld+json">{schema}</script><style>{BASE_CSS}.banner{{margin-top:18px;padding:10px 13px;border:1px solid var(--line);color:var(--green-dark);font-size:.75rem}}.end{{padding:72px 0 64px;text-align:center}}.end h2{{max-width:620px;margin:auto;font-size:clamp(2.2rem,5vw,3.3rem);line-height:1;letter-spacing:-.045em}}.back{{display:inline-flex;margin-top:18px;padding:9px 15px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:.72rem;font-weight:700}}</style><link rel="stylesheet" href="{SITE_THEME_HREF}"><link rel="stylesheet" href="/reader-question.css?v=2"></head><body>
 {header_html()}
 <div class="shell banner">Je leest de editie van {esc(date_text)}. <a href="/">Ga naar de nieuwste editie →</a></div>
 <section class="hero"><div class="shell"><p class="date">{esc(date_text)}</p><h1>Dit gebeurt ook<b>.</b></h1><p class="lead">In een paar minuten weet je wat er goed gaat én wat je verder moet weten in deze editie. Zonder eindeloos scrollen.</p><div class="rule"></div></div></section>
@@ -1049,6 +1050,7 @@ def render_edition(data, date_value):
 <section class="section alt"><div class="shell"><div class="heading"><p class="kicker">Goed nieuws uit Nederland</p><span class="count">6 verhalen</span></div>{nl_html}</div></section>
 <section class="section"><div class="shell"><div class="heading"><p class="kicker">Goed nieuws uit de wereld</p><span class="count">6 verhalen</span></div><p class="note">Zes positieve ontwikkelingen van buiten Nederland. Lees de samenvattingen en volledige artikelen in het Nederlands.</p>{int_html}</div></section>
 <section class="section alt"><div class="shell"><div class="heading"><p class="kicker">Wat je verder moet weten</p><span class="count">3 verhalen</span></div><p class="note">Niet per se positief, wel belangrijk.</p>{head_html}</div></section>
+{reader_mail_edition(data)}
 {reader_question_edition(data, date_value)}
 <section class="end"><div class="shell"><h2>Dit was het voor deze editie.<br>Je bent weer bij.</h2><p>Geniet van je dag.</p><a class="back" href="/">Lees de nieuwste editie</a></div></section>
 </main><footer>Positief nieuws · Dit gebeurt ook. · <a href="/contact/" onclick="if(window.sa_event)window.sa_event('contact_click')">Contact</a> · <a href="/tip/" onclick="if(window.sa_event)window.sa_event('tip_redactie_click')">Tip de redactie</a> · <a href="/partners/">Partners</a>{badge_html()}</footer>{analytics_html({'page_type':'edition','edition':date_value})}</body></html>"""
@@ -1896,6 +1898,9 @@ def update_homepage(data):
     markup, question_count = re.subn(r'<!-- reader-question:start -->.*?<!-- reader-question:end -->', lambda _: reader_question_home(data), markup, flags=re.S)
     if question_count != 1:
         raise ValueError("Homepage-marker voor lezersvraag ontbreekt of is dubbel.")
+    markup, mail_count = re.subn(r'<!-- reader-mail:start -->.*?<!-- reader-mail:end -->', lambda _: reader_mail_home(data), markup, flags=re.S)
+    if mail_count != 1:
+        raise ValueError("Homepage-marker voor lezerspost ontbreekt of is dubbel.")
     homepage.write_text(apply_home_tip(markup), encoding="utf-8")
     print(f"Homepage bijgewerkt: editie {edition_date}, {len(story_list)} direct leesbare verhalen.")
 
