@@ -22,3 +22,6 @@ Gebruik voor algemene website- en nieuwsbriefteksten altijd de wij-vorm (we, ons
 
 ## Door lezers ontdekt
 Het blok vervangt de uitgelichte special op de homepage. Behoud de specialpagina's zelf. De nieuwste drie bevestigde lezerstips en het volledige overzicht op /door-lezers-ontdekt/ worden bij iedere sitebuild automatisch bijgewerkt; geen historische editiedossiers aanpassen.
+
+## Homepage-archief
+Toon geen blok met previews van eerdere edities op de homepage. Het volledige archief blijft bereikbaar via Edities in het menu en de bestaande tekstlinks.
