@@ -11,6 +11,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime
 from pathlib import Path
+from reader_question import question as reader_question
 
 NEWS_FILE = Path("nieuws.json")
 KIT_URL = "https://api.kit.com/v4/broadcasts"
@@ -426,6 +427,14 @@ def build_body(data, nl, international, headlines):
         f'<img src="{SITE_URL}sun-orange.png" width="40" height="40" alt="" style="display:block;width:40px;height:40px;margin:0 auto;border:0;">'
         f'<h2 style="margin:14px 0 12px;font:700 25px/1.25 Arial,Helvetica,sans-serif;color:{INK};">Dit was het voor vandaag.<br>Je bent weer bij.</h2>'
         f'<p style="margin:0;font:15px/1.5 Arial,Helvetica,sans-serif;color:{MUTED};">Geniet van je dag.</p></td></tr>')
+    question_text = reader_question(data)
+    question_block = ""
+    if question_text:
+        question_block = email_spacer(18) + email_table(
+            f'<tr><td bgcolor="#f4f8f5" style="padding:20px;border:1px solid #dfe8e2;background-color:#f4f8f5;">'
+            f'<h2 style="margin:0 0 10px;font:700 20px/1.3 Arial,Helvetica,sans-serif;color:{INK};">Vraag aan de lezers.</h2>'
+            f'<p style="margin:0 0 12px;font:700 16px/1.55 Arial,Helvetica,sans-serif;color:{INK};">{esc(question_text)}</p>'
+            f'<p style="margin:0;font:14px/1.6 Arial,Helvetica,sans-serif;color:{MUTED};">We zijn benieuwd naar jouw antwoord. Reageer op deze mail. We publiceren je reactie alleen met jouw uitdrukkelijke toestemming.</p></td></tr>', bg="#f4f8f5") + email_spacer(18)
     tip = email_table(
         f'<tr><td align="center" style="padding:18px 14px;border:1px solid #dfe8e2;background-color:#ffffff;">'
         f'<h2 style="margin:0 0 8px;font:700 18px/1.3 Arial,Helvetica,sans-serif;color:{INK};">We horen graag van je.</h2>'
@@ -440,7 +449,7 @@ def build_body(data, nl, international, headlines):
         + personal_note + nl_html + email_spacer(18)
         + section_header("Goed nieuws uit de wereld", "6 verhalen") + email_spacer(14) + world
         + email_spacer(18) + section_header("Wat je verder moet weten", "3 korte actualiteiten") + email_spacer(14)
-        + briefing + closing + build_share_block(data) + email_spacer(14) + tip + email_spacer(20) + footer
+        + briefing + question_block + closing + build_share_block(data) + email_spacer(14) + tip + email_spacer(20) + footer
     )
     # The explicit width/center attributes and conditional table constrain
     # classic Outlook even when it ignores max-width and modern CSS.
