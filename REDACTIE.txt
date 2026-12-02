@@ -78,3 +78,7 @@ De aanklikbare onderwerpnaam boven iedere artikelkop verwijst naar het bijbehore
 
 OPTIONELE LEZERSVRAAG
 Bij de editievoorbereiding mag één concrete open vraag worden voorgesteld. Alleen na redactioneel akkoord invullen als meta.reader_question (tekst, maximaal 400 tekens). Zonder vraag blijft de rubriek onzichtbaar. Dezelfde vraag verschijnt op homepage, editiepagina en in het nieuwsbriefconcept. Reacties niet publiceren zonder expliciete toestemming.
+
+
+OPTIONELE LEZERSPOST
+Neem hoogstens één echte, relevante lezersreactie per editie op, alleen na aantoonbare toestemming voor de definitieve publicatietekst en eventuele naam. Bewaar toestemming privé en neem uitsluitend de publiceerbare gegevens op als meta.reader_mail: text (max. 1200 tekens), optioneel name (max. 80 tekens), publication_consent: true. Alle editie-JSON is openbaar; voeg nooit contactgegevens, ruwe correspondentie of toestemmingsbewijs toe. Zonder geschikte goedgekeurde reactie: laat het veld weg. Geen fictieve opvulling. Toon in de preview, website en Kit-concept.
