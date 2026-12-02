@@ -28,3 +28,6 @@ Toon geen blok met previews van eerdere edities op de homepage. Het volledige ar
 
 ## Reacties op de nieuwsbrief
 Neem in elk nieuw Kit-concept een vaste uitnodiging op om rechtstreeks op de mail te antwoorden, met de bestaande tippagina als alternatief. Gebruik de wij-vorm. Geen extra homepageblok. Controleer bij de eerstvolgende reguliere verzending of antwoorden op het ingestelde afzender-/reply-to-adres bij de redactie aankomen. Punt 4 (nieuws uit jouw buurt) is op verzoek overgeslagen.
+
+## Vraag aan de lezers
+Optionele rubriek per editie: `meta.reader_question` is een korte, open redactionele vraag (maximaal 400 tekens). Neem deze alleen op bij expliciet redactioneel akkoord; ontbrekend, null of leeg betekent geen zichtbaar blok. Website en editiepagina verwijzen naar het bestaande Tally-feedbackformulier; nieuwsbrieflezers kunnen antwoorden op de mail. Publiceer reacties uitsluitend met expliciete toestemming. Voeg geen vragen toe aan historische editiedossiers.

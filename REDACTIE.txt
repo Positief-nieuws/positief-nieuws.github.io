@@ -74,3 +74,7 @@ Voor artikelen die inhoudelijk baat hebben bij structuur, accepteert article_bod
 
 12. CONTEXTUELE INTERNE LINKS (14 november 2026)
 De aanklikbare onderwerpnaam boven iedere artikelkop verwijst naar het bijbehorende onderwerpdossier. Voor een langer artikel kan midden in de tekst maximaal één sobere aanbevelingskaart verschijnen, uitsluitend wanneer de bestaande strikte onderwerpanalyse een nauw verwant artikel of special vindt. Geen brede-categorie-fallback in de tekst. Korte artikelen houden alleen de aanbevelingen onderaan. De inline link wordt niet nogmaals onderaan herhaald. De kaart gebruikt gewone, direct crawlbare HTML-links en uitsluitend reeds lokaal opgeslagen beeld; geen nieuwe Pixabay-aanvragen. Meet kaartklikken via het bestaande event related_content_click met placement article_inline. Voeg geen nieuwe redactieblokkades toe; houd bestaande vierstappenworkflow intact.
+
+
+OPTIONELE LEZERSVRAAG
+Bij de editievoorbereiding mag één concrete open vraag worden voorgesteld. Alleen na redactioneel akkoord invullen als meta.reader_question (tekst, maximaal 400 tekens). Zonder vraag blijft de rubriek onzichtbaar. Dezelfde vraag verschijnt op homepage, editiepagina en in het nieuwsbriefconcept. Reacties niet publiceren zonder expliciete toestemming.
