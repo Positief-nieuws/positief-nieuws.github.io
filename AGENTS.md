@@ -25,3 +25,6 @@ Het blok vervangt de uitgelichte special op de homepage. Behoud de specialpagina
 
 ## Homepage-archief
 Toon geen blok met previews van eerdere edities op de homepage. Het volledige archief blijft bereikbaar via Edities in het menu en de bestaande tekstlinks.
+
+## Reacties op de nieuwsbrief
+Neem in elk nieuw Kit-concept een vaste uitnodiging op om rechtstreeks op de mail te antwoorden, met de bestaande tippagina als alternatief. Gebruik de wij-vorm. Geen extra homepageblok. Controleer bij de eerstvolgende reguliere verzending of antwoorden op het ingestelde afzender-/reply-to-adres bij de redactie aankomen. Punt 4 (nieuws uit jouw buurt) is op verzoek overgeslagen.
