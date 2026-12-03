@@ -96,6 +96,23 @@ Zie `REDACTIE.txt`. `newsletter-health.yml` doet iedere zes uur en na wijziginge
 `docs/newsletter-tests/` beschrijft de aanvullende maandtest.
 De gerichte workflows voor zoekindex, vormgeving en nieuwsbrief blijven bruikbaar.
 
+### Onderhoud zonder dubbel werk (3 december 2026)
+
+- De reguliere CI-build valideert zelf de huidige categorieën; de volledige
+  Python-suite na de build bevat ook de Kit-releasetests. Geen aparte dubbele
+  uitvoering nodig. De losse commando's blijven beschikbaar voor diagnose.
+- Kit Outlook-opmaakproef is uitsluitend handmatig: een workflowwijziging mag
+  geen nieuw proefconcept aanmaken. De gewone productie-Kit-workflow en de
+  bescherming tegen dubbele concepten blijven intact.
+- scripts/unify_header_logo.py is een historische migratiehulp, niet onderdeel
+  van een reguliere build. Gebruik de bestaande headergenerator en
+  build_editions.py --refresh-branding voor regulier logo-onderhoud. Bewaar
+  de migratiehulp voorlopig; verwijder geen historische pagina's of assets.
+- Behoud de afzonderlijke bron-, publicatie-, live- en inschrijfcontroles.
+  Een groene PR-controle is geen bewijs van een werkende live website.
+  Behoud gerichte herstelcommando's, beeldexport en volledige selectie-audit;
+  laag gebruik alleen is geen reden voor verwijdering.
+
 Zie [de opruimverantwoording](docs/cleanup-2026-10-18.md) voor afwegingen en grenzen.
 
 
