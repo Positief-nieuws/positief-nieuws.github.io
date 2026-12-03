@@ -70,7 +70,8 @@ class ContextualNewsletterTests(unittest.TestCase):
                             self.assertIn('name="email_address"', text)
                             if index:
                                 self.assertNotIn('name="metadata__signup_article"', text)
-                                self.assertIn('data-newsletter-cta="article_intro"', text)
+                                self.assertIn(newsletter.article_intro_markup(category), text)
+                                self.assertEqual(text.count('data-newsletter-cta="article_intro"'), 1)
                                 self.assertIn('id="nieuwsbrief"', text)
                     before = {p: p.read_bytes() for p in Path('.').rglob('index.html')}
                     newsletter.apply()
@@ -78,6 +79,21 @@ class ContextualNewsletterTests(unittest.TestCase):
                 self.assertEqual(Path('index.html').read_text(), '<html>Homepage blijft staan</html>')
             finally:
                 os.chdir(previous)
+
+
+    def test_article_intro_uses_one_template_before_and_after_refresh(self):
+        for category in build.CATEGORY_ORDER:
+            with self.subTest(category=category):
+                expected = newsletter.article_intro_markup(category)
+                markup = build.render_article_page({
+                    'title': 'Een ontwikkeling', 'category': category,
+                    'article_slug': 'test', 'article_body': ['Een alinea.'],
+                    'url': 'https://example.org/bron', 'source': 'Bron'}, '2026-10-15')
+                self.assertIn(expected, markup)
+                self.assertEqual(markup.count('data-newsletter-cta="article_intro"'), 1)
+                self.assertIn(newsletter.escape(newsletter.CONTEXT_COPY[category][0]), expected)
+                self.assertIn('href="#nieuwsbrief"', expected)
+        self.assertIn('Meer goed nieuws volgen?', newsletter.article_intro_markup('Onbekend'))
 
     def test_unknown_category_has_general_fallback(self):
         text = newsletter.contextual_markup(newsletter.block('article_end'), 'Onbekend', article=True)
