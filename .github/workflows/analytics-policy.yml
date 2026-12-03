@@ -16,10 +16,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - run: python -m unittest discover -s tests -p test_kit_release.py
       - run: node tests/test_analytics_policy.js
       - run: node tests/test_newsletter_analytics.js
       - run: node tests/test_social_sharing.js
-      - run: python build_editions.py --validate-current
+      # The full build validates the current edition itself. The complete
+      # Python suite below includes test_kit_release.py; do not run it twice.
       - run: python build_editions.py
       - run: python -m unittest discover -s tests

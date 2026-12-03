@@ -1,10 +1,8 @@
 name: Kit Outlook-opmaakproef
 
-# One private preview on installation; later previews can be requested manually.
+# The installation preview has already run. Create a private layout trial
+# only on an explicit manual request, never just because this file changes.
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/kit-layout-preview.yml']
   workflow_dispatch:
 
 permissions:
