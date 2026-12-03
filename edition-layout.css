@@ -23,3 +23,5 @@
 
 /* Personal note: warm sand instead of green. */
 .pn-personal-note{background:#fff0e3;border-color:#ecd5bf}.pn-personal-note img{object-position:center 20%;background:#f5e2cf}
+
+.pn-personal-note.pn-personal-note-text-only{grid-template-columns:minmax(0,1fr)}.pn-personal-note-text-only>div{display:block}.pn-personal-note-text-only h2{margin-bottom:12px}.pn-personal-note-text-only p+p{margin-top:10px}

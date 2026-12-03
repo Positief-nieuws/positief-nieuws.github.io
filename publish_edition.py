@@ -50,6 +50,7 @@ def files_for_preview(day, stories, urls):
         slug = item["article_slug"].strip("/")
         page = Path(urlsplit(url).path.lstrip("/"), "index.html")
         files.append(page)
+        files.extend(Path(photo["src"].lstrip("/")) for photo in item.get("article_photos", []))
         query = item.get("image_query")
         if query:
             cached = cache.get(f"{day}/{slug}", {})

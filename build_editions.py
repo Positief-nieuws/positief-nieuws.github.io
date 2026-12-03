@@ -810,6 +810,16 @@ def render_article_page(item, date_value, related_records=None, image_data=None,
     if teaser_raw and len(paragraphs) > 1 and body_blocks[0] == ("p", teaser_raw):
         body_blocks = body_blocks[1:]
     body_parts = [f"<{kind}>{esc(text)}</{kind}>" for kind, text in body_blocks]
+    for photo in sorted(item.get("article_photos", []), key=lambda x: x["after_block"], reverse=True):
+        src = str(photo["src"])
+        if not src.startswith("/images/artikelen/") or ".." in Path(src).parts or not Path(src[1:]).is_file():
+            raise ValueError(f"Ongeldig of ontbrekend artikelbeeld: {src}")
+        figure = (
+            f'<figure class="article-figure"><img src="{esc(src)}" alt="{esc(photo["alt"])}" '
+            'loading="lazy" decoding="async" style="aspect-ratio:auto;max-height:520px;object-fit:contain">'
+            f'<figcaption>{esc(photo["caption"])}</figcaption></figure>'
+        )
+        body_parts.insert(photo["after_block"], figure)
     position = inline_related_position(body_blocks) if inline_record else None
     if position is not None:
         card = render_inline_related(inline_record)
@@ -1018,6 +1028,18 @@ def description(data, date_text):
     return text
 
 
+def note_paragraphs(note):
+    paragraphs = []
+    for text in str(note.get("text") or "").split("\n\n"):
+        text = esc(text)
+        for label, url in note.get("links", {}).items():
+            if re.fullmatch(r"/[a-z0-9/-]+/", url):
+                text = text.replace(esc(label), f'<a style="text-decoration:underline;text-underline-offset:.18em" href="{esc(url)}">{esc(label)}</a>', 1)
+        if text:
+            paragraphs.append(f"<p>{text}</p>")
+    return "".join(paragraphs)
+
+
 def render_edition(data, date_value):
     date_text = fmt_date(date_value)
     canonical = f"{SITE_URL}/edities/{date_value}/"
@@ -1027,6 +1049,15 @@ def render_edition(data, date_value):
     nl_html = "\n".join(article_html(x, date_value, False, "nl") for x in items(data, "nl")[:6])
     int_html = "\n".join(article_html(x, date_value, False, "int") for x in items(data, "int")[:6])
     head_html = "\n".join(_headline_html(x, i, date_value) for i, x in enumerate(items(data, "headlines")[:3], 1))
+
+    note = (data.get("meta") or {}).get("personal_note") or {}
+    edition_note = ""
+    if note.get("show_on_edition") and note.get("text"):
+        edition_note = (
+            '<section class="section alt" id="persoonlijke-noot"><div class="shell">'
+            f'<h2>{esc(note.get("title", ""))}</h2>{note_paragraphs(note)}'
+            '<p>Veel leesplezier,<br>Tom</p></div></section>'
+        )
 
     schema = json.dumps({
         "@context": "https://schema.org",
@@ -1050,6 +1081,7 @@ def render_edition(data, date_value):
 <section class="section alt"><div class="shell"><div class="heading"><p class="kicker">Goed nieuws uit Nederland</p><span class="count">6 verhalen</span></div>{nl_html}</div></section>
 <section class="section"><div class="shell"><div class="heading"><p class="kicker">Goed nieuws uit de wereld</p><span class="count">6 verhalen</span></div><p class="note">Zes positieve ontwikkelingen van buiten Nederland. Lees de samenvattingen en volledige artikelen in het Nederlands.</p>{int_html}</div></section>
 <section class="section alt"><div class="shell"><div class="heading"><p class="kicker">Wat je verder moet weten</p><span class="count">3 verhalen</span></div><p class="note">Niet per se positief, wel belangrijk.</p>{head_html}</div></section>
+{edition_note}
 {reader_question_edition(data, date_value)}
 <section class="end"><div class="shell"><h2>Dit was het voor deze editie.<br>Je bent weer bij.</h2><p>Geniet van je dag.</p><a class="back" href="/">Lees de nieuwste editie</a></div></section>
 </main><footer>Positief nieuws · Dit gebeurt ook. · <a href="/contact/" onclick="if(window.sa_event)window.sa_event('contact_click')">Contact</a> · <a href="/tip/" onclick="if(window.sa_event)window.sa_event('tip_redactie_click')">Tip de redactie</a> · <a href="/partners/">Partners</a>{badge_html()}</footer>{analytics_html({'page_type':'edition','edition':date_value})}</body></html>"""
@@ -1884,7 +1916,9 @@ def update_homepage(data):
         portrait = note.get('portrait_url', '')
         portrait_html = f'<img src="{esc(portrait)}" alt="Portretillustratie van Tom">' if portrait.startswith('/images/redactie/') else ''
         title_html = esc(str(note.get("title", "")).strip().rstrip(".")) + '<span class="pn-note-title-dot" style="color:#f57900" aria-hidden="true">.</span>'
-        note_html = f'<section class="pn-personal-note" aria-labelledby="personal-note-title">{portrait_html}<div><h2 id="personal-note-title">{title_html}</h2><p>{esc(note["text"])}</p><p><strong>Tom</strong></p></div></section>'
+        note_class = "pn-personal-note" + ("" if portrait_html else " pn-personal-note-text-only")
+        signature = '<p>Veel leesplezier,<br>Tom</p>' if note.get("show_on_edition") else '<p><strong>Tom</strong></p>'
+        note_html = f'<section class="{note_class}" aria-labelledby="personal-note-title">{portrait_html}<div><h2 id="personal-note-title">{title_html}</h2>{note_paragraphs(note)}{signature}</div></section>'
     note_html = '<!-- personal-note:start -->'+note_html+'<!-- personal-note:end -->'
     if '<!-- personal-note:start -->' in markup:
         markup = re.sub(r'<!-- personal-note:start -->.*?<!-- personal-note:end -->', lambda _:note_html, markup, flags=re.S)
