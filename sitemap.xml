@@ -2,10 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://positief-nieuws.nl/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/over/</loc>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/partners/</loc>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/contact/</loc>
@@ -15,15 +18,19 @@
   </url>
   <url>
     <loc>https://positief-nieuws.nl/door-lezers-ontdekt/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/edities/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/onderwerpen/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/edities/2026-12-03/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/edities/2026-11-30/</loc>
@@ -139,23 +146,23 @@
   </url>
   <url>
     <loc>https://positief-nieuws.nl/economie/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/energie-en-innovatie/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/gezondheid/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/mens/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/natuur-en-klimaat/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/wetenschap/</loc>
@@ -163,7 +170,55 @@
   </url>
   <url>
     <loc>https://positief-nieuws.nl/sport/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-03/pensioenopbouw-jongeren/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-03/meersamen-kaartspel-alkmaar/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-03/40-woningen-maassluis/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-03/eemvallei-natuur-wandelroutes/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-03/wk-kortebaan-estafette-zilver/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-03/kringlooptegoed-almere/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-03/guyana-overdracht-hiv-syfilis/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-03/wildbrug-los-angeles/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-03/gent-kloppend-donorhart/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-03/australie-inheemse-rangers/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-03/mit-robotgeheugen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-03/eu-schonere-industriewarmte/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/artikelen/2026-11-30/schiphol-zonnepark/</loc>
@@ -1083,8 +1138,5 @@
   </url>
   <url>
     <loc>https://positief-nieuws.nl/specials/waarom-nieuws-zo-negatief-lijkt/</loc>
-  </url>
-  <url>
-    <loc>https://positief-nieuws.nl/partners/</loc>
   </url>
 </urlset>

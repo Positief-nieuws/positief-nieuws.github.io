@@ -1,283 +1,320 @@
 {
   "meta": {
-    "edition_date": "2026-11-30"
+    "edition_date": "2026-12-03",
+    "reader_question": "Welke positieve ontwikkeling heeft jou dit jaar het meest verrast?",
+    "personal_note": {
+      "title": "Wat gaat dit snel",
+      "text": "Ik verbaas me erover hoeveel er in een paar weken op gang komt. Steeds meer mensen benaderen Positief Nieuws. Hun initiatieven lopen uiteen, maar ze willen allemaal een steentje bijdragen aan een positievere wereld. Zo wil Jornt met PIP een glimlach van land tot land laten reizen en maakt Len op de Munnikenhoeve plek voor zwaluwen, vleermuizen en egels. Vorige week hoorden we over vijf Alkmaarse studenten die MeerSamen bedachten, een meertalig kaartspel dat mensen met verschillende achtergronden met elkaar in gesprek brengt. Ook meldde Erik zich met De Dagelijkse Hoopcast. Inmiddels tippen wij zijn podcast en wijst hij zijn luisteraars op Positief Nieuws.\n\nIk had niet verwacht dat zo snel al zoveel mensen uit zichzelf contact zouden zoeken. De een tipt iets uit de buurt, de ander vertelt waar die zelf aan werkt. En soms leidt zo’n berichtje tot iets gezamenlijks, zoals met de Hoopcast.\n\nHet voelt alsof er een beweging aan het ontstaan is. Ik vind het mooi dat we die initiatieven met Positief Nieuws een podium kunnen geven. Ik word er heel blij van. En ik denk dat jij als lezer er ook blij van wordt.",
+      "portrait_url": "/images/redactie/tom-portret-weergave.svg",
+      "links": {
+        "met PIP een glimlach van land tot land laten reizen": "/artikelen/2026-11-09/pip-glimlach-reist-wereld/",
+        "op de Munnikenhoeve plek voor zwaluwen, vleermuizen en egels": "/artikelen/2026-11-26/munnikenhoeve/",
+        "MeerSamen": "/artikelen/2026-12-03/meersamen-kaartspel-alkmaar/",
+        "De Dagelijkse Hoopcast": "/partners/"
+      },
+      "show_on_edition": true
+    }
   },
   "nl": [
     {
-      "article_slug": "schiphol-zonnepark",
-      "title": "Zonnepark bij Schiphol draait weer na vervanging van ruim 228.000 panelen",
-      "teaser": "Een van de grootste zonneparken van Nederland is weer volledig in bedrijf. Bij Schiphol zijn 228.696 panelen vervangen door reflectiearme exemplaren. Het park kan volgens de eigenaar op jaarbasis ongeveer evenveel stroom leveren als 40.000 huishoudens gebruiken.",
+      "article_slug": "pensioenopbouw-jongeren",
+      "title": "Ruim 400.000 meer jongeren bouwen pensioen op",
+      "source": "CBS",
+      "url": "https://www.cbs.nl/nl-nl/nieuws/2026/49/meer-jongeren-bouwen-pensioen-op-in-2025",
+      "category": "Economie",
+      "teaser": "Pensioenopbouw begint voor meer jongeren al vanaf hun achttiende. Volgens het CBS bouwden in 2025 zo’n 1,39 miljoen jongeren pensioen op, ongeveer 45 procent meer dan in 2023.",
       "article_body": [
-        "Een van de grootste zonneparken van Nederland is weer volledig in bedrijf. Bij Schiphol zijn 228.696 panelen vervangen door reflectiearme exemplaren. Het park kan volgens de eigenaar op jaarbasis ongeveer evenveel stroom leveren als 40.000 huishoudens gebruiken.",
-        "Piloten meldden dat de oude panelen op bepaalde momenten zonlicht weerkaatsten richting de aanvliegroutes van de Polderbaan en de Zwanenburgbaan. Dat belemmerde hun zicht. In maart begon de herbouw. Afgelopen zomer zijn de nieuwe panelen getest.",
-        "In de laatste week van november ging het volledige park weer in bedrijf. Het terrein beslaat ongeveer honderd hectare. De vergelijking met 40.000 huishoudens geeft een idee van de schaal van de herstelde stroomproductie.",
+        "Voor jonge werknemers kan pensioen beginnen terwijl ze nog studeren of hun eerste baan hebben. In 2023 hadden 961.000 mensen onder de 25 pensioenopbouw bij een Nederlands pensioenfonds. In 2025 waren het er 1,39 miljoen. Dat blijkt uit de cijfers die het CBS op 2 december publiceerde.",
         {
-          "h2": "Van proefopstelling naar een heel zonnepark"
+          "h2": "Waarom de stijging juist bij jongeren groot is"
         },
-        "Met een geïnstalleerd vermogen van 144 megawatt is de Groene Energie Corridor een groot project. Dat vermogen geeft aan wat de installatie onder gunstige omstandigheden kan leveren. De daadwerkelijke productie verandert met het weer, het seizoen en het tijdstip. Daarom is de verwachte jaaropbrengst een bruikbaardere vergelijking voor huishoudens dan het vermogen op een zonnig moment.",
-        "De nabijheid van een luchthaven maakt de ligging bijzonder. Bij de beoordeling van een zonnepark telt naast de opbrengst ook waar het weerkaatste licht terechtkomt. Op deze locatie is die vraag bepalend geworden voor het ontwerp van het park. De nieuwe panelen zijn tijdens de zomer getest voordat de volledige installatie weer in gebruik ging."
+        "Sinds 1 januari 2024 is de leeftijd voor verplichte pensioenopbouw verlaagd van 21 naar 18 jaar. Volgens het CBS verklaart dat een groot deel van de toename. Door die lagere grens kunnen meer jonge werknemers eerder beginnen met opbouwen binnen een pensioenregeling.",
+        {
+          "h2": "Wat telt het CBS mee?"
+        },
+        "Het gaat om arbeidsgerelateerd pensioen bij Nederlandse pensioenfondsen. De cijfers zeggen hoeveel jongeren daarin aanspraken opbouwen en geven geen bedrag dat een individuele werknemer later krijgt. Eerder beginnen geeft jongeren wel meer jaren waarin werk kan meetellen voor pensioen. Juist dat maakt deze uitkomst concreet: de wijziging van de leeftijdsgrens is zichtbaar in de groep die daadwerkelijk pensioen opbouwt."
       ],
-      "url": "https://nos.nl/artikel/2641201-zonnepark-bij-schiphol-dat-piloten-verblindde-weer-in-gebruik-met-reflectiearme-panelen",
-      "source": "NOS",
-      "category": "Energie & innovatie",
-      "image_query": "preview:schiphol-zonnepark",
-      "image_alt": "Zonnepanelen in een zonnepark (illustratief beeld)"
+      "image_query": "preview:pensioenopbouw-jongeren",
+      "image_alt": "Stapel munten"
     },
     {
-      "article_slug": "sintvoorieder1",
-      "title": "Sinterklaasactie zamelt 25.728 cadeaus in voor kinderen uit gezinnen met weinig geld",
-      "teaser": "De actie Sintvoorieder1 heeft in de regio rond Alphen aan den Rijn 25.728 cadeaus opgehaald. Daarmee kunnen vrijwilligers volgens de organisatie 5.145 pakketten van vijf cadeaus samenstellen voor kinderen bij wie thuis weinig geld is voor pakjesavond.",
-      "article_body": [
-        "De actie Sintvoorieder1 heeft in de regio rond Alphen aan den Rijn 25.728 cadeaus opgehaald. Daarmee kunnen vrijwilligers volgens de organisatie 5.145 pakketten van vijf cadeaus samenstellen voor kinderen bij wie thuis weinig geld is voor pakjesavond.",
-        {
-          "h2": "Een huiskamer als inzamelpunt"
-        },
-        "In Koudekerk aan den Rijn stelde Kimberly haar huis beschikbaar als inzamelplek. Daar kwamen in totaal 3.043 cadeaus binnen, waaronder 429 in de dagen na de actieweek. Ook in Roelofarendsveen en Alphen aan den Rijn bleven mensen cadeaus brengen.",
-        "Bij het einde van de actieweek stond de regionale teller op 24.466. Daarna kwamen er nog 1.262 cadeaus bij. Het grote aantal ingezamelde cadeaus betekent dat duizenden kinderen een pakket kunnen krijgen. Tegelijkertijd ziet de organisatie de vraag naar hulp groeien.",
-        {
-          "h2": "Van losse cadeaus naar pakketten"
-        },
-        "De regionale eindstand telt losse cadeaus. Vijf cadeaus gaan samen in één pakket. Daardoor is het aantal kinderen dat de actie kan bereiken een ander cijfer dan de opbrengst van de inzameling. De organisatie komt voor de regio op 5.145 pakketten uit.",
-        "Het huis in Koudekerk was één schakel in de inzameling. Ook vanuit andere plaatsen bleven spullen binnenkomen nadat de officiële actieweek al was geëindigd. Die extra bijdrage veranderde het eindresultaat: met 1.262 cadeaus erbij kunnen ruim 250 extra pakketten worden samengesteld. Voor de vrijwilligers verschoof het werk inmiddels van inzamelen naar sorteren en verdelen."
-      ],
-      "url": "https://www.nieuwsinalphen.nl/regio-nieuws/params/post/5355291/sintvoorieder1-haalt-duizenden-cadeaus-op-maar-groeiende-hulpvraag-blijft-z",
-      "source": "Nieuws in Alphen",
+      "article_slug": "meersamen-kaartspel-alkmaar",
+      "title": "Vijf Alkmaarse studenten brengen mensen dichter bij elkaar met een meertalig kaartspel",
+      "source": "Social Steps",
+      "url": "https://www.socialsteps.nl/",
       "category": "Mens",
-      "image_query": "preview:sintvoorieder1",
-      "image_alt": "Ingepakte cadeaus (illustratief beeld)"
+      "teaser": "Met MeerSamen brengen vijf studenten van Inholland Alkmaar mensen met verschillende talen en culturele achtergronden met elkaar in gesprek.",
+      "article_body": [
+        "‘Wat doe jij het liefst op een zonnige dag?’ Op een kaart van MeerSamen staat die vraag meteen ook in het Engels en Arabisch. Wie het Nederlands nog leert, kan daardoor bij dezelfde vraag beginnen als de rest van de tafel. Vijf studenten van Hogeschool Inholland Alkmaar bedachten het spel om eenzaamheid tegen te gaan en mensen met verschillende achtergronden makkelijker met elkaar in gesprek te brengen.",
+        {
+          "h2": "Het idee begon in buurthuizen"
+        },
+        "Lucas Klaver, Thijmen de Vries, Lehyb Alfares, Renzo Toet en Bram van Driest begonnen hun onderneming Social Steps met een ander idee. Ze gingen op pad om te horen waar mensen behoefte aan hadden. Bij het Leger des Heils en in buurthuizen kwamen ze steeds hetzelfde tegen: mensen zochten contact en hadden behoefte aan een goed gesprek.",
+        "Dat werd het uitgangspunt voor MeerSamen. De studenten wilden iets maken dat je op een tafel kunt leggen en meteen kunt gebruiken. Een vraag over een zonnige dag helpt om kennis te maken. Wie verder wil praten, kan een kaart kiezen die uitnodigt om iets persoonlijks te vertellen.",
+        {
+          "h2": "Vier soorten kaarten, in drie talen"
+        },
+        "De kaarten zijn verdeeld over vier categorieën. Bij Ontdekken leer je elkaar kennen. Met Verbinden zoek je naar interesses die je deelt. Verdiepen geeft ruimte aan vragen die wat persoonlijker zijn. Bij Ondernemen denk je na over iets wat je samen kunt doen. Bij de vragen staan ook voorbeelden die spelers op weg helpen.",
+        "Vooral die laatste stap vinden de makers belangrijk. Als tijdens een gesprek blijkt dat je allebei graag wandelt, kan dat bijvoorbeeld een aanleiding zijn om samen een rondje te lopen. De kaarten geven aanleiding om zo’n voorstel ook echt te doen.",
+        {
+          "h2": "Uitproberen met verschillende groepen"
+        },
+        "De studenten testten het spel onder meer bij buurthuizen en het Leger des Heils. Daar speelden mensen met verschillende culturele achtergronden en met uiteenlopende taalvaardigheden. Volgens de makers waren deelnemers blij dat de vragen in drie talen op de kaarten stonden. Ook mensen die minder goed Nederlands spraken, konden daardoor makkelijker meedoen aan het gesprek.",
+        "De studenten gebruikten die reacties om het spel verder te ontwikkelen. De tests geven een eerste indruk van hoe MeerSamen aan tafel werkt. Of deelnemers buiten het spel vaker contact houden, is nog niet onderzocht.",
+        {
+          "h2": "Van buurthuis tot keukentafel"
+        },
+        "De makers willen MeerSamen aanbieden aan buurthuizen, maatschappelijke organisaties en zorginstellingen. Ze zien ook een plek voor het spel aan de keukentafel, met familie of vrienden. Voor organisaties die weinig budget hebben, willen ze bekijken of donaties kunnen helpen."
+      ],
+      "image_query": "preview:meersamen-kaartspel-alkmaar",
+      "image_alt": "De vijf studenten achter MeerSamen",
+      "reader_tip": true,
+      "article_photos": [
+        {
+          "after_block": 7,
+          "src": "/images/artikelen/2026-12-03/meersamen-kaartspel-alkmaar-2.webp",
+          "alt": "Vier kleuren kaarten van MeerSamen naast het doosje",
+          "caption": "De vier categorieën van MeerSamen hebben elk een eigen kleur. Foto: Social Steps."
+        },
+        {
+          "after_block": 10,
+          "src": "/images/artikelen/2026-12-03/meersamen-kaartspel-alkmaar-3.webp",
+          "alt": "Een speler houdt de meertalige kaarten omhoog",
+          "caption": "MeerSamen op tafel. Op de kaarten staan vragen in drie talen. Foto: Social Steps."
+        },
+        {
+          "after_block": 12,
+          "src": "/images/artikelen/2026-12-03/meersamen-kaartspel-alkmaar-4.jpg",
+          "alt": "Twee studenten presenteren MeerSamen naast een scherm",
+          "caption": "De studenten presenteren hun kaartspel. Foto: Social Steps."
+        }
+      ]
     },
     {
-      "article_slug": "broedvogels-onlanden",
-      "title": "Recordaantal broedvogelterritoria in De Onlanden",
-      "teaser": "In het natuurgebied De Onlanden zijn dit jaar minstens 12.151 broedvogelterritoria geteld. Zes jaar geleden waren dat er circa 11.400.",
+      "article_slug": "40-woningen-maassluis",
+      "title": "Maassluis krijgt 40 nieuwe woningen, waaronder 24 sociale huurappartementen",
+      "source": "Gemeente Maassluis",
+      "url": "https://www.maassluis.nl/40-nieuwe-woningen-opgeleverd-in-maassluis",
+      "category": "Economie",
+      "teaser": "Aan de Zuidvliet in Maassluis zijn 24 sociale huurappartementen opgeleverd. Aan de Spechtstraat kwamen er zestien koopwoningen bij.",
       "article_body": [
-        "In het natuurgebied De Onlanden zijn dit jaar minstens 12.151 broedvogelterritoria geteld. Zes jaar geleden waren dat er circa 11.400.",
-        "De Onlanden doen ook dienst als waterberging. De jaarlijkse vogelinventarisatie laat zien hoe de broedvogels zich in het gebied ontwikkelen. Een territorium is de eenheid van deze telling. Het getal geeft dus geen telling van alle afzonderlijke vogels die er rondvliegen.",
-        "Het record geldt voor het gebied als geheel. Achter het totaal zit een gemengd beeld: sommige soorten, waaronder eenden, deden het dit jaar minder goed. Juist door per soort te blijven tellen, kunnen beheerders zien voor welke vogels de omstandigheden veranderen.",
-        {
-          "h2": "Wat zegt een broedvogelterritorium?"
-        },
-        "Door ieder jaar broedvogels te inventariseren ontstaat een reeks die verder gaat dan een momentopname. De telling maakt zichtbaar welke soorten het gebied tijdens het broedseizoen gebruiken. Daarmee kunnen beheerders de stand vergelijken met die van eerdere jaren, ook als afzonderlijke soorten verschillende kanten op bewegen.",
-        "De functie als waterberging geeft het gebied bovendien een betekenis buiten de natuur. Hetzelfde landschap biedt ruimte aan water én leefgebied aan vogels. Een hoog totaal is een aanwijzing dat veel vogels er broedruimte vinden. Voor inzicht in de oorzaken van veranderingen blijft de uitsplitsing per soort belangrijk."
+        "De eerste bewoners van Sluispolderhof aan de Zuidvliet kregen eind november hun sleutel. Woningcorporatie Maasdelta verhuurt er 24 sociale huurappartementen, waarvan twintig aan inwoners van Maassluis. Het complex ligt in het centrum, op de plek van het voormalige woon- en zorgcomplex De Vliet.",
+        "Het gebouw telt 21 driekamerwoningen en drie vierkamerwoningen. Ze liggen rond een gezamenlijke daktuin waar bewoners buiten kunnen zitten en elkaar kunnen ontmoeten.",
+        "Ook aan de Spechtstraat kregen bewoners eind november de sleutel. Daar zijn zestien koopwoningen gebouwd op de plek van een voormalige school en peuterspeelzaal. Die woningen zijn klaar. De gemeente werkt nog aan de inrichting van de straten eromheen."
       ],
-      "url": "https://www.knvvn.nl/broedvogels-floreren-in-de-onlanden-we-mogen-in-het-noorden-erg-blij-zijn-met-dit-natuurgebied/",
-      "source": "KNVvN",
+      "image_query": "preview:40-woningen-maassluis",
+      "image_alt": "Nederlandse woonhuizen"
+    },
+    {
+      "article_slug": "eemvallei-natuur-wandelroutes",
+      "title": "Ruim 12 miljoen euro voor natuur en wandelroutes in de Zuidelijke Eemvallei",
+      "source": "Nature Today",
+      "url": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36111",
       "category": "Natuur & klimaat",
-      "image_query": "preview:broedvogels-onlanden",
-      "image_alt": "Weidevogels (illustratief beeld)"
+      "teaser": "De eerste groenprojecten tussen Amersfoort, Baarn en Soest kunnen verder worden uitgewerkt nu er provinciaal geld beschikbaar is.",
+      "article_body": [
+        "Wie tussen Amersfoort, Baarn en Soest wandelt of fietst, komt door een landschap van polders, waterlopen en stadsranden. De gemeenten en provincie willen dat landschap beter toegankelijk maken en tegelijk ruimte houden voor natuur. Voor de eerste projecten is ruim 12 miljoen euro beschikbaar gesteld.",
+        {
+          "h2": "Oevers en verbindingen"
+        },
+        "Een van de voorbeelden is een natuurvriendelijkere oever langs de Praamgracht in Baarn. Ook is een verbinding tussen water en groen bij de Malewetering in Amersfoort in beeld. Andere plannen richten zich op wandel- en fietsroutes en het versterken van kleine landschapselementen. Per locatie moet blijken welke inrichting het best past.",
+        {
+          "h2": "Groen groeit mee met de regio"
+        },
+        "Het geld volgt op een verkenning waaraan onder meer het waterschap, agrariërs, bewoners en natuurorganisaties bijdroegen. De regio verwacht groei en nieuwe woningen. De bedoeling is om recreatie en natuur daarom vanaf het begin mee te nemen. De genoemde projecten zijn nog niet opgeleverd. Het verschil met de verkenningsfase is dat er nu budget is om de eerste werkzaamheden verder voor te bereiden."
+      ],
+      "image_query": "preview:eemvallei-natuur-wandelroutes",
+      "image_alt": "Nat grasland met riet"
     },
     {
-      "article_slug": "dna-oude-zedenzaken",
-      "title": "Nieuw DNA-onderzoek brengt doorbraak in vijf oude zedenzaken",
-      "teaser": "De politie en het Nederlands Forensisch Instituut melden doorbraken in vijf zedenzaken die lang onopgelost waren. De oudste zaak dateert uit 1993.",
-      "article_body": [
-        "De politie en het Nederlands Forensisch Instituut melden doorbraken in vijf zedenzaken die lang onopgelost waren. De oudste zaak dateert uit 1993.",
-        {
-          "h2": "Een nieuwe aanwijzing in oude dossiers"
-        },
-        "Bij DNA-verwantschapsonderzoek kan een overeenkomst met het profiel van een mogelijke verwant het onderzoek een nieuwe richting geven. Zo kan een oud spoor alsnog een aanknopingspunt opleveren. Rechercheurs moeten vervolgens met aanvullend onderzoek vaststellen bij wie dat spoor hoort.",
-        "De zaken speelden in verschillende regio’s. Dat er na zoveel tijd nieuwe aanwijzingen komen, is vooral van betekenis voor de mensen die al jaren wachten op duidelijkheid. Per zaak kan de juridische stand verschillen.",
-        {
-          "h2": "Vier aanhoudingen en één match met een overleden persoon"
-        },
-        "Volgens het NFI leidde het verwantschapsonderzoek in vier zaken tot de aanhouding van een verdachte. In de vijfde zaak kwam een DNA-overeenkomst met een inmiddels overleden persoon naar voren. Een aanhouding en een DNA-overeenkomst hebben ieder een eigen betekenis voor het verdere verloop van een zaak.",
-        "Het onderzoek kijkt in deze dossiers naar erfelijke overeenkomsten in de mannelijke lijn. Daardoor kan een profiel dat in eerste instantie geen directe match opleverde alsnog helpen om de kring van mogelijke betrokkenen te verkleinen. Die aanwijzing moet samen met ander onderzoek worden beoordeeld. Voor nabestaanden en slachtoffers kan juist het opnieuw op gang komen van zo’n oud dossier betekenis hebben."
-      ],
-      "url": "https://www.forensischinstituut.nl/nieuws/doorbraken-vijf-onopgeloste-zedenzaken-door-nieuw-verwantschapsonderzoek-nfi",
-      "source": "Nederlands Forensisch Instituut",
-      "category": "Wetenschap",
-      "image_query": "preview:dna-oude-zedenzaken",
-      "image_alt": "Laboratoriummateriaal (illustratief beeld)"
-    },
-    {
-      "article_slug": "begaafd-talent-onderwijs",
-      "title": "Een onderwijsprogramma helpt scholen begaafd talent te herkennen",
-      "teaser": "Begaafde leerlingen uit gezinnen met minder sociaaleconomische kansen worden volgens Radboud-onderzoeker Lineke van Tricht minder snel als zodanig herkend. Voor haar promotie ontwikkelde ze een onderwijsprogramma voor deze groep.",
-      "article_body": [
-        "Begaafde leerlingen uit gezinnen met minder sociaaleconomische kansen worden volgens Radboud-onderzoeker Lineke van Tricht minder snel als zodanig herkend. Voor haar promotie ontwikkelde ze een onderwijsprogramma voor deze groep.",
-        {
-          "h2": "Van test naar eigen doel"
-        },
-        "Met een niet-talige intelligentietest selecteerde Van Tricht vijftienjarige leerlingen voor het programma. De scholieren interviewden een rolmodel over diens loopbaan en maakten een routekaart om aan een eigen doel te werken, bijvoorbeeld een hoger cijfer voor wiskunde.",
-        "Volgens de onderzoeker leerden deelnemers vooral van de tegenslagen die hun rolmodellen beschreven en van de manier waarop zij ermee omgingen. Ook bespraken de leerlingen concrete dilemma’s, zoals kiezen tussen je broertje ophalen en leren voor Engels. Het onderzoek geeft scholen ideeën om talent eerder te herkennen en leerlingen te helpen het te benutten.",
-        {
-          "h2": "Waarom herkenning op school uitmaakt"
-        },
-        "Een leerling die minder hoge cijfers haalt, krijgt minder snel de gelegenheid om te laten zien wat die aankan. De opzet van Van Tricht begint daarom bij het herkennen van aanleg, waarna de leerling zelf een doel kiest. Het voorbeeld van wiskunde laat zien hoe klein en concreet de eerste stap kan zijn.",
-        "De interviews met rolmodellen voegden daar iets anders aan toe. Leerlingen hoorden hoe iemand zijn weg vond, inclusief momenten waarop het tegenzat. De combinatie van voorbeelden en een haalbaar doel maakt dit meer dan een testmoment. Voor scholen zit de praktische les in beide stappen: ruimte maken om talent op te merken en vervolgens begeleiding bieden die aansluit bij de situatie van de leerling."
-      ],
-      "url": "https://www.ru.nl/onderzoek/onderzoeksnieuws/nieuw-onderwijsprogramma-voor-vaak-vergeten-groep-begaafde-kinderen",
-      "source": "Radboud Universiteit",
-      "category": "Mens",
-      "image_query": "preview:begaafd-talent-onderwijs",
-      "image_alt": "Leerlingen in een klaslokaal (illustratief beeld)"
-    },
-    {
-      "article_slug": "shorttrack-shanghai",
-      "title": "Nederlandse shorttrackers winnen aflossingsgoud in Shanghai",
-      "teaser": "De Nederlandse mannen wonnen in Shanghai voor het eerst dit World Tour-seizoen goud op de aflossing. Op dezelfde slotdag pakte Xandra Velzeboer goud op de 500 meter.",
-      "article_body": [
-        "De Nederlandse mannen wonnen in Shanghai voor het eerst dit World Tour-seizoen goud op de aflossing. Op dezelfde slotdag pakte Xandra Velzeboer goud op de 500 meter.",
-        "Jens van ’t Wout, Teun Boer, Niels Kingma en Kay Huisman reden de mannenaflossing. De olympisch kampioenen hadden bij de eerste drie World Tour-wedstrijden van het seizoen nog geen aflossing gewonnen. In Shanghai kwam daar verandering in.",
-        {
-          "h2": "Ook goud op de 500 meter"
-        },
-        "Shanghai was de vierde World Tour-wedstrijd van het seizoen. Bij de drie voorgaande World Tour-wedstrijden eindigden de mannen als vierde, tweede en tweede. De zege in China was voor de regerend olympisch kampioenen de eerste overwinning van dit World Tour-seizoen op de aflossing.",
-        "Xandra Velzeboer maakte haar terugkeer na een week afwezigheid op de 500 meter af met goud. Zij en de aflossingsploeg wonnen op dezelfde slotdag, op twee onderdelen die iets anders vragen. Op de 500 meter draait veel om de start en de positie in de eerste bocht. Bij de aflossing komen daar de wissels en de timing van vier rijders bij."
-      ],
-      "url": "https://www.schaatsen.nl/nieuws/xandra-velzeboer-perfectioneert-haar-shorttrackintu%C3%AFtie/",
-      "source": "Schaatsen.nl",
+      "article_slug": "wk-kortebaan-estafette-zilver",
+      "title": "Nederlandse zwemsters pakken WK-zilver en een Europees record",
+      "source": "KNZB",
+      "url": "https://www.knzb.nl/nieuws/wk-beijing-dag-1-van-westering-zwemt-nederlands-record-bij-start-wk-korte-baan",
       "category": "Sport",
-      "image_query": "preview:shorttrack-shanghai",
-      "image_alt": "Schaatswedstrijd (illustratief beeld)"
+      "teaser": "Milou van Wijk, Imani de Jong, Valerie van Roon en Marrit Steenbergen zwommen in Beijing de 4 × 100 meter vrije slag in 3.25,51.",
+      "article_body": [
+        "De Nederlandse vrouwen sloten de openingsdag van het WK kortebaan in Beijing af met zilver op de estafette. Hun tijd van 3.25,51 op de 4 × 100 meter vrije slag was goed voor een Europees record. Alleen de Verenigde Staten waren sneller. Het Amerikaanse team zette een wereldrecord neer.",
+        {
+          "h2": "Vier zwemmers, één tijd"
+        },
+        "Milou van Wijk, Imani de Jong, Valerie van Roon en Marrit Steenbergen kwamen samen tot de recordtijd. Ieder zwemt honderd meter. De tijden van vier zwemmers en de wissels tellen allemaal mee voor het resultaat. De afstand wordt op een kortebaan in een 25-meterbad gezwommen, met meer keerpunten dan in een olympisch 50-meterbad.",
+        {
+          "h2": "Ook een Nederlands record op de rugslag"
+        },
+        "Op dezelfde wedstrijddag verbeterde Kai van Westering in de series het Nederlands record op de 100 meter rugslag, meldt zwembond KNZB. Voor de estafetteploeg was de finale al meteen een uitschieter. De Nederlandse tijd was sneller dan iedere eerdere Europese tijd op dit onderdeel en leverde op het wereldkampioenschap ook een medaille op."
+      ],
+      "image_query": "preview:wk-kortebaan-estafette-zilver",
+      "image_alt": "Zwemster in een wedstrijdbaan"
+    },
+    {
+      "article_slug": "kringlooptegoed-almere",
+      "title": "Almere geeft inwoners met een laag inkomen extra kringlooptegoed voor de feestdagen",
+      "source": "Omroep Flevoland",
+      "url": "https://www.omroepflevoland.nl/nieuws/532860/almeerders-met-stadspas-kunnen-gratis-kringloopwinkelen-rond-feestdagen",
+      "category": "Mens",
+      "teaser": "Almeerders met een Stadspas krijgen tot en met 31 december extra tegoed bij vier kringloopwinkels. Volwassenen krijgen 25 euro en kinderen 20 euro.",
+      "article_body": [
+        "Voor inwoners van Almere met een Stadspas staat er deze feestdagen een extra bedrag klaar. Volwassen pashouders krijgen 25 euro kringlooptegoed en kinderen krijgen 20 euro. De gemeente heeft het tegoed beschikbaar gemaakt om de extra kosten rond de feestdagen voor mensen met een laag inkomen wat te verlichten.",
+        {
+          "h2": "Vier winkels doen mee"
+        },
+        "Het tegoed kan tot en met 31 december worden besteed bij Stichting Kringloop Almere, Kringloop Habbekratzz en de twee vestigingen van RataPlan in Almere Stad en Almere Haven. Wie al een geldig tegoed op de pas heeft, kan bij een van deze winkels terecht. Op de website van de Stadspas staat per winkel hoe je het tegoed gebruikt.",
+        {
+          "h2": "Tweedehands spullen krijgen een nieuwe eigenaar"
+        },
+        "De pashouder kiest in de winkel zelf wat van pas komt. Dat kan kleding zijn, maar ook iets voor in huis of een cadeau, afhankelijk van het aanbod. Met het tegoed wil Almere twee dingen tegelijk bereiken: inwoners ruimte geven in een dure maand en bruikbare spullen langer in omloop houden. De actie loopt bij de deelnemende winkels nog de hele maand december."
+      ],
+      "image_query": "preview:kringlooptegoed-almere",
+      "image_alt": "Kleding aan hangers in een winkel"
     }
   ],
   "int": [
     {
-      "article_slug": "mazelensterfte",
-      "title": "Wereldwijd 91 procent minder sterfgevallen door mazelen dan in 2000",
-      "teaser": "Wereldwijd stierven in 2025 naar schatting 72.000 mensen aan mazelen. Dat is volgens de Wereldgezondheidsorganisatie het laagste aantal ooit gemeld en 91 procent minder dan in 2000.",
-      "article_body": [
-        "Wereldwijd stierven in 2025 naar schatting 72.000 mensen aan mazelen. Dat is volgens de Wereldgezondheidsorganisatie het laagste aantal ooit gemeld en 91 procent minder dan in 2000.",
-        {
-          "h2": "Een kwart eeuw vooruitgang"
-        },
-        "De afname is zichtbaar over een periode van 25 jaar. De WHO schrijft de winst toe aan vaccinatie. In 2025 had naar schatting 84 procent van de kinderen wereldwijd een eerste dosis gekregen. Voor de tweede dosis kwam de schatting uit op 77 procent. Achter die wereldwijde percentages gaan grote verschillen tussen landen schuil.",
-        "In 59 landen waren er in 2025 grote of ontwrichtende uitbraken. Meer dan 29 miljoen kinderen waren volgens de WHO onvoldoende of helemaal niet gevaccineerd. Dat helpt verklaren waarom het aantal sterfgevallen wereldwijd kan dalen, terwijl mazelen lokaal weer terrein winnen.",
-        {
-          "h2": "Waarom de vooruitgang kwetsbaar blijft"
-        },
-        "De WHO schat dat in 2025 wereldwijd bijna tien miljoen mensen mazelen opliepen. De ontwikkeling verschilt per regio. Bijna de helft van de geschatte gevallen deed zich voor in de WHO-regio Zuidoost-Azië. Een wereldwijde daling van de sterfte kan dus samengaan met grote lokale verschillen in het aantal besmettingen.",
-        "De twee cijfers in het rapport belichten verschillende vragen. De sterfteschatting laat zien hoe de uitkomst voor patiënten in de loop van de tijd veranderde. De cijfers over vaccinatie en uitbraken laten zien waar de ziekte nog makkelijk kan rondgaan. Juist die combinatie maakt duidelijk waarom de vooruitgang van de afgelopen 25 jaar onderhouden moet worden."
-      ],
-      "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
-      "source": "WHO",
+      "article_slug": "guyana-overdracht-hiv-syfilis",
+      "title": "Guyana dringt overdracht van hiv en syfilis van moeder op kind terug",
+      "source": "Wereldgezondheidsorganisatie",
+      "url": "https://www.who.int/tokelau/news/detail-global/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis",
       "category": "Gezondheid",
-      "image_query": "preview:mazelensterfte",
-      "image_alt": "Een zorgverlener met een injectiespuit (illustratief beeld)"
+      "teaser": "De WHO bevestigt dat overdracht van hiv en syfilis van moeder op kind in Guyana zo sterk is teruggedrongen dat die onder de internationale criteria voor eliminatie valt.",
+      "article_body": [
+        "Guyana kreeg op Wereld-Aidsdag internationale erkenning voor een verbetering in de geboortezorg. De Wereldgezondheidsorganisatie bevestigde dat overdracht van hiv en syfilis van moeder op kind in het land geen volksgezondheidsprobleem meer vormt volgens haar criteria. Die erkenning draait om het terugdringen van overdracht tijdens zwangerschap, bevalling en de periode daarna.",
+        {
+          "h2": "Testen en zorg dichter bij elkaar"
+        },
+        "Wie tijdens de zwangerschap wordt getest, kan eerder passende zorg krijgen. Guyana heeft de opsporing en behandeling meer verweven met de reguliere zorg rond zwangerschap en geboorte. Daardoor begint het werk tegen beide infecties bij een contactmoment dat er vaak al is, in plaats van bij een afzonderlijk traject.",
+        {
+          "h2": "Wat de erkenning betekent"
+        },
+        "De WHO gebruikt de term eliminatie hier voor een resultaat op bevolkingsniveau. Zorgverleners blijven testen, behandelen en de uitkomsten volgen. Het doel is dat ook zwangeren die verder van een zorginstelling wonen tijdig toegang houden tot die zorg. Juist die combinatie van bereik en volgehouden opvolging maakt de mijlpaal van belang voor andere landen die hetzelfde proberen te bereiken."
+      ],
+      "image_query": "preview:guyana-overdracht-hiv-syfilis",
+      "image_alt": "Pasgeboren baby"
     },
     {
-      "article_slug": "hiv-preventie-zambia",
-      "title": "Zambia ontvangt eerste generieke hiv-preventieprikken",
-      "teaser": "In Zambia is de eerste levering van een generieke versie van lenacapavir aangekomen. Met het middel kunnen mensen zich met twee injecties per jaar tegen hiv beschermen.",
-      "article_body": [
-        "In Zambia is de eerste levering van een generieke versie van lenacapavir aangekomen. Met het middel kunnen mensen zich met twee injecties per jaar tegen hiv beschermen.",
-        {
-          "h2": "Van beschikbaar middel naar ruimere toegang"
-        },
-        "Zambia had eerder al een voorraad van de merkversie ontvangen. De nieuwe levering is een volgende stap: een generieke variant kan de kosten drukken en daarmee de toegang vergroten. Associated Press noemt een verwachte prijs van ongeveer 40 dollar per persoon per jaar.",
-        "The Global Fund verwacht ook leveringen aan Uganda en begin 2027 aan Zimbabwe. Hoeveel mensen het middel daadwerkelijk bereikt, zal blijken bij de uitrol. De aankomst in Zambia maakt de stap van prijsafspraken naar levering concreet.",
-        {
-          "h2": "De volgende stap is bereik"
-        },
-        "Het Global Fund meldde dat in november ruim 189.000 mensen in tien landen al een eerste dosis lenacapavir hadden gekregen. Dat cijfer gaat over de uitrol van het middel als geheel. De eerste aankomst van een generieke levering in Zambia is daarbinnen een nieuw moment. Hoe groot het bereik van die goedkopere variant wordt, hangt af van de leveringen en toegang tot zorg.",
-        "Het verschil met eerdere leveringen zit in de beschikbaarheid van een generieke versie. Voor overheden en organisaties die preventieprogramma’s financieren, kan een lagere prijs ruimte geven om meer mensen te bereiken. De verwachte prijs zegt nog niet hoeveel iemand uiteindelijk zelf betaalt of waar de prik als eerste beschikbaar komt."
-      ],
-      "url": "https://www.theglobalfund.org/en/news/2026/2026-11-25-first-deliveries-generic-lenacapavir-hiv-prevention-arrive/",
-      "source": "The Global Fund",
-      "category": "Gezondheid",
-      "image_query": "preview:hiv-preventie-zambia",
-      "image_alt": "Vaccinonderzoek in een laboratorium (illustratief beeld)"
-    },
-    {
-      "article_slug": "tidal-ai-muziek",
-      "title": "Tidal gaat volledig door AI gemaakte muziek weren",
-      "teaser": "Muziekdienst Tidal gaat vanaf 9 december volledig door AI gegenereerde nummers weren. Het platform zegt ongeveer 27 miljoen nummers in de huidige catalogus als zodanig te hebben aangemerkt.",
-      "article_body": [
-        "Muziekdienst Tidal gaat vanaf 9 december volledig door AI gegenereerde nummers weren. Het platform zegt ongeveer 27 miljoen nummers in de huidige catalogus als zodanig te hebben aangemerkt.",
-        "Dat komt volgens Tidal neer op ongeveer 6,3 procent van de catalogus. Het aandeel bij nieuw aangeleverde nummers ligt veel hoger: over de afgelopen negentig dagen classificeerde Tidal 43 procent van de binnengekomen tracks als volledig met AI gemaakt.",
-        "De regel gaat over tracks die Tidal als volledig gegenereerd classificeert. Voor makers en luisteraars wordt daarmee ook belangrijk hoe de dienst die grens trekt en wat er gebeurt als een track verkeerd wordt ingedeeld. De cijfers komen van het platform zelf.",
-        {
-          "h2": "Wat er op 9 december verandert"
-        },
-        "Tidal gebruikte eerder een label voor muziek die het platform als volledig door AI gemaakt beoordeelde. Die tracks telden volgens het bedrijf ook niet meer mee voor de verdeling van royalty’s. Met de nieuwe regel gaat Tidal verder: het wil zulke nieuwe inzendingen tegenhouden en bestaand materiaal verwijderen.",
-        "De percentages schetsen twee verschillende ontwikkelingen. De 6,3 procent gaat over de hele catalogus, die over een langere periode is opgebouwd. De 43 procent betreft muziek die onlangs binnenkwam. Daarmee zegt de tweede meting meer over de druk op de aanvoer van nieuwe muziek. Hoe Tidal foutieve classificaties behandelt, is voor makers een belangrijk onderdeel van de uitvoering."
-      ],
-      "url": "https://tidal.com/magazine/article/ai-music-is-banned/1-99745",
-      "source": "Tidal",
-      "category": "Cultuur",
-      "image_query": "preview:tidal-ai-muziek",
-      "image_alt": "Koptelefoon (illustratief beeld)"
-    },
-    {
-      "article_slug": "samenleven-wolven",
-      "title": "Wat veehouders kunnen leren van landen waar de wolf al langer terug is",
-      "teaser": "Hoe bescherm je vee als de wolf terugkeert? Mongabay sprak de onderzoeker Emu-Felicitas Ostermann-Miyashita over lessen uit Duitsland en andere Europese gebieden.",
-      "article_body": [
-        "Hoe bescherm je vee als de wolf terugkeert? Mongabay sprak de onderzoeker Emu-Felicitas Ostermann-Miyashita over lessen uit Duitsland en andere Europese gebieden.",
-        "Volgens Ostermann-Miyashita kunnen landen die pas recent weer wolven hebben, voortbouwen op ervaringen van veehouders uit gebieden die al langer met het dier samenleven. De aandacht gaat naar bescherming van kuddes en naar de vraag hoe maatregelen in het dagelijkse werk passen.",
-        "Voor Nederland is vooral die praktische kennisuitwisseling relevant. Wat op één erf werkt, hangt mede af van het landschap, de kudde en de manier waarop die wordt gehouden. Het interview biedt aanknopingspunten voor samenwerking tussen veehouders en onderzoekers over de grens.",
-        {
-          "h2": "Bescherming moet passen bij het boerenbedrijf"
-        },
-        "Ostermann-Miyashita wijst erop dat Duitsland al langer ervaring heeft met de terugkeer van wolven. Daardoor valt er kennis uit te wisselen over wat bescherming van vee op verschillende bedrijven vraagt. De tijd die een veehouder aan toezicht en onderhoud kan besteden, speelt daarbij mee, net als de inrichting van weilanden.",
-        "De onderzoeker plaatst ook een kanttekening bij het idee dat afschot schade blijvend wegneemt. Als een andere roedel het gebied inneemt, kan de schade terugkomen. Dat maakt het belangrijk om te kijken naar ervaringen over meerdere jaren. Voor Nederlandse veehouders is de vraag vooral welke beschermingsmaatregelen op hun eigen bedrijf in de praktijk uitvoerbaar zijn."
-      ],
-      "url": "https://news.mongabay.com/short-article/2026/11/relearning-how-to-live-with-wolves-in-europe/",
-      "source": "Mongabay",
+      "article_slug": "wildbrug-los-angeles",
+      "title": "Wildbrug bij Los Angeles opent voor dieren over tien rijstroken",
+      "source": "Wallis Annenberg Wildlife Crossing",
+      "url": "https://101wildlifecrossing.org/",
       "category": "Natuur & klimaat",
-      "image_query": "preview:samenleven-wolven",
-      "image_alt": "Grijze wolf (illustratief beeld)"
+      "teaser": "Volgens de projectorganisatie is de wildoversteek over de US 101 op 2 december geopend. De verbinding geeft dieren een route tussen leefgebieden in de Santa Monica Mountains.",
+      "article_body": [
+        "Een snelweg vormt voor een poema een barrière. Rond Los Angeles raken leefgebieden door wegen en bebouwing van elkaar afgesneden. Bij Liberty Canyon loopt de Wallis Annenberg Wildlife Crossing over tien rijstroken van de US 101. De projectorganisatie noemt 2 december 2026 als openingsdatum voor dieren.",
+        {
+          "h2": "Een route tussen leefgebieden"
+        },
+        "De oversteek is bedoeld om dieren tussen de natuurgebieden aan beide kanten van de snelweg te laten bewegen. Daardoor kunnen ze op zoek naar voedsel, beschutting en andere dieren van hun soort zonder daarvoor de rijbaan over te steken. Voor poema’s, die een groot leefgebied nodig hebben, kan zo’n verbinding belangrijk zijn.",
+        {
+          "h2": "Van bouwproject naar natuurverbinding"
+        },
+        "De bouw begon in 2022. De opening is een concrete stap, maar het ecologische resultaat moet de komende jaren blijken. Monitoring kan laten zien welke dieren de verbinding daadwerkelijk gebruiken en of geïsoleerde populaties op termijn beter met elkaar verbonden raken."
+      ],
+      "image_query": "preview:wildbrug-los-angeles",
+      "image_alt": "Poema"
     },
     {
-      "article_slug": "elektrisch-cement",
-      "title": "Onderzoekers testen een elektrische productieroute voor cement",
-      "teaser": "Onderzoekers beschrijven in Nature een elektrische route om het halffabricaat voor cement te maken. In hun proef konden ze ook materiaal uit oud beton gebruiken.",
+      "article_slug": "gent-kloppend-donorhart",
+      "title": "Gentse artsen houden donorhart kloppend tot transplantatie",
+      "source": "UZ Gent",
+      "url": "https://www.uzgent.be/nl/nieuws/uz-gent-houdt-donorhart-kloppend-tot-transplantatie",
+      "category": "Gezondheid",
+      "teaser": "UZ Gent meldt een Belgische primeur waarbij een donorhart tijdens het vervoer in een speciaal apparaat blijft kloppen.",
       "article_body": [
-        "Onderzoekers beschrijven in Nature een elektrische route om het halffabricaat voor cement te maken. In hun proef konden ze ook materiaal uit oud beton gebruiken.",
-        "De onderzoekers brengen grondstoffen plaatselijk op hoge temperatuur met microgolven en plasma. Daardoor worden de grondstoffen kort vloeibaar en verlopen de reacties in de proef veel sneller dan bij conventionele verwerking. Bij het afkoelen ontstaat klinker, het materiaal dat verder wordt verwerkt tot cement.",
-        "De proef laat zien dat de route technisch mogelijk is en dat materiaal uit afvalbeton opnieuw als grondstof kan dienen. Hoe groot de klimaatwinst in een fabriek kan worden, hangt onder meer af van het stroomverbruik, de stroombron en de prestaties bij productie op grotere schaal.",
+        "Een donorhart moet na uitname naar de ontvanger worden gebracht. Gewoonlijk wordt het onderweg gekoeld. Bij de ingreep die UZ Gent beschrijft, kreeg het hart onderweg zuurstofrijk bloed via een draagbaar apparaat. Het kon daardoor blijven kloppen tot aan de transplantatie.",
         {
-          "h2": "Waarom oud beton als grondstof telt"
+          "h2": "Een hart onderweg kunnen volgen"
         },
-        "Bij sloop ontstaat betonpuin dat opnieuw kan worden gebruikt. De onderzoekers lieten zien dat ook materiaal uit de uitgeharde cementpasta van oud beton in hun proces bruikbaar is. Daaruit maakten ze klinker die volgens de studie voldeed aan de eisen voor gewoon portlandcement. Dat maakt hergebruik hier onderdeel van het productieproces zelf.",
-        "Verder onderzoek moet uitwijzen hoe de methode zich op fabrieksschaal gedraagt. De onderzoekers kunnen de reacties in hun proef sterk versnellen. Een fabriek moet die snelheid combineren met een constante kwaliteit en voldoende productievolume. Voor de klimaatbalans tellen ook de benodigde grondstoffen en de herkomst van de elektriciteit mee."
+        "Zo'n apparaat is meer dan een transportkist. De doorstroming houdt het donorhart actief terwijl het onderweg is. Zorgverleners kunnen in die periode volgen hoe het zich gedraagt. De aanpak vraagt gespecialiseerde apparatuur en afstemming tussen de teams die het hart ophalen, vervoeren en transplanteren.",
+        {
+          "h2": "De betekenis van de Belgische primeur"
+        },
+        "Voor UZ Gent laat de ingreep zien dat het ziekenhuis deze wijze van transport en transplantatie in de praktijk heeft toegepast. Eén transplantatie zegt nog weinig over hoeveel extra donorharten op termijn beschikbaar komen of welke aanpak voor elke patiënt het beste is. De vooruitgang is dat artsen nu ervaring hebben opgedaan met een extra manier om een donorhart tijdens de reis in conditie te houden."
       ],
-      "url": "https://www.nature.com/articles/s41586-026-11313-w",
-      "source": "Nature",
-      "category": "Energie & innovatie",
-      "image_query": "preview:elektrisch-cement",
-      "image_alt": "Cement wordt gemengd op een bouwplaats (illustratief beeld)"
+      "image_query": "preview:gent-kloppend-donorhart",
+      "image_alt": "Ziekenhuisomgeving"
     },
     {
-      "article_slug": "elektrisch-vaartuig",
-      "title": "Elektrisch vaartuig vliegt vlak boven het water",
-      "teaser": "Een elektrisch prototype van oud-MIT-studenten is bij een demonstratie losgekomen van het water. Het vaartuig kan drijven, op draagvleugels varen en vlak boven het water vliegen.",
+      "article_slug": "australie-inheemse-rangers",
+      "title": "Inheemse rangers beschermen leefgebieden in de Australische woestijn",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/",
+      "category": "Natuur & klimaat",
+      "teaser": "Ongeveer 885 rangers werken binnen de Indigenous Desert Alliance aan natuurbeheer in afgelegen Australische woestijngebieden.",
       "article_body": [
-        "Een elektrisch prototype van oud-MIT-studenten is bij een demonstratie losgekomen van het water. Het vaartuig kan drijven, op draagvleugels varen en vlak boven het water vliegen.",
-        "Tijdens de aanloop tillen de draagvleugels de romp uit het water. Daarna vliegt het toestel dicht boven het oppervlak. Op die hoogte kan het profiteren van grondeffect, waardoor de vleugels minder weerstand ondervinden en het toestel efficiënter vliegt.",
-        "De makers richten zich op verbindingen over water. De demonstratie laat zien dat het prototype de overstap van varen naar vliegen kan maken. De praktische inzet hangt onder meer af van toelating en van de prestaties onder uiteenlopende weersomstandigheden.",
+        "Voor inheemse rangers in de Australische woestijn hoort vuur bij het beheer van het landschap. In Mongabay vertelt Samantha Murray van de Indigenous Desert Alliance hoe plaatselijke gemeenschappen kennis over hun land inzetten om kwetsbare leefgebieden te beschermen.",
         {
-          "h2": "Een vaartuig met drie manieren van bewegen"
+          "h2": "Lokale kennis bepaalt de aanpak"
         },
-        "Bij lage snelheid ligt de romp in het water. Als het toestel versnelt, nemen de draagvleugels een deel van het gewicht over en komt de romp omhoog. Pas daarna gaat het toestel over op vliegen dicht boven het oppervlak. De demonstratie liet die overgangen zien, juist het onderdeel dat voor deze combinatie van boot en vliegtuig van belang is.",
-        "De ontwikkelaars voorzien vooral routes langs de kust, waar vertrek en aankomst op water mogelijk zijn. De demonstratie bewijst dat het prototype kan opstijgen. Voor een geregelde passagiersdienst zijn daarnaast tests nodig onder verschillende omstandigheden, evenals toelating voor de beoogde vaarroutes en inzet."
+        "De alliantie brengt ongeveer zeventig rangerteams samen. Plaatselijke kenners en Traditional Owners helpen bepalen waar en wanneer natuurbeheer nodig is. Voor afgelegen gebieden kan ook luchtvaart worden ingezet. De afwegingen blijven gebaseerd op kennis van het gebied zelf, die van generatie op generatie wordt doorgegeven.",
+        {
+          "h2": "Wat er op het spel staat"
+        },
+        "De woestijn is het leefgebied van onder meer de nachtpapegaai en de grote woestijnskink. Het programma probeert de omstandigheden voor zulke soorten te behouden door het landschap op de plaatselijke ecologie af te stemmen. Het artikel van Mongabay beschrijft vooral de werkwijze en de omvang van het netwerk. Het biedt daarmee een concreet beeld van wie het beheer uitvoert en hoe traditionele kennis daarbij een rol krijgt naast moderne hulpmiddelen."
       ],
-      "url": "https://news.mit.edu/2026/electric-seaglider-from-mit-alumni-takes-flight-1125",
+      "image_query": "preview:australie-inheemse-rangers",
+      "image_alt": "Rood zand en struiken in de Australische outback"
+    },
+    {
+      "article_slug": "mit-robotgeheugen",
+      "title": "Robot met nieuw geheugensysteem slaagt vaker voor meerstapstaken",
       "source": "MIT News",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
       "category": "Energie & innovatie",
-      "image_query": "preview:elektrisch-vaartuig",
-      "image_alt": "Motorboot op open water (illustratief beeld)"
+      "teaser": "Onderzoekers van MIT en Carnegie Mellon zagen in proeven dat een robot met hun nieuwe geheugensysteem ongeveer 92 procent van de geteste opruimtaken succesvol uitvoerde.",
+      "article_body": [
+        "Een robot die een blokje in een lade moet leggen, moet niet alleen herkennen wat er voor hem ligt. Hij moet ook relevante informatie uit eerdere stappen kunnen gebruiken. Onderzoekers van MIT en Carnegie Mellon ontwikkelden daarvoor een geheugensysteem dat de belangrijkste gegevens uit eerdere waarnemingen bewaart.",
+        {
+          "h2": "Informatie onthouden zonder alles opnieuw te analyseren"
+        },
+        "Tijdens de training helpen grotere AI-modellen bepalen welke details uit beelden en eerdere handelingen belangrijk zijn. Een kleiner model leert vervolgens die informatie compact op te slaan. Bij het uitvoeren van een taak kan de robot daarmee sneller reageren op veranderingen in zijn omgeving.",
+        {
+          "h2": "Een meetbaar verschil in de proeven"
+        },
+        "In virtuele en fysieke tests kon een robotarm in ongeveer 92 procent van de gevallen blokjes oppakken en opbergen. Volgens MIT was dat circa 25 procentpunt hoger dan de eerstvolgende onderzochte aanpak. Dat is een concreet resultaat in een afgebakende taak, geen bewijs dat robots nu zelfstandig alle huishoudelijke of industriële klussen kunnen uitvoeren. Verder onderzoek moet uitwijzen hoe goed het systeem werkt bij andere taken en in minder voorspelbare omgevingen."
+      ],
+      "image_query": "preview:mit-robotgeheugen",
+      "image_alt": "Illustratie van een robot"
+    },
+    {
+      "article_slug": "eu-schonere-industriewarmte",
+      "title": "EU kent 543 miljoen euro toe aan 49 warmte- en waterstofprojecten",
+      "source": "CINEA / Europese Commissie",
+      "url": "https://cinea.ec.europa.eu/news-events/news/innovation-fund-awards-eur543-million-almost-50-heat-and-hydrogen-projects-2026-12-02_en?prefLang=es",
+      "category": "Energie & innovatie",
+      "teaser": "Het Europese Innovatiefonds meldt dat 49 projecten subsidieovereenkomsten ter waarde van 543 miljoen euro hebben gesloten voor schonere industriële warmte en waterstof.",
+      "article_body": [
+        "De Europese uitvoeringsorganisatie CINEA meldde op 2 december dat 49 projecten subsidieovereenkomsten hebben gesloten met een gezamenlijke waarde van 543 miljoen euro. De projecten komen voort uit twee financieringsrondes van het Europese Innovatiefonds die in december 2025 begonnen.",
+        {
+          "h2": "Van plannen naar getekende overeenkomsten"
+        },
+        "Een deel van de projecten is gericht op de warmte die fabrieken bij hun productie nodig hebben. Veel van die warmte wordt nu nog met fossiele brandstoffen opgewekt. De andere ronde gaat over waterstof. Voor de betrokken bedrijven vormen de overeenkomsten een concrete stap richting investeringen in schonere productie.",
+        {
+          "h2": "De uitstootwinst moet nog volgen"
+        },
+        "Het toegekende geld betekent niet dat de installaties al draaien of dat de verwachte uitstootvermindering al is bereikt. De projecten moeten worden gerealiseerd en hun prestaties moeten in de praktijk blijken. Het nieuwe aan dit bericht is dat de financiering voor deze groep projecten daadwerkelijk is vastgelegd. Daarmee komt het uitvoeren van de investeringsplannen dichterbij."
+      ],
+      "image_query": "preview:eu-schonere-industriewarmte",
+      "image_alt": "Industriële machine"
     }
   ],
   "headlines": [
     {
-      "title": "Aanvallen in Oekraïne en Rusland hebben opnieuw levens geëist.",
-      "summary": "Aanvallen in Oekraïne en Rusland hebben opnieuw levens geëist.",
-      "url": "https://apnews.com/article/7402f1781700ef73454a2042c18c89ea",
-      "source": "Associated Press"
+      "title": "Inflatie in november komt in eerste raming uit op 3,4 procent",
+      "url": "https://www.cbs.nl/nl-nl/nieuws/2026/49/inflatie-in-november-3-4-procent-bij-snelle-raming",
+      "source": "CBS",
+      "summary": "In oktober was dat 3,7 procent. De definitieve cijfers verschijnen op 8 december."
     },
     {
-      "title": "Zwitserse kiezers stemden voor beperkingen op knalvuurwerk. De regering en het parlement werken de regels verder uit.",
-      "summary": "Zwitserse kiezers stemden voor beperkingen op knalvuurwerk. De regering en het parlement werken de regels verder uit.",
-      "url": "https://www.reuters.com/world/swiss-vote-ban-noisy-fireworks-2026-11-29/",
-      "source": "Reuters"
+      "title": "Zware regen leidt tot overstromingen in Zuid-Californië",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+      "source": "The Guardian",
+      "summary": "Hevige regen veroorzaakte overstromingen en leidde tot evacuaties en verstoringen van het verkeer."
     },
     {
-      "title": "Uitzonderlijk hoogwater heeft aan de kust van Californië wegen en bedrijven onder water gezet.",
-      "summary": "Uitzonderlijk hoogwater heeft aan de kust van Californië wegen en bedrijven onder water gezet.",
-      "url": "https://www.theguardian.com/us-news/2026/nov/25/california-flooding-high-tides",
-      "source": "The Guardian"
+      "title": "Amerikaanse gezanten zouden senatoren bijpraten over Oekraïne",
+      "url": "https://www.investing.com/news/politics-news/trump-envoys-to-give-classified-us-senate-briefing-as-new-ukraine-talks-loom-5057982",
+      "source": "Reuters",
+      "summary": "Reuters meldde dinsdag dat een besloten briefing op het programma stond, voorafgaand aan nieuwe gesprekken over een mogelijk einde aan de oorlog."
     }
   ]
 }

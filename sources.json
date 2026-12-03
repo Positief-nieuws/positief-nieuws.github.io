@@ -5051,6 +5051,12 @@
       "register_ids": [],
       "channels": [],
       "enabled": false
-    }
+    },
+    {"source_id": "social-steps", "organization_id": "social-steps", "name": "Social Steps", "category": "A", "check_frequency": "manual", "geography": "nl", "enabled": true, "channels": []},
+    {"source_id": "gemeente-maassluis", "organization_id": "gemeente-maassluis", "name": "Gemeente Maassluis", "category": "A", "check_frequency": "manual", "geography": "nl", "enabled": true, "channels": []},
+    {"source_id": "knzb", "organization_id": "knzb", "name": "KNZB", "category": "A", "check_frequency": "manual", "geography": "nl", "enabled": true, "channels": []},
+    {"source_id": "wallis-annenberg-wildlife-crossing", "organization_id": "wallis-annenberg-wildlife-crossing", "name": "Wallis Annenberg Wildlife Crossing", "category": "A", "check_frequency": "manual", "geography": "int", "enabled": true, "channels": []},
+    {"source_id": "uz-gent", "organization_id": "uz-gent", "name": "UZ Gent", "category": "A", "check_frequency": "manual", "geography": "int", "enabled": true, "channels": []},
+    {"source_id": "cinea", "organization_id": "cinea", "name": "CINEA / Europese Commissie", "category": "A", "check_frequency": "manual", "geography": "int", "enabled": true, "channels": []}
   ]
 }

@@ -2246,5 +2246,85 @@
     "photographer": "Unsplash",
     "query": "preview:elektrisch-vaartuig",
     "image_path": "/images/artikelen/2026-11-30/elektrisch-vaartuig.jpg"
+  },
+  "2026-12-03/pensioenopbouw-jongeren": {
+    "query": "preview:pensioenopbouw-jongeren",
+    "image_path": "/images/artikelen/2026-12-03/pensioenopbouw-jongeren.jpg",
+    "photographer": "Pixabay-contributor",
+    "page_url": "https://pixabay.com/photos/money-coins-stack-stacked-coins-2180330/",
+    "source": "Pixabay"
+  },
+  "2026-12-03/meersamen-kaartspel-alkmaar": {
+    "query": "preview:meersamen-kaartspel-alkmaar",
+    "image_path": "/images/artikelen/2026-12-03/meersamen-kaartspel-alkmaar.webp",
+    "caption": "De vijf makers van MeerSamen. Foto aangeleverd door Social Steps."
+  },
+  "2026-12-03/40-woningen-maassluis": {
+    "query": "preview:40-woningen-maassluis",
+    "image_path": "/images/artikelen/2026-12-03/40-woningen-maassluis.jpg",
+    "caption": "Illustratief beeld van woningen in Amsterdam. Foto: OfotoRay via Pixabay."
+  },
+  "2026-12-03/eemvallei-natuur-wandelroutes": {
+    "query": "preview:eemvallei-natuur-wandelroutes",
+    "image_path": "/images/artikelen/2026-12-03/eemvallei-natuur-wandelroutes.jpg",
+    "photographer": "bohdanchreptak",
+    "page_url": "https://pixabay.com/photos/grass-marsh-wetland-environment-5900178/",
+    "source": "Pixabay"
+  },
+  "2026-12-03/wk-kortebaan-estafette-zilver": {
+    "query": "preview:wk-kortebaan-estafette-zilver",
+    "image_path": "/images/artikelen/2026-12-03/wk-kortebaan-estafette-zilver.jpg",
+    "photographer": "Pixabay-bijdrager",
+    "page_url": "https://pixabay.com/photos/swimming-swimmer-female-race-78112/",
+    "source": "Pixabay"
+  },
+  "2026-12-03/kringlooptegoed-almere": {
+    "query": "preview:kringlooptegoed-almere",
+    "image_path": "/images/artikelen/2026-12-03/kringlooptegoed-almere.jpg",
+    "photographer": "Pexels",
+    "page_url": "https://pixabay.com/photos/hangers-clothing-shopping-market-1850082/",
+    "source": "Pixabay"
+  },
+  "2026-12-03/guyana-overdracht-hiv-syfilis": {
+    "query": "preview:guyana-overdracht-hiv-syfilis",
+    "image_path": "/images/artikelen/2026-12-03/guyana-overdracht-hiv-syfilis.jpg",
+    "photographer": "Sanjasy",
+    "page_url": "https://pixabay.com/photos/baby-birth-healthy-baby-child-1531059/",
+    "source": "Pixabay"
+  },
+  "2026-12-03/wildbrug-los-angeles": {
+    "query": "preview:wildbrug-los-angeles",
+    "image_path": "/images/artikelen/2026-12-03/wildbrug-los-angeles.jpg",
+    "photographer": "No-longer-here",
+    "page_url": "https://pixabay.com/photos/cougar-puma-mountain-lion-animal-317030/",
+    "source": "Pixabay"
+  },
+  "2026-12-03/gent-kloppend-donorhart": {
+    "query": "preview:gent-kloppend-donorhart",
+    "image_path": "/images/artikelen/2026-12-03/gent-kloppend-donorhart.jpg",
+    "photographer": "fernandozhiminaicela",
+    "page_url": "https://pixabay.com/photos/treatment-hospital-clinic-medicine-4099432/",
+    "source": "Pixabay"
+  },
+  "2026-12-03/australie-inheemse-rangers": {
+    "query": "preview:australie-inheemse-rangers",
+    "image_path": "/images/artikelen/2026-12-03/australie-inheemse-rangers.jpg",
+    "photographer": "sgrabus",
+    "page_url": "https://pixabay.com/photos/desert-red-sand-australian-outback-1223435/",
+    "source": "Pixabay"
+  },
+  "2026-12-03/mit-robotgeheugen": {
+    "query": "preview:mit-robotgeheugen",
+    "image_path": "/images/artikelen/2026-12-03/mit-robotgeheugen.jpg",
+    "photographer": "geralt",
+    "page_url": "https://pixabay.com/photos/ai-robot-technology-coding-10171006/",
+    "source": "Pixabay"
+  },
+  "2026-12-03/eu-schonere-industriewarmte": {
+    "query": "preview:eu-schonere-industriewarmte",
+    "image_path": "/images/artikelen/2026-12-03/eu-schonere-industriewarmte.jpg",
+    "photographer": "jarmoluk",
+    "page_url": "https://pixabay.com/photos/tube-bender-work-machine-technology-2819136/",
+    "source": "Pixabay"
   }
 }

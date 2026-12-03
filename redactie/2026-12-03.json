@@ -1,0 +1,613 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-03",
+  "news_sha256": "b3b7d6888e3172d8171d9d14bcde23f5ceabd48cd7edf0827a751189b27374ab",
+  "approved": true,
+  "approved_by": "Tom de Haas",
+  "variation_exception_reason": "",
+  "articles": {
+    "nl:pensioenopbouw-jongeren": {
+      "source_id": "cbs",
+      "organization_id": "cbs",
+      "article_url": "https://www.cbs.nl/nl-nl/nieuws/2026/49/meer-jongeren-bouwen-pensioen-op-in-2025",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-02",
+      "event_date": "2026-12-02",
+      "checked_on": "2026-12-03",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "pensioenopbouw-jongeren",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.cbs.nl/nl-nl/nieuws/2026/49/meer-jongeren-bouwen-pensioen-op-in-2025",
+        "claim": "Het CBS registreert 1,39 miljoen pensioenopbouwende jongeren in 2025, tegenover 961.000 in 2023.",
+        "support": "CBS geeft de twee aantallen en noemt de verlaging van de toetredingsleeftijd van 21 naar 18 als belangrijkste verklaring.",
+        "limitations": "Het gaat om pensioenopbouw bij een Nederlands pensioenfonds, geen uitspraak over de hoogte van het pensioen.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratie uit de beoordeelde preview, opgeslagen als /images/artikelen/2026-12-03/pensioenopbouw-jongeren.jpg. Beeldbron https://pixabay.com/photos/money-coins-stack-stacked-coins-2180330/; https://pixabay.com/service/license-summary/."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief doorzocht op onderwerp, slug en exacte artikel-URL. Geen publicatie van dezelfde gebeurtenis gevonden.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Het CBS registreert 1,39 miljoen pensioenopbouwende jongeren in 2025, tegenover 961.000 in 2023.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:meersamen-kaartspel-alkmaar": {
+      "source_id": "social-steps",
+      "organization_id": "social-steps",
+      "article_url": "https://www.socialsteps.nl/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "checked_on": "2026-12-03",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "meersamen-kaartspel-alkmaar",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.socialsteps.nl/",
+        "claim": "Vijf Inholland-studenten ontwikkelden en testten een meertalig gesprekskaartspel.",
+        "support": "Schriftelijk interview van Lucas Klaver namens Social Steps aan de redactie, gedeeld door Tom. Nederlands, Engels, Arabisch, vier categorieën en tests bij buurthuizen en Leger des Heils.",
+        "limitations": "De testervaringen komen van de makers. Langdurig effect op eenzaamheid of contact is niet gemeten.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Vier originele foto’s aangeleverd door Social Steps aan de redactie bij het interview voor dit verhaal. Herkomst bevestigd in de door Tom gedeelde mail."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief doorzocht op onderwerp, slug en exacte artikel-URL. Geen publicatie van dezelfde gebeurtenis gevonden.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Vijf Inholland-studenten ontwikkelden en testten een meertalig gesprekskaartspel.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:40-woningen-maassluis": {
+      "source_id": "gemeente-maassluis",
+      "organization_id": "gemeente-maassluis",
+      "article_url": "https://www.maassluis.nl/40-nieuwe-woningen-opgeleverd-in-maassluis",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-11-30",
+      "event_date": "2026-11-27",
+      "checked_on": "2026-12-03",
+      "dates_checked": true,
+      "new_development": "Maassluis kreeg 40 woningen erbij, waarvan 24 sociale huurappartementen.",
+      "older_exception_reason": "",
+      "topic_id": "40-woningen-maassluis",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.maassluis.nl/40-nieuwe-woningen-opgeleverd-in-maassluis",
+        "claim": "Maassluis kreeg 40 woningen erbij, waarvan 24 sociale huurappartementen.",
+        "support": "Gemeente bevestigt sleuteloverdrachten 26 en 27 november en twintig lokale huishoudens in het huurcomplex.",
+        "limitations": "Dit zijn twee plaatselijke projecten. Straatinrichting bij de koopwoningen volgt nog.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "Illustratie uit de beoordeelde preview, opgeslagen als /images/artikelen/2026-12-03/40-woningen-maassluis.jpg. Beeldbron https://pixabay.com/photos/amsterdam-houses-city-architecture-7053639/; https://pixabay.com/service/license-summary/."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief doorzocht op onderwerp, slug en exacte artikel-URL. Geen publicatie van dezelfde gebeurtenis gevonden.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Maassluis kreeg 40 woningen erbij, waarvan 24 sociale huurappartementen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:eemvallei-natuur-wandelroutes": {
+      "source_id": "nature-today",
+      "organization_id": "nature-today",
+      "article_url": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36111",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-11-28",
+      "event_date": "2026-11-28",
+      "checked_on": "2026-12-03",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "eemvallei-natuur-wandelroutes",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36111",
+        "claim": "Ruim 12 miljoen euro is beschikbaar gemaakt voor de eerste groenprojecten in de zuidelijke Eemvallei.",
+        "support": "De publicatie van Provincie Utrecht bij Nature Today bevestigt afronding van de verkenning en het bedrag uit maatregelpakket 1.",
+        "limitations": "Financiering en programma zijn bereikt. De beschreven wandelroutes en natuurprojecten moeten nog worden uitgevoerd.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratie uit de beoordeelde preview, opgeslagen als /images/artikelen/2026-12-03/eemvallei-natuur-wandelroutes.jpg. Beeldbron https://pixabay.com/photos/grass-marsh-wetland-environment-5900178/; https://pixabay.com/service/license-summary/."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief doorzocht op onderwerp, slug en exacte artikel-URL. Geen publicatie van dezelfde gebeurtenis gevonden.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Ruim 12 miljoen euro is beschikbaar gemaakt voor de eerste groenprojecten in de zuidelijke Eemvallei.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:wk-kortebaan-estafette-zilver": {
+      "source_id": "knzb",
+      "organization_id": "knzb",
+      "article_url": "https://www.knzb.nl/nieuws/wk-beijing-dag-1-van-westering-zwemt-nederlands-record-bij-start-wk-korte-baan",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "checked_on": "2026-12-03",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "wk-kortebaan-estafette-zilver",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.knzb.nl/nieuws/wk-beijing-dag-1-van-westering-zwemt-nederlands-record-bij-start-wk-korte-baan",
+        "claim": "Nederlandse zwemsters wonnen WK-zilver met een Europees record op de 4 × 100 m vrij.",
+        "support": "KNZB noemt de vier zwemmers, tijd 3.25,51, zilver en het Europese record.",
+        "limitations": "Uitslag van één estafette in het WK kortebaan.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratie uit de beoordeelde preview, opgeslagen als /images/artikelen/2026-12-03/wk-kortebaan-estafette-zilver.jpg. Beeldbron https://pixabay.com/photos/swimming-swimmer-female-race-78112/; https://pixabay.com/service/license-summary/."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief doorzocht op onderwerp, slug en exacte artikel-URL. Geen publicatie van dezelfde gebeurtenis gevonden.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Nederlandse zwemsters wonnen WK-zilver met een Europees record op de 4 × 100 m vrij.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 1
+      }
+    },
+    "nl:kringlooptegoed-almere": {
+      "source_id": "omroep-flevoland",
+      "organization_id": "omroep-flevoland",
+      "article_url": "https://www.omroepflevoland.nl/nieuws/532860/almeerders-met-stadspas-kunnen-gratis-kringloopwinkelen-rond-feestdagen",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-11-26",
+      "event_date": "2026-11-25",
+      "checked_on": "2026-12-03",
+      "dates_checked": true,
+      "new_development": "Pashouders in Almere krijgen 25 euro per volwassene of 20 euro per kind voor kringloopwinkels.",
+      "older_exception_reason": "",
+      "topic_id": "kringlooptegoed-almere",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.omroepflevoland.nl/nieuws/532860/almeerders-met-stadspas-kunnen-gratis-kringloopwinkelen-rond-feestdagen",
+        "claim": "Pashouders in Almere krijgen 25 euro per volwassene of 20 euro per kind voor kringloopwinkels.",
+        "support": "Omroep Flevoland noemt bedragen en vier winkels. Stadspas Almere bevestigt dat de tegoeden tot en met 31 december geldig zijn.",
+        "limitations": "Alleen voor in aanmerking komende pashouders, beperkte winkels en beperkte periode.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratie uit de beoordeelde preview, opgeslagen als /images/artikelen/2026-12-03/kringlooptegoed-almere.jpg. Beeldbron https://pixabay.com/photos/hangers-clothing-shopping-market-1850082/; https://pixabay.com/service/license-summary/."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief doorzocht op onderwerp, slug en exacte artikel-URL. Geen publicatie van dezelfde gebeurtenis gevonden.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Pashouders in Almere krijgen 25 euro per volwassene of 20 euro per kind voor kringloopwinkels.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 1,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:guyana-overdracht-hiv-syfilis": {
+      "source_id": "who",
+      "organization_id": "who",
+      "article_url": "https://www.who.int/tokelau/news/detail-global/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "checked_on": "2026-12-03",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "guyana-overdracht-hiv-syfilis",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.who.int/tokelau/news/detail-global/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis",
+        "claim": "WHO maakte de eliminatie van hiv- en syfilisoverdracht van moeder op kind als volksgezondheidsprobleem in Guyana bekend.",
+        "support": "WHO en PAHO bevestigen de internationale erkenning en het samenbrengen van tests, behandeling en opvolging.",
+        "limitations": "Eliminatie onder de WHO-drempel verschilt van nul overdracht. Monitoring blijft nodig.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratie uit de beoordeelde preview, opgeslagen als /images/artikelen/2026-12-03/guyana-overdracht-hiv-syfilis.jpg. Beeldbron https://pixabay.com/photos/baby-birth-healthy-baby-child-1531059/; https://pixabay.com/service/license-summary/."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief doorzocht op onderwerp, slug en exacte artikel-URL. Geen publicatie van dezelfde gebeurtenis gevonden.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "WHO maakte de eliminatie van hiv- en syfilisoverdracht van moeder op kind als volksgezondheidsprobleem in Guyana bekend.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:wildbrug-los-angeles": {
+      "source_id": "wallis-annenberg-wildlife-crossing",
+      "organization_id": "wallis-annenberg-wildlife-crossing",
+      "article_url": "https://101wildlifecrossing.org/",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-02",
+      "event_date": "2026-12-02",
+      "checked_on": "2026-12-03",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "wildbrug-los-angeles",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://101wildlifecrossing.org/",
+        "claim": "De wildbrug over tien rijstroken van US 101 opende op 2 december.",
+        "support": "De projectorganisatie vermeldt opening op 2 december. Het openingsverslag bevestigt de lintceremonie bij de voltooide verbinding.",
+        "limitations": "Langdurig gebruik en effecten op populaties moeten uit monitoring blijken.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratie uit de beoordeelde preview, opgeslagen als /images/artikelen/2026-12-03/wildbrug-los-angeles.jpg. Beeldbron https://pixabay.com/photos/cougar-puma-mountain-lion-animal-317030/; https://pixabay.com/service/license-summary/."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief doorzocht op onderwerp, slug en exacte artikel-URL. Geen publicatie van dezelfde gebeurtenis gevonden.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De wildbrug over tien rijstroken van US 101 opende op 2 december.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:gent-kloppend-donorhart": {
+      "source_id": "uz-gent",
+      "organization_id": "uz-gent",
+      "article_url": "https://www.uzgent.be/nl/nieuws/uz-gent-houdt-donorhart-kloppend-tot-transplantatie",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "checked_on": "2026-12-03",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "gent-kloppend-donorhart",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.uzgent.be/nl/nieuws/uz-gent-houdt-donorhart-kloppend-tot-transplantatie",
+        "claim": "UZ Gent maakte een succesvolle eerste Belgische toepassing bekend met een kloppend donorhart tijdens vervoer.",
+        "support": "UZ Gent bevestigt de ingreep, het transport en de warme perfusie. Als gebeurtenis is de bekendmaking gebruikt.",
+        "limitations": "UZ Gent noemt de ingreep recent zonder precieze operatiedatum. Verwachtingen over extra transplantaties zijn geen gemeten resultaat.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratie uit de beoordeelde preview, opgeslagen als /images/artikelen/2026-12-03/gent-kloppend-donorhart.jpg. Beeldbron https://pixabay.com/photos/treatment-hospital-clinic-medicine-4099432/; https://pixabay.com/service/license-summary/."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief doorzocht op onderwerp, slug en exacte artikel-URL. Geen publicatie van dezelfde gebeurtenis gevonden.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "UZ Gent maakte een succesvolle eerste Belgische toepassing bekend met een kloppend donorhart tijdens vervoer.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:australie-inheemse-rangers": {
+      "source_id": "mongabay",
+      "organization_id": "mongabay",
+      "article_url": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "checked_on": "2026-12-03",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "australie-inheemse-rangers",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://earthshotprize.org/winners-finalists/indigenous-desert-alliance/",
+        "claim": "De Indigenous Desert Alliance coördineert 70 rangerteams en heeft circa 885 rangers opgeleid.",
+        "support": "Mongabay publiceerde de toelichting van de organisatie. De Earthshot-fiche bevestigt 70 teams, 885 opgeleide rangers en grond- en luchtbeheer.",
+        "limitations": "De omvang van het netwerk geeft geen afzonderlijke meting van het effect op bedreigde soorten.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratie uit de beoordeelde preview, opgeslagen als /images/artikelen/2026-12-03/australie-inheemse-rangers.jpg. Beeldbron https://pixabay.com/photos/desert-red-sand-australian-outback-1223435/; https://pixabay.com/service/license-summary/."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief doorzocht op onderwerp, slug en exacte artikel-URL. Geen publicatie van dezelfde gebeurtenis gevonden.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De Indigenous Desert Alliance coördineert 70 rangerteams en heeft circa 885 rangers opgeleid.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 1,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:mit-robotgeheugen": {
+      "source_id": "mit-news",
+      "organization_id": "mit-news",
+      "article_url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "checked_on": "2026-12-03",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "mit-robotgeheugen",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+        "claim": "Workspace Models haalden ongeveer 92 procent succesvolle opruimtaken in robotproeven.",
+        "support": "MIT CSAIL bevestigt virtuele en fysieke tests met blokjes en circa 25 procentpunt voorsprong op de eerstvolgende aanpak.",
+        "limitations": "Uitkomst geldt voor een afgebakende experimenttaak, niet voor algemeen gebruik.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratie uit de beoordeelde preview, opgeslagen als /images/artikelen/2026-12-03/mit-robotgeheugen.jpg. Beeldbron https://pixabay.com/photos/ai-robot-technology-coding-10171006/; https://pixabay.com/service/license-summary/."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief doorzocht op onderwerp, slug en exacte artikel-URL. Geen publicatie van dezelfde gebeurtenis gevonden.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Workspace Models haalden ongeveer 92 procent succesvolle opruimtaken in robotproeven.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:eu-schonere-industriewarmte": {
+      "source_id": "cinea",
+      "organization_id": "cinea",
+      "article_url": "https://cinea.ec.europa.eu/news-events/news/innovation-fund-awards-eur543-million-almost-50-heat-and-hydrogen-projects-2026-12-02_en?prefLang=es",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-02",
+      "event_date": "2026-12-02",
+      "checked_on": "2026-12-03",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "eu-schonere-industriewarmte",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://cinea.ec.europa.eu/news-events/news/innovation-fund-awards-eur543-million-almost-50-heat-and-hydrogen-projects-2026-12-02_en?prefLang=es",
+        "claim": "49 projecten tekenden voor gezamenlijk 543 miljoen euro uit het Innovatiefonds.",
+        "support": "CINEA specificeert 44 warmteprojecten voor 272 miljoen euro en vijf waterstofprojecten voor 271 miljoen euro.",
+        "limitations": "Overeenkomsten zijn getekend. Verwachte emissiewinst en operationele capaciteit moeten nog worden bereikt.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratie uit de beoordeelde preview, opgeslagen als /images/artikelen/2026-12-03/eu-schonere-industriewarmte.jpg. Beeldbron https://pixabay.com/photos/tube-bender-work-machine-technology-2819136/; https://pixabay.com/service/license-summary/."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief doorzocht op onderwerp, slug en exacte artikel-URL. Geen publicatie van dezelfde gebeurtenis gevonden.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "49 projecten tekenden voor gezamenlijk 543 miljoen euro uit het Innovatiefonds.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "headlines:0": {
+      "source_id": "cbs",
+      "organization_id": "cbs",
+      "article_url": "https://www.cbs.nl/nl-nl/nieuws/2026/49/inflatie-in-november-3-4-procent-bij-snelle-raming",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "checked_on": "2026-12-03",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "actualiteit-2026-12-03-0",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.cbs.nl/nl-nl/nieuws/2026/49/inflatie-in-november-3-4-procent-bij-snelle-raming",
+        "claim": "CBS raamt de inflatie in november op 3,4 procent, na 3,7 procent in oktober.",
+        "support": "CBS publiceerde op 1 december een snelle raming en kondigde definitieve cijfers op 8 december aan.",
+        "limitations": "Voorlopige raming op basis van onvolledige brongegevens.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief doorzocht op onderwerp, slug en exacte artikel-URL. Geen publicatie van dezelfde gebeurtenis gevonden.",
+        "new_fact": ""
+      }
+    },
+    "headlines:1": {
+      "source_id": "the-guardian",
+      "organization_id": "the-guardian",
+      "article_url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "checked_on": "2026-12-03",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "actualiteit-2026-12-03-1",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+        "claim": "Zware regen veroorzaakte overstromingen, evacuaties en verkeersproblemen in Zuid-Californië.",
+        "support": "Verslag van de storm noemt overstromingen in de regio Los Angeles, evacuatie in Camarillo, en wegafsluitingen. AP bevestigt die hoofdlijnen.",
+        "limitations": "De actualiteit vat de directe gevolgen samen. De volledige schade was nog niet bekend.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief doorzocht op onderwerp, slug en exacte artikel-URL. Geen publicatie van dezelfde gebeurtenis gevonden.",
+        "new_fact": ""
+      }
+    },
+    "headlines:2": {
+      "source_id": "reuters-com",
+      "organization_id": "reuters-com",
+      "article_url": "https://www.investing.com/news/politics-news/trump-envoys-to-give-classified-us-senate-briefing-as-new-ukraine-talks-loom-5057982",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "checked_on": "2026-12-03",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "actualiteit-2026-12-03-2",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.investing.com/news/politics-news/trump-envoys-to-give-classified-us-senate-briefing-as-new-ukraine-talks-loom-5057982",
+        "claim": "Reuters meldde dat twee Amerikaanse gezanten voor een besloten Senaatsbriefing gepland stonden.",
+        "support": "Het artikel citeert commissievoorzitter Jim Risch over de briefing en de onderhandelingen.",
+        "limitations": "Het bericht bevestigt het geplande overleg, niet wat er tijdens de besloten vergadering is gezegd.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief doorzocht op onderwerp, slug en exacte artikel-URL. Geen publicatie van dezelfde gebeurtenis gevonden.",
+        "new_fact": ""
+      }
+    }
+  }
+}
