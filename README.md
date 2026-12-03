@@ -32,6 +32,31 @@ Gebruik Python 3.13 en Node 22, zoals in GitHub Actions.
 - Oude onderwerp-URLs en concept-URLs zijn redirects; oude conceptdata blijven
   beschikbaar in `nieuws-2026-10-12-CONCEPT.json` als historisch redactioneel record.
 
+## Eigenaarschap van templates en kwaliteitsregels
+
+Gebruik bestaande generatoren en componenten; maak geen aparte HTML-versie van
+een reguliere editie of nieuwsbrief. Een technische wijziging hoort niet in
+het editiebestand en niet in een historische bewijsregistratie.
+
+| Onderdeel | Bron van waarheid |
+| --- | --- |
+| Kop, teaser, artikeltekst, bron, categorie, beeldkeuze | nieuws.json en bijbehorende edities/YYYY-MM-DD.json |
+| Artikelstructuur, SEO, archief, onderwerpen, server-rendered homepage | build_editions.py |
+| Volgorde van acties onder het artikel | article_layout.py |
+| Inschrijfformulieren en contextuele artikeloproep | newsletter_conversion.py (article_intro_markup, block, contextual_markup) |
+| Deelcomponenten | social_sharing.py, social-sharing.js en social-sharing.css |
+| Gedeelde vormgeving en winterversiering | site-theme.css en winter-season.css |
+| Nieuwsbriefconcept en e-mailopmaak | kit_draft.py; geen tweede bron voor nieuwsinhoud |
+| Categorieën | categories.py |
+| Redactionele voorkeuren en harde kwaliteitsgrenzen | REDACTIE.txt, selection_preferences.json, editorial_policy.json |
+| Bewijsdossier, preview en expliciete goedkeuring | prepare_dossier.py, editorial_check.py, publish_edition.py |
+
+Een reguliere build verwerkt ook het archief, onder andere vanwege gerelateerde
+artikelen, onderwerpen en zoekindex. Behoud dit totdat een gerichte
+afhankelijkheidsanalyse en regressietests aantonen dat een kleinere build
+dezelfde relevante uitvoer oplevert. Werk herbruikbare componenten op hun
+eigen plek bij, niet in afzonderlijke gegenereerde artikelpagina's.
+
 ## Lokaal controleren
 
 ```sh

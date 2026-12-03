@@ -13,6 +13,7 @@ from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
 from simple_analytics_badge import badge_html
+from newsletter_conversion import article_intro_markup
 from reader_question import edition_markup as reader_question_edition, home_markup as reader_question_home
 from tip_invitation import block as tip_invitation, apply_home as apply_home_tip
 from reader_discoveries import is_reader_tip, collect as collect_reader_discoveries, refresh as refresh_reader_discoveries
@@ -951,7 +952,7 @@ def render_article_page(item, date_value, related_records=None, image_data=None,
       {reader_tip_html(item, date_value, detail=True)}
       {f'<p class="article-deck">{teaser}</p>' if teaser else ''}
       <div class="article-meta"><span>{esc(date_text)}</span><span>Bron: {source}</span></div>
-      <!-- newsletter:article_intro:start --><p class="pn-newsletter-link">Meer van dit soort nieuws? <a href="#nieuwsbrief" data-newsletter-cta="article_intro">Ontvang onze gratis algemene nieuwsbrief.</a></p><!-- newsletter:article_intro:end -->
+      {article_intro_markup(category_raw)}
       {image_html}
       <div class="article-rule"></div>
       <article class="article-copy">{body_html}</article>

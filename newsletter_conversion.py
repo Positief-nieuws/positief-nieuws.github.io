@@ -48,7 +48,7 @@ def apply(phase=3):
             s=s.replace('<!-- newsletter:home_hero:start --><section','<section').replace('</section><!-- newsletter:home_hero:end --></div>','</section></div>')
         if phase>=2 and page=='article':
             m=re.search(r'<div class="article-meta".*?</div>',s,re.S)
-            if m:s=s[:m.end()]+'<!-- newsletter:article_intro:start --><p class="pn-newsletter-link">Meer van dit soort nieuws? <a href="#nieuwsbrief" data-newsletter-cta="article_intro">Ontvang onze gratis nieuwsbrief.</a></p><!-- newsletter:article_intro:end -->'+s[m.end():]
+            if m:s=s[:m.end()]+article_intro_markup()+s[m.end():]
         if phase>=2 and page=='topic':
             items=list(re.finditer(r'<article class="article".*?</article>',s,re.S))
             if items:
@@ -123,6 +123,16 @@ CONTEXT_INTRO = ('Ontvang onze gratis algemene nieuwsbrief: iedere maandag en do
                  'Plus belangrijke ontwikkelingen om bij te blijven.')
 
 
+def article_intro_markup(category=""):
+    """One article signup invitation for generation and historical refresh."""
+    from categories import canonical_category
+    intro = CONTEXT_COPY.get(canonical_category(category) or "", ('Meer goed nieuws volgen?', ''))[0]
+    return ('<!-- newsletter:article_intro:start --><p class="pn-newsletter-link">'
+            + escape(intro)
+            + ' <a href="#nieuwsbrief" data-newsletter-cta="article_intro">Ontvang onze gratis algemene nieuwsbrief.</a></p>'
+            + '<!-- newsletter:article_intro:end -->')
+
+
 def contextual_markup(markup, category, article=False):
     """Only replace copy in the existing component; retain POST, IDs and metadata."""
     title = CONTEXT_COPY.get(category, ('Meer goed nieuws volgen?',
@@ -154,10 +164,8 @@ def apply_contextual():
             match = re.search(r'window.sa_metadata = Object.assign\(\{\}, window.sa_metadata, (\{.*?\})\);', s)
             metadata = json.loads(match[1]) if match else {}
             category = canonical_category(metadata.get('category', '')) or ''
-            intro = CONTEXT_COPY.get(category, ('Meer goed nieuws volgen?', ''))[0]
-            s = re.sub(r'(<!-- newsletter:article_intro:start -->).*?(<!-- newsletter:article_intro:end -->)',
-                       lambda m: m[1] + '<p class="pn-newsletter-link">' + escape(intro) +
-                       ' <a href="#nieuwsbrief" data-newsletter-cta="article_intro">Ontvang onze gratis algemene nieuwsbrief.</a></p>' + m[2], s, flags=re.S)
+            s = re.sub(r'<!-- newsletter:article_intro:start -->.*?<!-- newsletter:article_intro:end -->',
+                       lambda _: article_intro_markup(category), s, flags=re.S)
             s = re.sub(r'<section\b[^>]*class="pn-newsletter article-newsletter"[^>]*>.*?</section>',
                        lambda m: contextual_markup(m[0], category, article=True), s, flags=re.S)
         else:
