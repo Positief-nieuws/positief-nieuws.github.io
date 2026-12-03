@@ -1,7 +1,7 @@
 # Positief nieuws: selectie is het kernproduct
 Lees vóór iedere editie REDACTIE.txt en selection_preferences.json. De huidige voorkeuren van de opdrachtgever in de chat gaan voor.
 
-1. Gebruik het geüploade `kandidaten.json`. Kies uit `all_candidates` zes Nederlandse en zes internationale verhalen op nieuwswaarde, betrouwbaarheid, actualiteit, variatie en relevantie. Lees de oorspronkelijke bronnen en geef per keuze een korte motivatie.
+1. Volg de compacte selectieroute in REDACTIE.txt §1. Gebruik de actuele bronrun (`kandidaten.json`), verken ook buiten beide top40-lijsten, lees en vergelijk de oorspronkelijke bronnen voor zes NL- en zes internationale keuzes en minimaal drie reserves per regio. Presenteer NL eerst met per keuze een concrete motivatie en geef de reserves meteen mee. Leg werkelijk beoordeelde reikwijdte en resterende dekkingsgaten compact vast; hergebruik brononderzoek voor het bewijsdossier. Geen standaardscore of onbewezen claim van volledige brondekking.
 2. Verwerk vervangingen, eigen tips en volgorde. Behoud goedgekeurde onderdelen en wacht op selectieakkoord.
 3. Controleer bronnen, datums, beeldrechten, de beelden en de inhoud vóór je de definitieve preview toont. Bouw de homepage, editiepagina en twaalf artikelpagina’s met de bestaande generator vanuit één editiebestand. Neem drie actualiteiten, de persoonlijke noot en de opgeslagen beeldkeuzes op. Lever een lokaal te openen preview. Bouw bij correcties opnieuw en gebruik de nieuwste preview.
 4. Pas na ‘Zet live’ voor die preview: leg het akkoord vast in het dossier, verifieer de lokale publicatiebestanden en publiceer die in één wijziging. Controleer vervolgens de veertien live pagina’s. Na een geslaagde reguliere deployment zet GitHub het Kit-concept klaar.

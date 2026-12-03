@@ -93,6 +93,10 @@ class SelectionTests(unittest.TestCase):
             self.assertEqual(len(output['nl_candidates']),40);self.assertEqual(len(output['all_candidates']),60)
             self.assertFalse(output['meta']['editorial_coverage_complete'])
             self.assertNotIn('approved',output)
+            contract = output['review_contract']
+            self.assertIn('REDACTIE.txt', contract['required_before_concept'])
+            self.assertEqual(contract['full_audit_tool'], 'selection_check.py')
+            self.assertFalse(contract['shortlist_is_exhaustive'])
 
     def test_broad_and_targeted_search_keep_recent_prior_discoveries(self):
         src={**collector.SOURCES[0],'mode':'google_site','domain':'example.invalid','language':'nl'}
