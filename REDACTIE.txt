@@ -43,11 +43,11 @@ Vul per bericht in:
 Score voor 12 positieve verhalen: vijf gehele scores van 0–2 voor positieve waarde, bewijs, actualiteit, relevantie en originaliteit. Minimum 7/10 én alle vereiste controles. positive_result en verklaring moeten aantoonbare vooruitgang beschrijven. De score is een hulpmiddel; ontbrekend bewijs blijft een stopreden.
 
 4. PUBLICATIE
-‘Zet live’ geldt voor de laatst beoordeelde preview. Zet pas dan approved: true en approved_by in het bewijsdossier. De controle heeft het dossier vóór de preview al via news_sha256 aan het editiebestand gebonden. Maak geen wijzigingen aan de editie tijdens de publicatie. Neem alleen de bestanden van de editie mee, inclusief het dossier, de beelden en de gebouwde pagina’s.
+‘Zet live’ geldt voor de laatst beoordeelde preview. Alleen na dit expliciete akkoord van de opdrachtgever: gebruik één lokaal commando om de exacte preview te verifiëren en approved/approved_by vast te leggen. Gebruik de werkelijke naam van degene die akkoord gaf, niet de naam van de AI-redactie. Het dossier is vóór de preview al via news_sha256 aan het editiebestand gebonden. Maak geen wijzigingen aan de editie tijdens de publicatie. Neem alleen de bestanden van de editie mee, inclusief het dossier, de beelden en de gebouwde pagina’s.
 
-  python publish_edition.py --verify
+  python publish_edition.py --approve-and-verify "Naam opdrachtgever"
 
-Deze controle verifieert het akkoord en vergelijkt de bestanden en het bewijsdossier met de gecontroleerde preview. Na een geslaagde controle commit je alle gecontroleerde bestanden samen. GitHub Actions blijft de redactionele en technische controles uitvoeren. Bouw de pagina’s daarna niet opnieuw. Gebruik bij een gewijzigde main een schone publicatiebasis, behoud de goedgekeurde inhoud en controleer of de te publiceren pagina’s nog overeenkomen. Vraag uitsluitend nieuw redactioneel akkoord als de beoordeelde inhoud of opmaak verandert.
+Dit commando vergelijkt eerst de bestanden en het bewijsdossier met de gecontroleerde preview, legt alleen bij overeenstemming het akkoord vast en controleert opnieuw. Het commit, pusht en verstuurt niets. Als het akkoord al eerder is vastgelegd, blijft python publish_edition.py --verify beschikbaar. Na een geslaagde controle commit je alle gecontroleerde bestanden samen. GitHub Actions blijft de redactionele en technische controles uitvoeren. Bouw de pagina’s daarna niet opnieuw. Gebruik bij een gewijzigde main een schone publicatiebasis, behoud de goedgekeurde inhoud en controleer of de te publiceren pagina’s nog overeenkomen. Vraag uitsluitend nieuw redactioneel akkoord als de beoordeelde inhoud of opmaak verandert.
 
 GitHub-overdracht:
 - Gebruik een normale Git-push als de sessie al schrijfrechten heeft. Test bij twijfel eerst met een niet-interactieve `git push --dry-run` naar de bedoelde branch. Gebruik de normale branchbeveiliging.

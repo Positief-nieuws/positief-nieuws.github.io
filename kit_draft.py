@@ -644,20 +644,28 @@ def run_release(event, current, previous, repository):
         return None
 
     from editorial_check import check
+    from time import perf_counter
+    started = perf_counter()
     dossier = json.loads((Path("redactie") / f"{edition}.json").read_text(encoding="utf-8"))
     report = check(data, dossier, require_selection=False)
     if not report["ready"]:
         raise ValueError("Redactionele controle: " + "; ".join(report["errors"]))
     if Path("edities", f"{edition}.json").read_bytes() != NEWS_FILE.read_bytes():
         raise ValueError("Archief en homepage gebruiken verschillende editiebestanden")
+    print(f"Redactionele en archiefcontrole: {perf_counter() - started:.2f} s.", flush=True)
+    started = perf_counter()
     check_live(data, nl + international)
+    print(f"Livecontrole 14 pagina's en editiedata: {perf_counter() - started:.2f} s.", flush=True)
     api_key = os.environ.get("KIT_API_KEY")
     if not api_key:
         raise ValueError("GitHub-secret KIT_API_KEY ontbreekt")
-    return create_draft(
+    started = perf_counter()
+    draft = create_draft(
         api_key, build_subject(data), build_body(data, nl, international, headlines),
         data, build_preheader(data, nl),
     )
+    print(f"Kit-concept opbouwen en bevestigen: {perf_counter() - started:.2f} s.", flush=True)
+    return draft
 
 
 def main():

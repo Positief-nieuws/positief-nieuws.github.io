@@ -84,7 +84,11 @@ Een echte inschrijving/verzending is een aparte handeling.
 `.github/workflows/analytics-policy.yml` bouwt en test elke pull request.
 `daily-news.yml` verzamelt uitsluitend kandidaten. `publish_edition.py` bouwt de preview en alle publicatiebestanden lokaal
 uit hetzelfde editiebestand. Vóór de preview controleert het script het
-bewijsdossier. Na akkoord verifieert het de exacte preview en het akkoord. Publiceer de complete editie in één commit. GitHub Pages
+bewijsdossier. Alleen na expliciet akkoord op de exacte preview combineert
+`python publish_edition.py --approve-and-verify "Naam opdrachtgever"` verificatie
+en vastlegging van het akkoord. Dit commando pusht of verstuurt niets; het
+bestaande `--verify` blijft bruikbaar voor reeds geregistreerd akkoord.
+Publiceer de complete editie in één commit. GitHub Pages
 publiceert de gecommitte bestanden. De editiecontrole in Actions bouwt geen
 pagina’s en wijzigt de commit niet. Na een geslaagde reguliere Pages-deployment van
 een nieuwe editie maakt `kit-draft.yml` één privéconcept in Kit.

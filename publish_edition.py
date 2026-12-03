@@ -161,14 +161,32 @@ def check_files():
     return day, files
 
 
-def verify():
+def verify(approved_by=None):
+    """Check the exact preview before optionally recording explicit owner approval."""
     started = perf_counter()
+    if approved_by is not None and not approved_by.strip():
+        raise ValueError("Naam bij expliciete goedkeuring ontbreekt.")
     day, files = check_files()
     expected = json.loads(preview_record().read_text(encoding="utf-8"))
     git("add", "-A")
     if snapshot(day, files) != expected:
         raise ValueError("De publicatiebestanden wijken af van de preview. Maak een nieuwe preview.")
-    dossier = json.loads(dossier_path(day).read_bytes())
+    path = dossier_path(day)
+    dossier = json.loads(path.read_bytes())
+    if approved_by is not None:
+        # Only the approval fields are excluded from the preview digest.
+        # Do not rebuild, commit, push or call Kit from this command.
+        dossier.update(approved=True, approved_by=approved_by.strip())
+        temporary = path.with_suffix(".approval.tmp")
+        try:
+            with temporary.open("x", encoding="utf-8") as handle:
+                handle.write(json.dumps(dossier, ensure_ascii=False, indent=2) + "\n")
+            temporary.replace(path)
+        finally:
+            temporary.unlink(missing_ok=True)
+        git("add", "--", str(path))
+        if snapshot(day, files) != expected:
+            raise ValueError("Publicatiebestanden gewijzigd tijdens goedkeuring. Publiceer niet.")
     if dossier.get("approved") is not True or not str(dossier.get("approved_by") or "").strip():
         raise ValueError("Expliciete goedkeuring voor deze preview ontbreekt.")
     print(f"Goedgekeurde bestanden komen overeen met de gecontroleerde preview ({perf_counter() - started:.2f} s).")
@@ -179,6 +197,7 @@ def main():
     action = parser.add_mutually_exclusive_group(required=True)
     action.add_argument("--prepare", type=Path, metavar="EDITIE_JSON")
     action.add_argument("--verify", action="store_true")
+    action.add_argument("--approve-and-verify", metavar="NAAM", help="Alleen na expliciet akkoord op deze preview: verifieer en registreer akkoord; publiceert niets.")
     action.add_argument("--check-files", action="store_true")
     parser.add_argument("--dossier", type=Path, metavar="DOSSIER_JSON")
     args = parser.parse_args()
@@ -193,7 +212,7 @@ def main():
         elif args.check_files:
             check_files()
         else:
-            verify()
+            verify(args.approve_and_verify)
     except (OSError, ValueError, subprocess.CalledProcessError) as exc:
         parser.exit(1, f"Editiecontrole: {exc}\n")
 
