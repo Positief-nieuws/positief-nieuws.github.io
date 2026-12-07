@@ -1,0 +1,613 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-07",
+  "news_sha256": "019d8bef493d0ff84c9a92313ef1738e0b1d0f286257a2833cee952e618ddf29",
+  "approved": true,
+  "approved_by": "Tom de Haas",
+  "variation_exception_reason": "",
+  "articles": {
+    "nl:broeikasgas": {
+      "source_id": "cbs",
+      "organization_id": "cbs",
+      "article_url": "https://www.cbs.nl/nl-nl/nieuws/2026/49/minder-uitstoot-broeikasgassen-dan-in-1990-ondanks-groei-bevolking-en-economie",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-04",
+      "event_date": "2025-12-31",
+      "checked_on": "2026-12-07",
+      "dates_checked": true,
+      "new_development": "CBS-milieurekeningen: 249,2 naar 194,8 megaton CO₂-equivalent; analyse wijst op lager energiegebruik per euro.",
+      "older_exception_reason": "",
+      "topic_id": "broeikasgas",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.cbs.nl/nl-nl/nieuws/2026/49/minder-uitstoot-broeikasgassen-dan-in-1990-ondanks-groei-bevolking-en-economie",
+        "claim": "Nederlandse economie stoot 22 procent minder broeikasgas uit dan in 1990",
+        "support": "CBS-milieurekeningen: 249,2 naar 194,8 megaton CO₂-equivalent; analyse wijst op lager energiegebruik per euro.",
+        "limitations": "Internationale lucht- en scheepvaart tellen mee; 2025 steeg tegenover 2024.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Door Positief Nieuws met OpenAI ImageGen voor deze preview gegenereerde illustratie. Bestand: /images/artikelen/2026-12-07/broeikasgas-hd.jpg. Gelabeld als AI-illustratie in het artikel."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op dezelfde URL, titel en hetzelfde concrete nieuwsfeit.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "CBS-milieurekeningen: 249,2 naar 194,8 megaton CO₂-equivalent; analyse wijst op lager energiegebruik per euro.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:drentse-hartzorg": {
+      "source_id": "wza",
+      "organization_id": "wza",
+      "article_url": "https://www.wza.nl/actueel/nieuws/goede-en-betaalbare-cardiologische-zorg-zo-houden-we-die-toegankelijk",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-02",
+      "event_date": "2026-12-02",
+      "checked_on": "2026-12-07",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "drentse-hartzorg",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.wza.nl/actueel/nieuws/goede-en-betaalbare-cardiologische-zorg-zo-houden-we-die-toegankelijk",
+        "claim": "Drentse huisartsen winnen ruim 1.000 uur door hartzorg anders te organiseren",
+        "support": "WZA meldt meer dan twintig veranderingen en meer dan duizend vrijgemaakte uren in de huisartsenzorg; Assenstad berichtte hierover op 2 december.",
+        "limitations": "Programmarapportage van initiatiefnemer; geen cijfers voor wachttijden.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Door Positief Nieuws met OpenAI ImageGen voor deze preview gegenereerde illustratie. Bestand: /images/artikelen/2026-12-07/drentse-hartzorg.jpg. Gelabeld als AI-illustratie in het artikel."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op dezelfde URL, titel en hetzelfde concrete nieuwsfeit.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "WZA meldt meer dan twintig veranderingen en meer dan duizend vrijgemaakte uren in de huisartsenzorg; Assenstad berichtte hierover op 2 december.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:haarlem-huurwoningen": {
+      "source_id": "elan-wonen",
+      "organization_id": "elan-wonen",
+      "article_url": "https://www.elanwonen.nl/projecten/project-pasteur",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "checked_on": "2026-12-07",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "haarlem-huurwoningen",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.elanwonen.nl/projecten/project-pasteur",
+        "claim": "Haarlem levert 179 huurwoningen op, waarvan 155 sociale huur",
+        "support": "Elan Wonen meldt 179 opgeleverde appartementen, 155 sociaal en 24 middenhuur; HBB Groep documenteert 84 vervangen woningen.",
+        "limitations": "Netto 95 woningen over alle huursegmenten; de woningen zijn al verhuurd.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Door Positief Nieuws met OpenAI ImageGen voor deze preview gegenereerde illustratie. Bestand: /images/artikelen/2026-12-07/haarlem-huurwoningen.jpg. Gelabeld als AI-illustratie in het artikel."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op dezelfde URL, titel en hetzelfde concrete nieuwsfeit.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Elan Wonen meldt 179 opgeleverde appartementen, 155 sociaal en 24 middenhuur; HBB Groep documenteert 84 vervangen woningen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:volle-zee": {
+      "source_id": "vn-verdragen",
+      "organization_id": "vn-verdragen",
+      "article_url": "https://treaties.un.org/doc/Publication/CN/2026/CN.523.2026-Eng.pdf",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-01",
+      "event_date": "2026-11-30",
+      "checked_on": "2026-12-07",
+      "dates_checked": true,
+      "new_development": "VN-depositaris legt aanvaarding op 30 november en toepassingsgebied vanaf 30 december vast.",
+      "older_exception_reason": "",
+      "topic_id": "volle-zee",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://treaties.un.org/doc/Publication/CN/2026/CN.523.2026-Eng.pdf",
+        "claim": "Nederland sluit zich aan bij VN-verdrag voor bescherming van de volle zee",
+        "support": "VN-depositaris legt aanvaarding op 30 november en toepassingsgebied vanaf 30 december vast.",
+        "limitations": "Aanvaarding wijst op zichzelf nog geen beschermd gebied aan.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Door Positief Nieuws met OpenAI ImageGen voor deze preview gegenereerde illustratie. Bestand: /images/artikelen/2026-12-07/volle-zee.jpg. Gelabeld als AI-illustratie in het artikel."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op dezelfde URL, titel en hetzelfde concrete nieuwsfeit.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "VN-depositaris legt aanvaarding op 30 november en toepassingsgebied vanaf 30 december vast.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:limburgse-akkers": {
+      "source_id": "de-vlinderstichting",
+      "organization_id": "de-vlinderstichting",
+      "article_url": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36146",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "checked_on": "2026-12-07",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "limburgse-akkers",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36146",
+        "claim": "Op achttien Limburgse akkers zijn 81 soorten wilde bijen geteld",
+        "support": "Onderzoeksbericht noemt achttien akkers, 81 wildebijensoorten en zeventien Rode Lijst-soorten.",
+        "limitations": "Inventarisatie van onderzochte locaties; geen provinciebrede populatietrend.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Door Positief Nieuws met OpenAI ImageGen voor deze preview gegenereerde illustratie. Bestand: /images/artikelen/2026-12-07/limburgse-akkers.jpg. Gelabeld als AI-illustratie in het artikel."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op dezelfde URL, titel en hetzelfde concrete nieuwsfeit.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Onderzoeksbericht noemt achttien akkers, 81 wildebijensoorten en zeventien Rode Lijst-soorten.",
+      "scores": {
+        "positive_value": 1,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:wollen-sjaals": {
+      "source_id": "nh-nieuws",
+      "organization_id": "nh-nieuws",
+      "article_url": "https://www.nhnieuws.nl/app/nieuws/366106/van-hilversum-tot-brussel-kijk-terug-op-een-onvergetelijke-nh-breidag",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-03",
+      "event_date": "2026-12-02",
+      "checked_on": "2026-12-07",
+      "dates_checked": true,
+      "new_development": "Organisator NH registreert ruim 600 bezoekers en honderden sjaals; bestemming van opbrengst is Stichting Samen is niet alleen.",
+      "older_exception_reason": "",
+      "topic_id": "wollen-sjaals",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.nhnieuws.nl/app/nieuws/366106/van-hilversum-tot-brussel-kijk-terug-op-een-onvergetelijke-nh-breidag",
+        "claim": "Honderden sjaals gebreid met Noord-Hollandse schapenwol",
+        "support": "Organisator NH registreert ruim 600 bezoekers en honderden sjaals; bestemming van opbrengst is Stichting Samen is niet alleen.",
+        "limitations": "Geen definitief verkoopbedrag bekend.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Door Positief Nieuws met OpenAI ImageGen voor deze preview gegenereerde illustratie. Bestand: /images/artikelen/2026-12-07/wollen-sjaals.jpg. Gelabeld als AI-illustratie in het artikel."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op dezelfde URL, titel en hetzelfde concrete nieuwsfeit.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Organisator NH registreert ruim 600 bezoekers en honderden sjaals; bestemming van opbrengst is Stichting Samen is niet alleen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 1
+      }
+    },
+    "int:bergnyala": {
+      "source_id": "iucn",
+      "organization_id": "iucn",
+      "article_url": "https://iucn.org/story/202612/mountain-nyala-numbers-show-remarkable-recovery-ethiopias-bale-mountains?language=en",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-07",
+      "event_date": "2025-12-31",
+      "checked_on": "2026-12-07",
+      "dates_checked": true,
+      "new_development": "IUCN rapporteert de nieuwe veldschatting van 2.033–2.123 dieren in Gaysay tegen 714–776 in 2008.",
+      "older_exception_reason": "",
+      "topic_id": "bergnyala",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://iucn.org/story/202612/mountain-nyala-numbers-show-remarkable-recovery-ethiopias-bale-mountains?language=en",
+        "claim": "Ruim 2.000 bergnyala’s geteld in Ethiopisch natuurgebied",
+        "support": "IUCN rapporteert de nieuwe veldschatting van 2.033–2.123 dieren in Gaysay tegen 714–776 in 2008.",
+        "limitations": "Lokale schatting met onzekerheidsmarges en zonder afzonderlijk gemeten effect van maatregelen.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Door Positief Nieuws met OpenAI ImageGen voor deze preview gegenereerde illustratie. Bestand: /images/artikelen/2026-12-07/bergnyala.jpg. Gelabeld als AI-illustratie in het artikel."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op dezelfde URL, titel en hetzelfde concrete nieuwsfeit.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "IUCN rapporteert de nieuwe veldschatting van 2.033–2.123 dieren in Gaysay tegen 714–776 in 2008.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:gaia": {
+      "source_id": "esa",
+      "organization_id": "esa",
+      "article_url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-02",
+      "event_date": "2026-12-02",
+      "checked_on": "2026-12-07",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "gaia",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+        "claim": "Gaia opent zijn grootste sterrenarchief tot nu toe",
+        "support": "ESA publiceerde Gaia DR4 met 1,5 biljoen waarnemingen, 2,8 miljard objecten en meer dan 400 TB.",
+        "limitations": "Een kandidaat uit de data is geen bevestigde planeet.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Door Positief Nieuws met OpenAI ImageGen voor deze preview gegenereerde illustratie. Bestand: /images/artikelen/2026-12-07/gaia.jpg. Gelabeld als AI-illustratie in het artikel."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op dezelfde URL, titel en hetzelfde concrete nieuwsfeit.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "ESA publiceerde Gaia DR4 met 1,5 biljoen waarnemingen, 2,8 miljard objecten en meer dan 400 TB.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:maya": {
+      "source_id": "guatemala-pers",
+      "organization_id": "guatemala-pers",
+      "article_url": "https://www.prensa.gob.gt/comunicado/proyecto-arqueologico-holmul-descubren-nuevos-hallazgos-arqueologicos-en-la-honradez-y",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-03",
+      "event_date": "2026-02-28",
+      "checked_on": "2026-12-07",
+      "dates_checked": true,
+      "new_development": "Overheid en Holmul-project melden twee verzegelde koninklijke graven en grafgiften in oorspronkelijke ligging.",
+      "older_exception_reason": "",
+      "topic_id": "maya",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.prensa.gob.gt/comunicado/proyecto-arqueologico-holmul-descubren-nuevos-hallazgos-arqueologicos-en-la-honradez-y",
+        "claim": "Twee intacte Mayagraven ontdekt in Guatemala",
+        "support": "Overheid en Holmul-project melden twee verzegelde koninklijke graven en grafgiften in oorspronkelijke ligging.",
+        "limitations": "Veldwerk liep tot februari; de publieke bekendmaking is van december.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Door Positief Nieuws met OpenAI ImageGen voor deze preview gegenereerde illustratie. Bestand: /images/artikelen/2026-12-07/maya.jpg. Gelabeld als AI-illustratie in het artikel."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op dezelfde URL, titel en hetzelfde concrete nieuwsfeit.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Overheid en Holmul-project melden twee verzegelde koninklijke graven en grafgiften in oorspronkelijke ligging.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 2
+      }
+    },
+    "int:digitale-les": {
+      "source_id": "unicef",
+      "organization_id": "unicef",
+      "article_url": "https://www.unicef.org/somalia/stories/displacement-digital-discovery",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "checked_on": "2026-12-07",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "digitale-les",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.unicef.org/somalia/stories/displacement-digital-discovery",
+        "claim": "School bij Hargeisa maakt digitale les mogelijk met zonne-energie",
+        "support": "UNICEF ziet tablets in dagelijks onderwijs en meldt bereik van 333 kinderen bij het ondersteunde project.",
+        "limitations": "Projectpartner; geen bewijs voor individuele tablets of verbetering van cijfers.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Door Positief Nieuws met OpenAI ImageGen voor deze preview gegenereerde illustratie. Bestand: /images/artikelen/2026-12-07/digitale-les.jpg. Gelabeld als AI-illustratie in het artikel."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op dezelfde URL, titel en hetzelfde concrete nieuwsfeit.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "UNICEF ziet tablets in dagelijks onderwijs en meldt bereik van 333 kinderen bij het ondersteunde project.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:forellenkwekerij": {
+      "source_id": "undp",
+      "organization_id": "undp",
+      "article_url": "https://www.undp.org/bosnia-herzegovina/news/recovery-after-floods-european-union-support-improves-operations-fish-farm-donja-dreznica",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "checked_on": "2026-12-07",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "forellenkwekerij",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.undp.org/bosnia-herzegovina/news/recovery-after-floods-european-union-support-improves-operations-fish-farm-donja-dreznica",
+        "claim": "Forellenkwekerij in Bosnië vervoert vis weer over de rivier",
+        "support": "UNDP beschrijft aanschaf van buitenboordmotor en twee pompen en hervat transport over de Neretva.",
+        "limitations": "Projectuitvoerder; geen onafhankelijke evaluatie van bedrijfsherstel.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Door Positief Nieuws met OpenAI ImageGen voor deze preview gegenereerde illustratie. Bestand: /images/artikelen/2026-12-07/forellenkwekerij.jpg. Gelabeld als AI-illustratie in het artikel."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op dezelfde URL, titel en hetzelfde concrete nieuwsfeit.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "UNDP beschrijft aanschaf van buitenboordmotor en twee pompen en hervat transport over de Neretva.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 2
+      }
+    },
+    "int:immunotherapie": {
+      "source_id": "uz-leuven",
+      "organization_id": "uz-leuven",
+      "article_url": "https://www.uzleuven.be/nl/nieuws/immunotherapie-vroeger-op-de-dag-gelinkt-aan-betere-overlevingskansen-bij-nierkanker",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "checked_on": "2026-12-07",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "immunotherapie",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.uzleuven.be/nl/nieuws/immunotherapie-vroeger-op-de-dag-gelinkt-aan-betere-overlevingskansen-bij-nierkanker",
+        "claim": "Leuvens onderzoek ziet verband tussen moment van immunotherapie en overleving",
+        "support": "UZ Leuven rapporteert een retrospectieve analyse van 223 patiëntendossiers en een verband met het tijdstip van de eerste dosis.",
+        "limitations": "Observationeel en relatief verband; geen bewezen oorzaak of behandeladvies.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Door Positief Nieuws met OpenAI ImageGen voor deze preview gegenereerde illustratie. Bestand: /images/artikelen/2026-12-07/immunotherapie.jpg. Gelabeld als AI-illustratie in het artikel."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op dezelfde URL, titel en hetzelfde concrete nieuwsfeit.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "UZ Leuven rapporteert een retrospectieve analyse van 223 patiëntendossiers en een verband met het tijdstip van de eerste dosis.",
+      "scores": {
+        "positive_value": 1,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "headlines:0": {
+      "source_id": "rijksoverheid",
+      "organization_id": "rijksoverheid",
+      "article_url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/ruimte-voor-de-rivier-om-overstromingen-te-voorkomen",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "checked_on": "2026-12-07",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "headlines:0",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/ruimte-voor-de-rivier-om-overstromingen-te-voorkomen",
+        "claim": "Kabinet brengt nieuwe ruimte voor rivieren in kaart",
+        "support": "Rijksoverheid publiceert de reserveringen, inzage vanaf 21 december en verwachte uitvoering na 2050.",
+        "limitations": "Ontwerp; grenzen liggen nog niet definitief vast.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op dezelfde URL, titel en hetzelfde concrete nieuwsfeit.",
+        "new_fact": ""
+      }
+    },
+    "headlines:1": {
+      "source_id": "wmo",
+      "organization_id": "wmo",
+      "article_url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "checked_on": "2026-12-07",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "headlines:1",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
+        "claim": "WMO verwacht El Niño tot ten minste maart",
+        "support": "WMO verwacht El Niño tot ten minste maart op basis van modeluitkomsten.",
+        "limitations": "Verwachting; verschillende regionale gevolgen.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op dezelfde URL, titel en hetzelfde concrete nieuwsfeit.",
+        "new_fact": ""
+      }
+    },
+    "headlines:2": {
+      "source_id": "apnews-com",
+      "organization_id": "apnews-com",
+      "article_url": "https://apnews.com/article/47441d4acef979e171e5b765d8ea0e25",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-06",
+      "event_date": "2026-12-06",
+      "checked_on": "2026-12-07",
+      "dates_checked": true,
+      "new_development": "",
+      "older_exception_reason": "",
+      "topic_id": "headlines:2",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://apnews.com/article/47441d4acef979e171e5b765d8ea0e25",
+        "claim": "Meerdere doden bij Israëlische luchtaanval in Gaza",
+        "support": "AP meldt doden bij Israëlische luchtaanval en schrijft de melding over de Hamas-commandant toe aan Israël.",
+        "limitations": "Duidelijk attribueren; geen onafhankelijk bevestigd exact dodental opgenomen.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op dezelfde URL, titel en hetzelfde concrete nieuwsfeit.",
+        "new_fact": ""
+      }
+    }
+  }
+}

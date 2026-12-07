@@ -5052,11 +5052,167 @@
       "channels": [],
       "enabled": false
     },
-    {"source_id": "social-steps", "organization_id": "social-steps", "name": "Social Steps", "category": "A", "check_frequency": "manual", "geography": "nl", "enabled": true, "channels": []},
-    {"source_id": "gemeente-maassluis", "organization_id": "gemeente-maassluis", "name": "Gemeente Maassluis", "category": "A", "check_frequency": "manual", "geography": "nl", "enabled": true, "channels": []},
-    {"source_id": "knzb", "organization_id": "knzb", "name": "KNZB", "category": "A", "check_frequency": "manual", "geography": "nl", "enabled": true, "channels": []},
-    {"source_id": "wallis-annenberg-wildlife-crossing", "organization_id": "wallis-annenberg-wildlife-crossing", "name": "Wallis Annenberg Wildlife Crossing", "category": "A", "check_frequency": "manual", "geography": "int", "enabled": true, "channels": []},
-    {"source_id": "uz-gent", "organization_id": "uz-gent", "name": "UZ Gent", "category": "A", "check_frequency": "manual", "geography": "int", "enabled": true, "channels": []},
-    {"source_id": "cinea", "organization_id": "cinea", "name": "CINEA / Europese Commissie", "category": "A", "check_frequency": "manual", "geography": "int", "enabled": true, "channels": []}
+    {
+      "source_id": "social-steps",
+      "organization_id": "social-steps",
+      "name": "Social Steps",
+      "category": "A",
+      "check_frequency": "manual",
+      "geography": "nl",
+      "enabled": true,
+      "channels": []
+    },
+    {
+      "source_id": "gemeente-maassluis",
+      "organization_id": "gemeente-maassluis",
+      "name": "Gemeente Maassluis",
+      "category": "A",
+      "check_frequency": "manual",
+      "geography": "nl",
+      "enabled": true,
+      "channels": []
+    },
+    {
+      "source_id": "knzb",
+      "organization_id": "knzb",
+      "name": "KNZB",
+      "category": "A",
+      "check_frequency": "manual",
+      "geography": "nl",
+      "enabled": true,
+      "channels": []
+    },
+    {
+      "source_id": "wallis-annenberg-wildlife-crossing",
+      "organization_id": "wallis-annenberg-wildlife-crossing",
+      "name": "Wallis Annenberg Wildlife Crossing",
+      "category": "A",
+      "check_frequency": "manual",
+      "geography": "int",
+      "enabled": true,
+      "channels": []
+    },
+    {
+      "source_id": "uz-gent",
+      "organization_id": "uz-gent",
+      "name": "UZ Gent",
+      "category": "A",
+      "check_frequency": "manual",
+      "geography": "int",
+      "enabled": true,
+      "channels": []
+    },
+    {
+      "source_id": "cinea",
+      "organization_id": "cinea",
+      "name": "CINEA / Europese Commissie",
+      "category": "A",
+      "check_frequency": "manual",
+      "geography": "int",
+      "enabled": true,
+      "channels": []
+    },
+    {
+      "source_id": "wza",
+      "organization_id": "wza",
+      "name": "Wilhelmina Ziekenhuis Assen",
+      "website": "https://www.wza.nl/",
+      "category": "A",
+      "topics": [
+        "Gezondheid"
+      ],
+      "geography": "nl",
+      "source_type": "original_publication",
+      "reliability_notes": "Programmarapportage van initiatiefnemer; geen cijfers voor wachttijden.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Programmarapportage van initiatiefnemer; geen cijfers voor wachttijden.",
+      "channels": []
+    },
+    {
+      "source_id": "elan-wonen",
+      "organization_id": "elan-wonen",
+      "name": "Elan Wonen",
+      "website": "https://www.elanwonen.nl/",
+      "category": "A",
+      "topics": [
+        "Economie"
+      ],
+      "geography": "nl",
+      "source_type": "original_publication",
+      "reliability_notes": "Netto 95 woningen over alle huursegmenten; de woningen zijn al verhuurd.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Netto 95 woningen over alle huursegmenten; de woningen zijn al verhuurd.",
+      "channels": []
+    },
+    {
+      "source_id": "vn-verdragen",
+      "organization_id": "vn-verdragen",
+      "name": "Verenigde Naties",
+      "website": "https://treaties.un.org/",
+      "category": "A",
+      "topics": [
+        "Natuur & klimaat"
+      ],
+      "geography": "nl",
+      "source_type": "original_publication",
+      "reliability_notes": "Aanvaarding wijst op zichzelf nog geen beschermd gebied aan.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Aanvaarding wijst op zichzelf nog geen beschermd gebied aan.",
+      "channels": []
+    },
+    {
+      "source_id": "guatemala-pers",
+      "organization_id": "guatemala-pers",
+      "name": "Guatemalteekse overheid / project Holmul",
+      "website": "https://www.prensa.gob.gt/",
+      "category": "A",
+      "topics": [
+        "Cultuur"
+      ],
+      "geography": "int",
+      "source_type": "original_publication",
+      "reliability_notes": "Veldwerk liep tot februari; de publieke bekendmaking is van december.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Veldwerk liep tot februari; de publieke bekendmaking is van december.",
+      "channels": []
+    },
+    {
+      "source_id": "uz-leuven",
+      "organization_id": "uz-leuven",
+      "name": "UZ Leuven en KU Leuven",
+      "website": "https://www.uzleuven.be/",
+      "category": "A",
+      "topics": [
+        "Gezondheid"
+      ],
+      "geography": "int",
+      "source_type": "original_publication",
+      "reliability_notes": "Observationeel en relatief verband; geen bewezen oorzaak of behandeladvies.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Observationeel en relatief verband; geen bewezen oorzaak of behandeladvies.",
+      "channels": []
+    },
+    {
+      "source_id": "wmo",
+      "organization_id": "wmo",
+      "name": "WMO",
+      "website": "https://wmo.int/",
+      "category": "A",
+      "topics": [
+        "Actualiteit"
+      ],
+      "geography": "int",
+      "source_type": "original_publication",
+      "reliability_notes": "Verwachting; verschillende regionale gevolgen.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Verwachting; verschillende regionale gevolgen.",
+      "channels": []
+    }
   ]
 }

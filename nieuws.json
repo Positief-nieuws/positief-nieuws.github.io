@@ -1,320 +1,305 @@
 {
   "meta": {
-    "edition_date": "2026-12-03",
-    "reader_question": "Welke positieve ontwikkeling heeft jou dit jaar het meest verrast?",
-    "personal_note": {
-      "title": "Wat gaat dit snel",
-      "text": "Ik verbaas me erover hoeveel er in een paar weken op gang komt. Steeds meer mensen benaderen Positief Nieuws. Hun initiatieven lopen uiteen, maar ze willen allemaal een steentje bijdragen aan een positievere wereld. Zo wil Jornt met PIP een glimlach van land tot land laten reizen en maakt Len op de Munnikenhoeve plek voor zwaluwen, vleermuizen en egels. Vorige week hoorden we over vijf Alkmaarse studenten die MeerSamen bedachten, een meertalig kaartspel dat mensen met verschillende achtergronden met elkaar in gesprek brengt. Ook meldde Erik zich met De Dagelijkse Hoopcast. Inmiddels tippen wij zijn podcast en wijst hij zijn luisteraars op Positief Nieuws.\n\nIk had niet verwacht dat zo snel al zoveel mensen uit zichzelf contact zouden zoeken. De een tipt iets uit de buurt, de ander vertelt waar die zelf aan werkt. En soms leidt zo’n berichtje tot iets gezamenlijks, zoals met de Hoopcast.\n\nHet voelt alsof er een beweging aan het ontstaan is. Ik vind het mooi dat we die initiatieven met Positief Nieuws een podium kunnen geven. Ik word er heel blij van. En ik denk dat jij als lezer er ook blij van wordt.",
-      "portrait_url": "/images/redactie/tom-portret-weergave.svg",
-      "links": {
-        "met PIP een glimlach van land tot land laten reizen": "/artikelen/2026-11-09/pip-glimlach-reist-wereld/",
-        "op de Munnikenhoeve plek voor zwaluwen, vleermuizen en egels": "/artikelen/2026-11-26/munnikenhoeve/",
-        "MeerSamen": "/artikelen/2026-12-03/meersamen-kaartspel-alkmaar/",
-        "De Dagelijkse Hoopcast": "/partners/"
-      },
-      "show_on_edition": true
-    }
+    "edition_date": "2026-12-07"
   },
   "nl": [
     {
-      "article_slug": "pensioenopbouw-jongeren",
-      "title": "Ruim 400.000 meer jongeren bouwen pensioen op",
+      "title": "Nederlandse economie stoot 22 procent minder broeikasgas uit dan in 1990",
+      "teaser": "Nieuw CBS-onderzoek verklaart de daling op lange termijn vooral door lager energiegebruik per euro toegevoegde waarde. De uitstoot liep in 2025 wel iets op tegenover 2024.",
       "source": "CBS",
-      "url": "https://www.cbs.nl/nl-nl/nieuws/2026/49/meer-jongeren-bouwen-pensioen-op-in-2025",
-      "category": "Economie",
-      "teaser": "Pensioenopbouw begint voor meer jongeren al vanaf hun achttiende. Volgens het CBS bouwden in 2025 zo’n 1,39 miljoen jongeren pensioen op, ongeveer 45 procent meer dan in 2023.",
-      "article_body": [
-        "Voor jonge werknemers kan pensioen beginnen terwijl ze nog studeren of hun eerste baan hebben. In 2023 hadden 961.000 mensen onder de 25 pensioenopbouw bij een Nederlands pensioenfonds. In 2025 waren het er 1,39 miljoen. Dat blijkt uit de cijfers die het CBS op 2 december publiceerde.",
-        {
-          "h2": "Waarom de stijging juist bij jongeren groot is"
-        },
-        "Sinds 1 januari 2024 is de leeftijd voor verplichte pensioenopbouw verlaagd van 21 naar 18 jaar. Volgens het CBS verklaart dat een groot deel van de toename. Door die lagere grens kunnen meer jonge werknemers eerder beginnen met opbouwen binnen een pensioenregeling.",
-        {
-          "h2": "Wat telt het CBS mee?"
-        },
-        "Het gaat om arbeidsgerelateerd pensioen bij Nederlandse pensioenfondsen. De cijfers zeggen hoeveel jongeren daarin aanspraken opbouwen en geven geen bedrag dat een individuele werknemer later krijgt. Eerder beginnen geeft jongeren wel meer jaren waarin werk kan meetellen voor pensioen. Juist dat maakt deze uitkomst concreet: de wijziging van de leeftijdsgrens is zichtbaar in de groep die daadwerkelijk pensioen opbouwt."
-      ],
-      "image_query": "preview:pensioenopbouw-jongeren",
-      "image_alt": "Stapel munten"
-    },
-    {
-      "article_slug": "meersamen-kaartspel-alkmaar",
-      "title": "Vijf Alkmaarse studenten brengen mensen dichter bij elkaar met een meertalig kaartspel",
-      "source": "Social Steps",
-      "url": "https://www.socialsteps.nl/",
-      "category": "Mens",
-      "teaser": "Met MeerSamen brengen vijf studenten van Inholland Alkmaar mensen met verschillende talen en culturele achtergronden met elkaar in gesprek.",
-      "article_body": [
-        "‘Wat doe jij het liefst op een zonnige dag?’ Op een kaart van MeerSamen staat die vraag meteen ook in het Engels en Arabisch. Wie het Nederlands nog leert, kan daardoor bij dezelfde vraag beginnen als de rest van de tafel. Vijf studenten van Hogeschool Inholland Alkmaar bedachten het spel om eenzaamheid tegen te gaan en mensen met verschillende achtergronden makkelijker met elkaar in gesprek te brengen.",
-        {
-          "h2": "Het idee begon in buurthuizen"
-        },
-        "Lucas Klaver, Thijmen de Vries, Lehyb Alfares, Renzo Toet en Bram van Driest begonnen hun onderneming Social Steps met een ander idee. Ze gingen op pad om te horen waar mensen behoefte aan hadden. Bij het Leger des Heils en in buurthuizen kwamen ze steeds hetzelfde tegen: mensen zochten contact en hadden behoefte aan een goed gesprek.",
-        "Dat werd het uitgangspunt voor MeerSamen. De studenten wilden iets maken dat je op een tafel kunt leggen en meteen kunt gebruiken. Een vraag over een zonnige dag helpt om kennis te maken. Wie verder wil praten, kan een kaart kiezen die uitnodigt om iets persoonlijks te vertellen.",
-        {
-          "h2": "Vier soorten kaarten, in drie talen"
-        },
-        "De kaarten zijn verdeeld over vier categorieën. Bij Ontdekken leer je elkaar kennen. Met Verbinden zoek je naar interesses die je deelt. Verdiepen geeft ruimte aan vragen die wat persoonlijker zijn. Bij Ondernemen denk je na over iets wat je samen kunt doen. Bij de vragen staan ook voorbeelden die spelers op weg helpen.",
-        "Vooral die laatste stap vinden de makers belangrijk. Als tijdens een gesprek blijkt dat je allebei graag wandelt, kan dat bijvoorbeeld een aanleiding zijn om samen een rondje te lopen. De kaarten geven aanleiding om zo’n voorstel ook echt te doen.",
-        {
-          "h2": "Uitproberen met verschillende groepen"
-        },
-        "De studenten testten het spel onder meer bij buurthuizen en het Leger des Heils. Daar speelden mensen met verschillende culturele achtergronden en met uiteenlopende taalvaardigheden. Volgens de makers waren deelnemers blij dat de vragen in drie talen op de kaarten stonden. Ook mensen die minder goed Nederlands spraken, konden daardoor makkelijker meedoen aan het gesprek.",
-        "De studenten gebruikten die reacties om het spel verder te ontwikkelen. De tests geven een eerste indruk van hoe MeerSamen aan tafel werkt. Of deelnemers buiten het spel vaker contact houden, is nog niet onderzocht.",
-        {
-          "h2": "Van buurthuis tot keukentafel"
-        },
-        "De makers willen MeerSamen aanbieden aan buurthuizen, maatschappelijke organisaties en zorginstellingen. Ze zien ook een plek voor het spel aan de keukentafel, met familie of vrienden. Voor organisaties die weinig budget hebben, willen ze bekijken of donaties kunnen helpen."
-      ],
-      "image_query": "preview:meersamen-kaartspel-alkmaar",
-      "image_alt": "De vijf studenten achter MeerSamen",
-      "reader_tip": true,
-      "article_photos": [
-        {
-          "after_block": 7,
-          "src": "/images/artikelen/2026-12-03/meersamen-kaartspel-alkmaar-2.webp",
-          "alt": "Vier kleuren kaarten van MeerSamen naast het doosje",
-          "caption": "De vier categorieën van MeerSamen hebben elk een eigen kleur. Foto: Social Steps."
-        },
-        {
-          "after_block": 10,
-          "src": "/images/artikelen/2026-12-03/meersamen-kaartspel-alkmaar-3.webp",
-          "alt": "Een speler houdt de meertalige kaarten omhoog",
-          "caption": "MeerSamen op tafel. Op de kaarten staan vragen in drie talen. Foto: Social Steps."
-        },
-        {
-          "after_block": 12,
-          "src": "/images/artikelen/2026-12-03/meersamen-kaartspel-alkmaar-4.jpg",
-          "alt": "Twee studenten presenteren MeerSamen naast een scherm",
-          "caption": "De studenten presenteren hun kaartspel. Foto: Social Steps."
-        }
-      ]
-    },
-    {
-      "article_slug": "40-woningen-maassluis",
-      "title": "Maassluis krijgt 40 nieuwe woningen, waaronder 24 sociale huurappartementen",
-      "source": "Gemeente Maassluis",
-      "url": "https://www.maassluis.nl/40-nieuwe-woningen-opgeleverd-in-maassluis",
-      "category": "Economie",
-      "teaser": "Aan de Zuidvliet in Maassluis zijn 24 sociale huurappartementen opgeleverd. Aan de Spechtstraat kwamen er zestien koopwoningen bij.",
-      "article_body": [
-        "De eerste bewoners van Sluispolderhof aan de Zuidvliet kregen eind november hun sleutel. Woningcorporatie Maasdelta verhuurt er 24 sociale huurappartementen, waarvan twintig aan inwoners van Maassluis. Het complex ligt in het centrum, op de plek van het voormalige woon- en zorgcomplex De Vliet.",
-        "Het gebouw telt 21 driekamerwoningen en drie vierkamerwoningen. Ze liggen rond een gezamenlijke daktuin waar bewoners buiten kunnen zitten en elkaar kunnen ontmoeten.",
-        "Ook aan de Spechtstraat kregen bewoners eind november de sleutel. Daar zijn zestien koopwoningen gebouwd op de plek van een voormalige school en peuterspeelzaal. Die woningen zijn klaar. De gemeente werkt nog aan de inrichting van de straten eromheen."
-      ],
-      "image_query": "preview:40-woningen-maassluis",
-      "image_alt": "Nederlandse woonhuizen"
-    },
-    {
-      "article_slug": "eemvallei-natuur-wandelroutes",
-      "title": "Ruim 12 miljoen euro voor natuur en wandelroutes in de Zuidelijke Eemvallei",
-      "source": "Nature Today",
-      "url": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36111",
+      "url": "https://www.cbs.nl/nl-nl/nieuws/2026/49/minder-uitstoot-broeikasgassen-dan-in-1990-ondanks-groei-bevolking-en-economie",
       "category": "Natuur & klimaat",
-      "teaser": "De eerste groenprojecten tussen Amersfoort, Baarn en Soest kunnen verder worden uitgewerkt nu er provinciaal geld beschikbaar is.",
+      "image": "/images/artikelen/2026-12-07/broeikasgas-hd.jpg",
+      "image_alt": "AI-illustratie: Industrie aan het water",
+      "article_slug": "broeikasgas",
       "article_body": [
-        "Wie tussen Amersfoort, Baarn en Soest wandelt of fietst, komt door een landschap van polders, waterlopen en stadsranden. De gemeenten en provincie willen dat landschap beter toegankelijk maken en tegelijk ruimte houden voor natuur. Voor de eerste projecten is ruim 12 miljoen euro beschikbaar gesteld.",
+        "De Nederlandse economie stootte in 2025 194,8 megaton aan broeikasgassen uit, tegenover 249,2 megaton in 1990. In dezelfde periode is de economie ruim verdubbeld en daalde het totale energieverbruik met 9,6 procent. Die combinatie staat centraal in een nieuwe analyse van het Centraal Bureau voor de Statistiek (CBS).",
         {
-          "h2": "Oevers en verbindingen"
+          "h2": "Minder energie per euro toegevoegde waarde"
         },
-        "Een van de voorbeelden is een natuurvriendelijkere oever langs de Praamgracht in Baarn. Ook is een verbinding tussen water en groen bij de Malewetering in Amersfoort in beeld. Andere plannen richten zich op wandel- en fietsroutes en het versterken van kleine landschapselementen. Per locatie moet blijken welke inrichting het best past.",
+        "Het CBS onderzocht welke veranderingen het meest hebben bijgedragen aan het verschil met 1990. De daling van de energie-intensiteit woog het zwaarst. Dat betekent dat er minder energie nodig is voor elke euro aan waarde die bedrijven en organisaties met hun werk toevoegen. Volgens het CBS spelen beide ontwikkelingen mee: productieprocessen zijn zuiniger geworden en diensten hebben een grotere plaats gekregen in de economie.",
+        "De grootste uitstootdaling kwam in de laatste tien jaar van de onderzochte periode. De jaarcijfers schommelen wel. In 2024 lag de uitstoot op 193,5 megaton en in 2025 kwam daar 1,3 megaton bij.",
         {
-          "h2": "Groen groeit mee met de regio"
+          "h2": "Wat het CBS meetelt"
         },
-        "Het geld volgt op een verkenning waaraan onder meer het waterschap, agrariërs, bewoners en natuurorganisaties bijdroegen. De regio verwacht groei en nieuwe woningen. De bedoeling is om recreatie en natuur daarom vanaf het begin mee te nemen. De genoemde projecten zijn nog niet opgeleverd. Het verschil met de verkenningsfase is dat er nu budget is om de eerste werkzaamheden verder voor te bereiden."
+        "De CBS-analyse gebruikt de milieurekeningen. Daarin telt de uitstoot van de internationale lucht- en scheepvaart mee. Dat is een verschil met de cijfers die worden gebruikt voor internationale klimaatdoelen. De afname van 22 procent hoort dus bij deze manier om de uitstoot van de Nederlandse economie te meten."
       ],
-      "image_query": "preview:eemvallei-natuur-wandelroutes",
-      "image_alt": "Nat grasland met riet"
+      "image_query": "preview:broeikasgas"
     },
     {
-      "article_slug": "wk-kortebaan-estafette-zilver",
-      "title": "Nederlandse zwemsters pakken WK-zilver en een Europees record",
-      "source": "KNZB",
-      "url": "https://www.knzb.nl/nieuws/wk-beijing-dag-1-van-westering-zwemt-nederlands-record-bij-start-wk-korte-baan",
-      "category": "Sport",
-      "teaser": "Milou van Wijk, Imani de Jong, Valerie van Roon en Marrit Steenbergen zwommen in Beijing de 4 × 100 meter vrije slag in 3.25,51.",
+      "title": "Drentse huisartsen winnen ruim 1.000 uur door hartzorg anders te organiseren",
+      "teaser": "Het Wilhelmina Ziekenhuis Assen en huisartsen in Noord- en Midden-Drenthe voerden samen ruim twintig veranderingen door. Volgens het ziekenhuis kwam daardoor bij de huisartsenzorg meer dan duizend uur vrij. Hartpatiënten kunnen bijvoorbeeld hetzelfde systeem voor thuismetingen blijven gebruiken als het ziekenhuis hun zorg overdraagt aan de huisarts. Het ziekenhuis publiceerde geen cijfers over kortere wachttijden.",
+      "source": "Wilhelmina Ziekenhuis Assen",
+      "url": "https://www.wza.nl/actueel/nieuws/goede-en-betaalbare-cardiologische-zorg-zo-houden-we-die-toegankelijk",
+      "category": "Gezondheid",
+      "image": "/images/artikelen/2026-12-07/drentse-hartzorg.jpg",
+      "image_alt": "AI-illustratie: Stethoscoop en een afdruk van een hartfilmpje",
+      "article_slug": "drentse-hartzorg",
       "article_body": [
-        "De Nederlandse vrouwen sloten de openingsdag van het WK kortebaan in Beijing af met zilver op de estafette. Hun tijd van 3.25,51 op de 4 × 100 meter vrije slag was goed voor een Europees record. Alleen de Verenigde Staten waren sneller. Het Amerikaanse team zette een wereldrecord neer.",
+        "Dokter Drenthe en het Wilhelmina Ziekenhuis Assen hebben in drie jaar ruim twintig veranderingen doorgevoerd in de hartzorg. Het programma Hart voor Elkaar richt zich op Noord- en Midden-Drenthe. Volgens het ziekenhuis hebben de veranderingen samen meer dan duizend uur aan tijd vrijgemaakt in de huisartsenzorg.",
         {
-          "h2": "Vier zwemmers, één tijd"
+          "h2": "Eén platform voor thuismetingen"
         },
-        "Milou van Wijk, Imani de Jong, Valerie van Roon en Marrit Steenbergen kwamen samen tot de recordtijd. Ieder zwemt honderd meter. De tijden van vier zwemmers en de wissels tellen allemaal mee voor het resultaat. De afstand wordt op een kortebaan in een 25-meterbad gezwommen, met meer keerpunten dan in een olympisch 50-meterbad.",
+        "Een voorbeeld is het meten van bloeddruk en hartslag. Patiënten kunnen hun waarden thuis opnemen en doorgeven. Als het ziekenhuis de vervolgzorg overdraagt aan de huisarts, kan de patiënt hetzelfde platform blijven gebruiken. Zo kan de behandeling van plek veranderen terwijl de patiënt de metingen op de vertrouwde manier blijft doorgeven.",
+        "Ook verandert binnen het ziekenhuis hoe sommige onderzoeken worden uitgevoerd. Het WZA gebruikt bijvoorbeeld AI bij echocardiografie, het maken van beelden van het hart met geluidsgolven. De projecten hebben daarmee zowel betrekking op de zorg in de huisartsenpraktijk als op het werk in het ziekenhuis.",
         {
-          "h2": "Ook een Nederlands record op de rugslag"
+          "h2": "Wat de duizend uur zeggen"
         },
-        "Op dezelfde wedstrijddag verbeterde Kai van Westering in de series het Nederlands record op de 100 meter rugslag, meldt zwembond KNZB. Voor de estafetteploeg was de finale al meteen een uitschieter. De Nederlandse tijd was sneller dan iedere eerdere Europese tijd op dit onderdeel en leverde op het wereldkampioenschap ook een medaille op."
+        "De vrijgemaakte uren zijn het resultaat dat het ziekenhuis voor de huisartsenzorg rapporteert. Het cijfer gaat over het programma als geheel en is dus niet toe te schrijven aan alleen het thuismeten. In de toelichting geeft het ziekenhuis geen cijfers waaruit blijkt hoeveel korter patiënten wachten. Voor patiënten is het blijven gebruiken van hetzelfde platform een concreet voorbeeld van wat er in de zorg verandert."
       ],
-      "image_query": "preview:wk-kortebaan-estafette-zilver",
-      "image_alt": "Zwemster in een wedstrijdbaan"
+      "image_query": "preview:drentse-hartzorg"
     },
     {
-      "article_slug": "kringlooptegoed-almere",
-      "title": "Almere geeft inwoners met een laag inkomen extra kringlooptegoed voor de feestdagen",
-      "source": "Omroep Flevoland",
-      "url": "https://www.omroepflevoland.nl/nieuws/532860/almeerders-met-stadspas-kunnen-gratis-kringloopwinkelen-rond-feestdagen",
-      "category": "Mens",
-      "teaser": "Almeerders met een Stadspas krijgen tot en met 31 december extra tegoed bij vier kringloopwinkels. Volwassenen krijgen 25 euro en kinderen 20 euro.",
+      "title": "Haarlem levert 179 huurwoningen op, waarvan 155 sociale huur",
+      "teaser": "In de Boerhaavewijk zijn 179 woningen in fases opgeleverd en allemaal verhuurd. Ze vervangen 84 oude woningen: per saldo komen er 95 woningen bij.",
+      "source": "Elan Wonen",
+      "url": "https://www.elanwonen.nl/projecten/project-pasteur",
+      "category": "Economie",
+      "image": "/images/artikelen/2026-12-07/haarlem-huurwoningen.jpg",
+      "image_alt": "AI-illustratie: Bakstenen appartementen met groen ervoor",
+      "article_slug": "haarlem-huurwoningen",
       "article_body": [
-        "Voor inwoners van Almere met een Stadspas staat er deze feestdagen een extra bedrag klaar. Volwassen pashouders krijgen 25 euro kringlooptegoed en kinderen krijgen 20 euro. De gemeente heeft het tegoed beschikbaar gemaakt om de extra kosten rond de feestdagen voor mensen met een laag inkomen wat te verlichten.",
+        "Aan de Louis Pasteurstraat in de Haarlemse Boerhaavewijk zijn de appartementen van Project Pasteur in fasen opgeleverd. Woningcorporatie Elan Wonen meldt dat alle 179 woningen zijn verhuurd. De bouw maakt deel uit van een herontwikkeling waarbij 84 oude woningen plaatsmaakten voor de nieuwbouw.",
         {
-          "h2": "Vier winkels doen mee"
+          "h2": "Meer woningen op dezelfde plek"
         },
-        "Het tegoed kan tot en met 31 december worden besteed bij Stichting Kringloop Almere, Kringloop Habbekratzz en de twee vestigingen van RataPlan in Almere Stad en Almere Haven. Wie al een geldig tegoed op de pas heeft, kan bij een van deze winkels terecht. Op de website van de Stadspas staat per winkel hoe je het tegoed gebruikt.",
+        "Door de oude woningen van het nieuwbouwtotaal af te trekken, blijven er per saldo 95 extra woningen over. Van de 179 nieuwe appartementen vallen er 155 onder de sociale huur. Dat cijfer beschrijft de verdeling van de nieuwbouw. De nettotoename van 95 gaat over alle huurwoningen samen en zegt op zichzelf niets over hoeveel sociale huurwoningen er per saldo bij kwamen.",
+        "Op deze locatie komt volgens Elan Wonen ook de woonwinkel met het kantoor van de corporatie. De cijfers over de oplevering hebben betrekking op de appartementen, los van die andere functies in het project.",
         {
-          "h2": "Tweedehands spullen krijgen een nieuwe eigenaar"
+          "h2": "Alle appartementen zijn verhuurd"
         },
-        "De pashouder kiest in de winkel zelf wat van pas komt. Dat kan kleding zijn, maar ook iets voor in huis of een cadeau, afhankelijk van het aanbod. Met het tegoed wil Almere twee dingen tegelijk bereiken: inwoners ruimte geven in een dure maand en bruikbare spullen langer in omloop houden. De actie loopt bij de deelnemende winkels nog de hele maand december."
+        "De bouw leverde extra woonruimte op in de wijk, maar met de afgeronde verhuur is Project Pasteur geen actueel woningaanbod meer. Elan Wonen verwijst mensen die nog een huurwoning zoeken naar MijnWoonservice. De ontwikkeling zit daarmee voorbij de fase van bouwplannen en inschrijvingen: de woningen zijn opgeleverd en de huurders zijn gevonden."
       ],
-      "image_query": "preview:kringlooptegoed-almere",
-      "image_alt": "Kleding aan hangers in een winkel"
+      "image_query": "preview:haarlem-huurwoningen"
+    },
+    {
+      "title": "Nederland sluit zich aan bij VN-verdrag voor bescherming van de volle zee",
+      "teaser": "De Verenigde Naties hebben de Nederlandse aanvaarding geregistreerd. Het verdrag biedt een kader om beschermde gebieden aan te wijzen buiten nationale wateren. Het treedt op 30 december in werking voor Europees Nederland en Bonaire, Sint Eustatius en Saba.",
+      "source": "Verenigde Naties",
+      "url": "https://treaties.un.org/doc/Publication/CN/2026/CN.523.2026-Eng.pdf",
+      "category": "Natuur & klimaat",
+      "image": "/images/artikelen/2026-12-07/volle-zee.jpg",
+      "image_alt": "AI-illustratie: Golven op open zee",
+      "article_slug": "volle-zee",
+      "article_body": [
+        "De Verenigde Naties hebben vastgelegd dat het Koninkrijk der Nederlanden het verdrag voor bescherming van het zeeleven buiten nationale wateren heeft aanvaard. Volgens de kennisgeving gaat het verdrag op 30 december 2026 gelden voor Europees Nederland, Bonaire, Sint Eustatius en Saba.",
+        {
+          "h2": "Samen besluiten over de volle zee"
+        },
+        "Op de volle zee kan geen enkel land zelfstandig een beschermd gebied instellen dat voor alle partijen geldt. Het verdrag biedt een internationale procedure om zulke gebieden te bespreken en aan te wijzen. Het gaat om gebieden buiten nationale rechtsmacht, waar landen voor bescherming van zeeleven op afspraken met elkaar zijn aangewezen.",
+        "Het verdrag biedt ook een kader voor milieueffectbeoordelingen in die gebieden. Daarmee komt er een gemeenschappelijke manier om de gevolgen van bepaalde activiteiten voor het zeeleven vooraf te beoordelen.",
+        {
+          "h2": "Aanvaarding is de eerste stap"
+        },
+        "De VN-kennisgeving legt de aanvaarding en de ingangsdatum vast. Met ingang van die datum vallen de genoemde delen van het Koninkrijk onder de afspraken. Welke stukken zee daadwerkelijk bescherming zullen krijgen en welke maatregelen daar zullen gelden, hangt af van volgende besluiten. Het concrete nieuws is dus dat Nederland formeel toetreedt tot het kader waarin die besluiten kunnen worden genomen."
+      ],
+      "image_query": "preview:volle-zee"
+    },
+    {
+      "title": "Op achttien Limburgse akkers zijn 81 soorten wilde bijen geteld",
+      "teaser": "De Vlinderstichting vond op kruidenrijke akkers in Zuid-Limburg zeventien soorten van de Rode Lijst, waaronder de zeer zeldzame grote glimmende zandbij. De telling laat zien welke soorten deze akkers gebruiken.",
+      "source": "De Vlinderstichting via Nature Today",
+      "url": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36146",
+      "category": "Natuur & klimaat",
+      "image": "/images/artikelen/2026-12-07/limburgse-akkers.jpg",
+      "image_alt": "AI-illustratie: Wilde bij op een paarse bloem",
+      "article_slug": "limburgse-akkers",
+      "article_body": [
+        "Onderzoekers van De Vlinderstichting bezochten in 2026 achttien akkers in Zuid-Limburg. In opdracht van Natuurrijk Limburg brachten ze in kaart welke wilde bijen gebruikmaken van akkers met agrarisch natuurbeheer. Ze telden samen 81 soorten, waaronder zeventien soorten die op de Rode Lijst staan.",
+        {
+          "h2": "Ook zeldzame bijen tussen de bloemen"
+        },
+        "Een opvallende vondst is de grote glimmende zandbij, een zeer zeldzame soort. De waarnemingen laten zien dat de kruidenrijke akkers ook worden gebruikt door bijen die minder algemeen zijn. Het totaal van 81 gaat over verschillende soorten op de achttien onderzochte locaties samen. Het zegt niets over het aantal bijen dat op één akker rondvloog.",
+        "Bij het beheer telt ook welke plantensoorten er bloeien. De onderzoekers zien bijvoorbeeld ruimte voor meer variatie in bloeiende kruisbloemigen. Dat kan van belang zijn voor gespecialiseerde bijen die op bepaalde planten voedsel zoeken.",
+        {
+          "h2": "Wat een telling kan aantonen"
+        },
+        "De uitkomst geeft beheerders een beeld van welke soorten de akkers nu weten te vinden. De telling op deze locaties laat op zichzelf geen groei van de bijenpopulatie in heel Limburg zien. Ze levert wel een concreet aanknopingspunt voor het beheer: de akkers worden door een brede groep wilde bijen gebruikt, terwijl de keuze van bloeiende planten verder kan worden afgestemd op soorten met specifieke behoeften."
+      ],
+      "image_query": "preview:limburgse-akkers"
+    },
+    {
+      "title": "Honderden sjaals gebreid met Noord-Hollandse schapenwol",
+      "teaser": "Ruim 600 breiers kwamen naar Hilversum om schapenwol een bestemming te geven. De sjaals zijn gemaakt; de verkoopopbrengst is bestemd voor Stichting Samen is niet alleen.",
+      "source": "NH Nieuws, initiatiefnemer",
+      "url": "https://www.nhnieuws.nl/app/nieuws/366106/van-hilversum-tot-brussel-kijk-terug-op-een-onvergetelijke-nh-breidag",
+      "category": "Cultuur",
+      "image": "/images/artikelen/2026-12-07/wollen-sjaals.jpg",
+      "image_alt": "AI-illustratie: Gevouwen gebreide sjaals",
+      "article_slug": "wollen-sjaals",
+      "article_body": [
+        "Een oproep in het ochtendprogramma De Ontbijttafel op NH Radio bracht ruim zeshonderd breiers naar Hilversum. Ze gingen aan de slag met Noord-Hollandse schapenwol van Marijke Dirkshorn. Volgens NH, dat de actie zelf op gang bracht, werden er honderden sjaals gebreid.",
+        {
+          "h2": "Van schapenwol naar sjaal"
+        },
+        "Voor de breidag stond het gebruik van regionale wol centraal. De deelnemers maakten van die wol een product dat na de bijeenkomst verkocht kan worden. Het resultaat van de dag is daarmee concreet: de sjaals zijn gemaakt. NH meldt ook dat in het Europees Parlement in Brussel werd meegebreid. Dat was een uitloper van dezelfde actie, terwijl Hilversum het verzamelpunt in Nederland was.",
+        "De twee genoemde aantallen beschrijven verschillende dingen. Ruim zeshonderd slaat op de deelnemers die naar Hilversum kwamen. De opbrengst in sjaals wordt door NH omschreven als honderden, zonder een precieze eindtelling.",
+        {
+          "h2": "Verkoop voor een goed doel"
+        },
+        "De verkoopopbrengst is bestemd voor Stichting Samen is niet alleen. Hoeveel geld dat oplevert, hangt af van de verkoop. NH noemt in zijn terugblik nog geen definitieve opbrengst. De breidag laat wel zien wat er al is bereikt: deelnemers hebben samen een voorraad sjaals gemaakt van wol uit de regio die via de verkoop een bestemming krijgt."
+      ],
+      "image_query": "preview:wollen-sjaals"
     }
   ],
   "int": [
     {
-      "article_slug": "guyana-overdracht-hiv-syfilis",
-      "title": "Guyana dringt overdracht van hiv en syfilis van moeder op kind terug",
-      "source": "Wereldgezondheidsorganisatie",
-      "url": "https://www.who.int/tokelau/news/detail-global/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis",
-      "category": "Gezondheid",
-      "teaser": "De WHO bevestigt dat overdracht van hiv en syfilis van moeder op kind in Guyana zo sterk is teruggedrongen dat die onder de internationale criteria voor eliminatie valt.",
-      "article_body": [
-        "Guyana kreeg op Wereld-Aidsdag internationale erkenning voor een verbetering in de geboortezorg. De Wereldgezondheidsorganisatie bevestigde dat overdracht van hiv en syfilis van moeder op kind in het land geen volksgezondheidsprobleem meer vormt volgens haar criteria. Die erkenning draait om het terugdringen van overdracht tijdens zwangerschap, bevalling en de periode daarna.",
-        {
-          "h2": "Testen en zorg dichter bij elkaar"
-        },
-        "Wie tijdens de zwangerschap wordt getest, kan eerder passende zorg krijgen. Guyana heeft de opsporing en behandeling meer verweven met de reguliere zorg rond zwangerschap en geboorte. Daardoor begint het werk tegen beide infecties bij een contactmoment dat er vaak al is, in plaats van bij een afzonderlijk traject.",
-        {
-          "h2": "Wat de erkenning betekent"
-        },
-        "De WHO gebruikt de term eliminatie hier voor een resultaat op bevolkingsniveau. Zorgverleners blijven testen, behandelen en de uitkomsten volgen. Het doel is dat ook zwangeren die verder van een zorginstelling wonen tijdig toegang houden tot die zorg. Juist die combinatie van bereik en volgehouden opvolging maakt de mijlpaal van belang voor andere landen die hetzelfde proberen te bereiken."
-      ],
-      "image_query": "preview:guyana-overdracht-hiv-syfilis",
-      "image_alt": "Pasgeboren baby"
-    },
-    {
-      "article_slug": "wildbrug-los-angeles",
-      "title": "Wildbrug bij Los Angeles opent voor dieren over tien rijstroken",
-      "source": "Wallis Annenberg Wildlife Crossing",
-      "url": "https://101wildlifecrossing.org/",
+      "title": "Ruim 2.000 bergnyala’s geteld in Ethiopisch natuurgebied",
+      "teaser": "Een nieuw veldonderzoek schat de populatie in het Gaysay-gebied in het Bale Mountains National Park op 2.033 tot 2.123 dieren in 2025, tegenover 714 tot 776 in 2008. De cijfers gelden voor dit deel van het park.",
+      "source": "IUCN",
+      "url": "https://iucn.org/story/202612/mountain-nyala-numbers-show-remarkable-recovery-ethiopias-bale-mountains?language=en",
       "category": "Natuur & klimaat",
-      "teaser": "Volgens de projectorganisatie is de wildoversteek over de US 101 op 2 december geopend. De verbinding geeft dieren een route tussen leefgebieden in de Santa Monica Mountains.",
+      "image": "/images/artikelen/2026-12-07/bergnyala.jpg",
+      "image_alt": "AI-illustratie: Antilope in een graslandschap",
+      "article_slug": "bergnyala",
       "article_body": [
-        "Een snelweg vormt voor een poema een barrière. Rond Los Angeles raken leefgebieden door wegen en bebouwing van elkaar afgesneden. Bij Liberty Canyon loopt de Wallis Annenberg Wildlife Crossing over tien rijstroken van de US 101. De projectorganisatie noemt 2 december 2026 als openingsdatum voor dieren.",
+        "In het Gaysay-gebied van het Bale Mountains National Park schatten onderzoekers de populatie bergnyala’s in 2025 op 2.033 tot 2.123 dieren. In 2008 lag de schatting voor hetzelfde gebied tussen 714 en 776. De natuurbeschermingsorganisatie IUCN publiceerde de vergelijking op 7 december.",
         {
-          "h2": "Een route tussen leefgebieden"
+          "h2": "Een vergelijking binnen één gebied"
         },
-        "De oversteek is bedoeld om dieren tussen de natuurgebieden aan beide kanten van de snelweg te laten bewegen. Daardoor kunnen ze op zoek naar voedsel, beschutting en andere dieren van hun soort zonder daarvoor de rijbaan over te steken. Voor poema’s, die een groot leefgebied nodig hebben, kan zo’n verbinding belangrijk zijn.",
+        "De bergnyala is een antilope die van nature alleen in Ethiopië voorkomt. De onderzoekers brachten het aantal dieren in Gaysay in kaart. Dat is een deel van het nationale park, waardoor de schatting een lokaal beeld geeft. De onderste grens van de nieuwe schatting ligt ruim boven de bovenste grens uit 2008. Dat maakt het verschil tussen de twee meetmomenten ook zichtbaar als je rekening houdt met de marges.",
+        "De getallen blijven schattingen. Uit deze telling valt niet af te leiden hoeveel bergnyala’s er in heel Ethiopië leven of hoe de populatie in andere delen van het nationale park zich heeft ontwikkeld.",
         {
-          "h2": "Van bouwproject naar natuurverbinding"
+          "h2": "Bescherming rondom het park"
         },
-        "De bouw begon in 2022. De opening is een concrete stap, maar het ecologische resultaat moet de komende jaren blijken. Monitoring kan laten zien welke dieren de verbinding daadwerkelijk gebruiken en of geïsoleerde populaties op termijn beter met elkaar verbonden raken."
+        "Sinds het park in 2023 op de Werelderfgoedlijst van UNESCO kwam, zijn volgens IUCN de beperkingen op begrazing en de maatregelen in de bufferzone aangescherpt. Die ontwikkeling geeft context aan de nieuwe telling. Uit twee meetmomenten volgt nog niet hoeveel van de toename aan afzonderlijke beschermingsmaatregelen is toe te schrijven."
       ],
-      "image_query": "preview:wildbrug-los-angeles",
-      "image_alt": "Poema"
+      "image_query": "preview:bergnyala"
     },
     {
-      "article_slug": "gent-kloppend-donorhart",
-      "title": "Gentse artsen houden donorhart kloppend tot transplantatie",
-      "source": "UZ Gent",
-      "url": "https://www.uzgent.be/nl/nieuws/uz-gent-houdt-donorhart-kloppend-tot-transplantatie",
+      "title": "Gaia opent zijn grootste sterrenarchief tot nu toe",
+      "teaser": "De nieuwe dataset bevat 1,5 biljoen waarnemingen van 2,8 miljard sterren en andere hemelobjecten. De metingen leveren onder meer kandidaten voor planeten rond andere sterren op.",
+      "source": "ESA",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "category": "Wetenschap",
+      "image": "/images/artikelen/2026-12-07/gaia.jpg",
+      "image_alt": "AI-illustratie: Sterrenhemel",
+      "article_slug": "gaia",
+      "article_body": [
+        "Op 2 december stelde de Europese ruimtevaartorganisatie ESA de vierde grote datarelease van Gaia beschikbaar. Astronomen krijgen daarmee toegang tot meer dan 400 terabyte aan informatie. De metingen zijn in 66 maanden verzameld en hebben betrekking op ongeveer 2,8 miljard sterren en andere hemelobjecten.",
+        {
+          "h2": "Waarom er meer metingen dan objecten zijn"
+        },
+        "Gaia keek meermaals naar dezelfde delen van de hemel. De 1,5 biljoen waarnemingen zijn dus geen 1,5 biljoen afzonderlijke objecten. Doordat onderzoekers waarnemingen van verschillende momenten kunnen vergelijken, kunnen ze onder meer zien hoe een ster aan de hemel beweegt of in helderheid verandert.",
+        "Ook kunnen ze afwijkingen herkennen die met één waarneming moeilijk op te merken zijn. Een ster kan bijvoorbeeld een kleine schommelbeweging vertonen door de zwaartekracht van een object dat eromheen draait. Zulke patronen helpen onderzoekers om mogelijke planeten of andere begeleiders aan te wijzen voor nader onderzoek.",
+        {
+          "h2": "Een archief voor vervolgonderzoek"
+        },
+        "Een kandidaat uit de databank is nog geen bevestigde ontdekking. Andere metingen kunnen nodig zijn om te bepalen wat de beweging of helderheidsverandering veroorzaakt. De winst van de nieuwe release is dat onderzoeksgroepen de reeks waarnemingen nu zelf kunnen doorzoeken. Daardoor kunnen ze gerichter bepalen welke objecten het meest interessant zijn om opnieuw te bekijken."
+      ],
+      "image_query": "preview:gaia"
+    },
+    {
+      "title": "Twee intacte Mayagraven ontdekt in Guatemala",
+      "teaser": "Onder een voormalig paleis in La Honradez lagen twee koninklijke graven al ongeveer 1.500 jaar onaangeroerd. Daarmee kunnen archeologen de grafgiften in hun oorspronkelijke ligging bestuderen.",
+      "source": "Guatemalteekse overheid / project Holmul",
+      "url": "https://www.prensa.gob.gt/comunicado/proyecto-arqueologico-holmul-descubren-nuevos-hallazgos-arqueologicos-en-la-honradez-y",
+      "category": "Cultuur",
+      "image": "/images/artikelen/2026-12-07/maya.jpg",
+      "image_alt": "AI-illustratie: Stenen ruïnes tussen de bomen",
+      "article_slug": "maya",
+      "article_body": [
+        "Archeologen van het Holmul-project vonden twee koninklijke graven onder een oud paleis in La Honradez, in het noordoosten van Guatemala. De grafkamers bleven verzegeld, hoewel andere delen van de Mayastad in het verleden zijn geplunderd. De Guatemalteekse overheid maakte de vondst in december bekend.",
+        {
+          "h2": "Jade, schelpen en aardewerk"
+        },
+        "De graven dateren volgens het onderzoeksteam uit de periode tussen 300 en 400 na Christus. Tussen de grafgiften bevonden zich een hanger van jade met de regengod Chaak en een halsketting van zeeschelpen. Uit één grafkamer kwamen dertien stukken aardewerk. Daartoe behoort een aardewerken bakplaat voor tortilla’s. Het team noemt die het oudste bekende exemplaar uit de laaglanden van de Maya’s.",
+        "De vondsten kwamen aan het licht tijdens veldwerk tussen augustus 2025 en februari 2026. Zo is het moment van de ontdekking te onderscheiden van de latere bekendmaking door de overheid.",
+        {
+          "h2": "Waarom de oorspronkelijke ligging telt"
+        },
+        "Doordat de grafkamers gesloten bleven, kunnen archeologen bekijken waar de voorwerpen lagen ten opzichte van de overledenen en andere grafgiften. Die informatie kan bij plundering verloren gaan, zelfs als sommige voorwerpen later worden teruggevonden. De vondst biedt daardoor meer dan losse objecten: ze maakt het mogelijk om te onderzoeken hoe koninklijke begrafenissen op deze plek werden ingericht."
+      ],
+      "image_query": "preview:maya"
+    },
+    {
+      "title": "School bij Hargeisa maakt digitale les mogelijk met zonne-energie",
+      "teaser": "In het kamp Barwaaqo zijn tablets onderdeel van de dagelijkse lessen. De school bereikt 333 kinderen; dat betekent niet dat ieder kind een eigen tablet heeft of dat de aanpak bewezen betere cijfers oplevert.",
+      "source": "UNICEF, projectpartner",
+      "url": "https://www.unicef.org/somalia/stories/displacement-digital-discovery",
+      "category": "Energie & innovatie",
+      "image": "/images/artikelen/2026-12-07/digitale-les.jpg",
+      "image_alt": "AI-illustratie: Tablets op tafels in een klaslokaal",
+      "article_slug": "digitale-les",
+      "article_body": [
+        "Kinderen uit ontheemde gezinnen in Camp Barwaaqo, bij Hargeisa, krijgen op hun school digitale lessen. Volgens UNICEF zijn tablets onderdeel geworden van het dagelijkse onderwijs. Zonne-energie maakt het mogelijk om apparatuur van stroom te voorzien. UNICEF meldt dat de school 333 kinderen bereikt.",
+        {
+          "h2": "Tablets als onderdeel van de les"
+        },
+        "Met tablets kunnen leerlingen digitaal lesmateriaal gebruiken op een plek waar elektriciteit een praktische voorwaarde is voor het gebruik van apparatuur. Zonne-energie helpt die voorwaarde in te vullen. De betekenis van de aanpak is daardoor concreet: digitale hulpmiddelen zijn beschikbaar voor lessen in het kamp.",
+        "Education Cannot Wait, UNICEF en de lokale organisatie Solidarity Youth Voluntary Organization ondersteunen het onderwijs. De cijfers zijn afkomstig uit een reportage van UNICEF, dat dus zelf bij het project betrokken is. Het aantal van 333 beschrijft hoeveel kinderen de school bereikt, zonder dat daaruit volgt dat elk kind over een eigen tablet beschikt.",
+        {
+          "h2": "Wat er al zichtbaar is"
+        },
+        "De reportage beschrijft hoe digitale middelen in de les worden ingezet. Ze bevat geen vergelijking van leerresultaten vóór en na de invoering. Het bereikte resultaat is toegang tot digitaal lesmateriaal als onderdeel van de schooldag. Of de leerlingen daardoor betere cijfers halen of langer op school blijven, is een andere vraag waarvoor de reportage geen uitkomsten geeft."
+      ],
+      "image_query": "preview:digitale-les"
+    },
+    {
+      "title": "Forellenkwekerij in Bosnië vervoert vis weer over de rivier",
+      "teaser": "Na de overstromingen van 2024 hervatte een kwekerij in Donja Drežnica het werk; transport over water vervangt er weer een deel van het vervoer per vrachtwagen. Het bedrijf is een van 67 gesteunde ondernemingen; effecten komen uit projectrapportage.",
+      "source": "UNDP, uitvoerder",
+      "url": "https://www.undp.org/bosnia-herzegovina/news/recovery-after-floods-european-union-support-improves-operations-fish-farm-donja-dreznica",
+      "category": "Economie",
+      "image": "/images/artikelen/2026-12-07/forellenkwekerij.jpg",
+      "image_alt": "AI-illustratie: Viskwekerij in een rivierdal",
+      "article_slug": "forellenkwekerij",
+      "article_body": [
+        "De forellenkwekerij Forelle ligt aan de Neretva bij Donja Drežnica. Bij de overstromingen van oktober 2024 raakte het gebouw van de broederij zwaar beschadigd en verloor de kwekerij de regenboogforellen waarmee zij nieuwe vis opkweekte. Het bedrijf importeerde viseitjes om de productie door te kunnen laten gaan.",
+        {
+          "h2": "Met een boot weer over de rivier"
+        },
+        "De kwekerij kocht met steun uit een Europees herstelprogramma een buitenboordmotor en twee pompen. Dankzij de motor kan het bedrijf voor een deel van het transport weer gebruikmaken van de rivier. Daarmee hoeft die lading niet meer over de weg. De pompen helpen bij het dagelijkse gebruik en beheer van water op de kwekerij.",
+        "De bijdrage kwam uit een regeling waarmee getroffen ondernemingen materialen of apparatuur konden aanschaffen. De drie aankopen laten zien hoe die hulp in dit geval is gebruikt na de directe schade aan de broederij en het verlies van de ouderdieren.",
+        {
+          "h2": "Eén van de gesteunde bedrijven"
+        },
+        "Het Ontwikkelingsprogramma van de Verenigde Naties (UNDP) meldt dat het herstelproject aan 67 kleine en middelgrote bedrijven in het getroffen gebied hulp heeft geboden. De organisatie voert het programma mede uit. De publicatie beschrijft de praktische veranderingen bij Forelle, maar geeft geen onafhankelijke meting van de financiële gevolgen voor het bedrijf of van het herstel bij alle deelnemers."
+      ],
+      "image_query": "preview:forellenkwekerij"
+    },
+    {
+      "title": "Leuvens onderzoek ziet verband tussen moment van immunotherapie en overleving",
+      "teaser": "Een analyse van 223 patiëntendossiers bij uitgezaaide nierkanker vond een gunstiger uitkomst bij een vroegere eerste dosis. Observationeel onderzoek: geen bewijs dat het tijdstip de oorzaak is.",
+      "source": "UZ Leuven en KU Leuven",
+      "url": "https://www.uzleuven.be/nl/nieuws/immunotherapie-vroeger-op-de-dag-gelinkt-aan-betere-overlevingskansen-bij-nierkanker",
       "category": "Gezondheid",
-      "teaser": "UZ Gent meldt een Belgische primeur waarbij een donorhart tijdens het vervoer in een speciaal apparaat blijft kloppen.",
+      "image": "/images/artikelen/2026-12-07/immunotherapie.jpg",
+      "image_alt": "AI-illustratie: Infuus naast een behandelstoel",
+      "article_slug": "immunotherapie",
       "article_body": [
-        "Een donorhart moet na uitname naar de ontvanger worden gebracht. Gewoonlijk wordt het onderweg gekoeld. Bij de ingreep die UZ Gent beschrijft, kreeg het hart onderweg zuurstofrijk bloed via een draagbaar apparaat. Het kon daardoor blijven kloppen tot aan de transplantatie.",
+        "Onderzoekers van UZ Leuven en AZ Groeninge bekeken de gegevens van 223 mensen met uitgezaaide heldercellige nierkanker. Alle deelnemers kregen immunotherapie. In de patiëntendossiers zagen de onderzoekers een verband tussen het tijdstip van de eerste behandeling en de kans om aan nierkanker te overlijden.",
         {
-          "h2": "Een hart onderweg kunnen volgen"
+          "h2": "Het tijdstip van de eerste dosis"
         },
-        "Zo'n apparaat is meer dan een transportkist. De doorstroming houdt het donorhart actief terwijl het onderweg is. Zorgverleners kunnen in die periode volgen hoe het zich gedraagt. De aanpak vraagt gespecialiseerde apparatuur en afstemming tussen de teams die het hart ophalen, vervoeren en transplanteren.",
+        "In de analyse hing elk uur later waarop patiënten de eerste dosis kregen samen met een 12 procent hoger risico om aan nierkanker te overlijden. Dat is een relatief verschil binnen het onderzoek. Het cijfer zegt dus niet hoeveel procentpunten iemands persoonlijke kans op overlijden verandert als de afspraak een uur opschuift.",
+        "Het gaat om een terugblik op behandelingen die al hadden plaatsgevonden. De onderzoekers wezen patiënten niet willekeurig toe aan een vroeg of laat tijdstip. Daardoor kunnen ook andere verschillen tussen de groepen een rol spelen. De uitkomst laat zien welke samenhang in de dossiers zichtbaar was en kan een aanleiding zijn om het tijdstip verder te onderzoeken.",
         {
-          "h2": "De betekenis van de Belgische primeur"
+          "h2": "Nieuwe patiënten volgen"
         },
-        "Voor UZ Gent laat de ingreep zien dat het ziekenhuis deze wijze van transport en transplantatie in de praktijk heeft toegepast. Eén transplantatie zegt nog weinig over hoeveel extra donorharten op termijn beschikbaar komen of welke aanpak voor elke patiënt het beste is. De vooruitgang is dat artsen nu ervaring hebben opgedaan met een extra manier om een donorhart tijdens de reis in conditie te houden."
+        "UZ Leuven probeert sinds midden 2024 de eerste immunotherapiekuren voor deze patiëntengroep waar mogelijk in de voormiddag te plannen. De artsen volgen het ziekteverloop vanaf de eerste dosis en vergelijken dat met eerdere behandelingen. Zo verzamelen ze nieuwe gegevens over de vraag of het waargenomen verband terugkomt."
       ],
-      "image_query": "preview:gent-kloppend-donorhart",
-      "image_alt": "Ziekenhuisomgeving"
-    },
-    {
-      "article_slug": "australie-inheemse-rangers",
-      "title": "Inheemse rangers beschermen leefgebieden in de Australische woestijn",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/",
-      "category": "Natuur & klimaat",
-      "teaser": "Ongeveer 885 rangers werken binnen de Indigenous Desert Alliance aan natuurbeheer in afgelegen Australische woestijngebieden.",
-      "article_body": [
-        "Voor inheemse rangers in de Australische woestijn hoort vuur bij het beheer van het landschap. In Mongabay vertelt Samantha Murray van de Indigenous Desert Alliance hoe plaatselijke gemeenschappen kennis over hun land inzetten om kwetsbare leefgebieden te beschermen.",
-        {
-          "h2": "Lokale kennis bepaalt de aanpak"
-        },
-        "De alliantie brengt ongeveer zeventig rangerteams samen. Plaatselijke kenners en Traditional Owners helpen bepalen waar en wanneer natuurbeheer nodig is. Voor afgelegen gebieden kan ook luchtvaart worden ingezet. De afwegingen blijven gebaseerd op kennis van het gebied zelf, die van generatie op generatie wordt doorgegeven.",
-        {
-          "h2": "Wat er op het spel staat"
-        },
-        "De woestijn is het leefgebied van onder meer de nachtpapegaai en de grote woestijnskink. Het programma probeert de omstandigheden voor zulke soorten te behouden door het landschap op de plaatselijke ecologie af te stemmen. Het artikel van Mongabay beschrijft vooral de werkwijze en de omvang van het netwerk. Het biedt daarmee een concreet beeld van wie het beheer uitvoert en hoe traditionele kennis daarbij een rol krijgt naast moderne hulpmiddelen."
-      ],
-      "image_query": "preview:australie-inheemse-rangers",
-      "image_alt": "Rood zand en struiken in de Australische outback"
-    },
-    {
-      "article_slug": "mit-robotgeheugen",
-      "title": "Robot met nieuw geheugensysteem slaagt vaker voor meerstapstaken",
-      "source": "MIT News",
-      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-      "category": "Energie & innovatie",
-      "teaser": "Onderzoekers van MIT en Carnegie Mellon zagen in proeven dat een robot met hun nieuwe geheugensysteem ongeveer 92 procent van de geteste opruimtaken succesvol uitvoerde.",
-      "article_body": [
-        "Een robot die een blokje in een lade moet leggen, moet niet alleen herkennen wat er voor hem ligt. Hij moet ook relevante informatie uit eerdere stappen kunnen gebruiken. Onderzoekers van MIT en Carnegie Mellon ontwikkelden daarvoor een geheugensysteem dat de belangrijkste gegevens uit eerdere waarnemingen bewaart.",
-        {
-          "h2": "Informatie onthouden zonder alles opnieuw te analyseren"
-        },
-        "Tijdens de training helpen grotere AI-modellen bepalen welke details uit beelden en eerdere handelingen belangrijk zijn. Een kleiner model leert vervolgens die informatie compact op te slaan. Bij het uitvoeren van een taak kan de robot daarmee sneller reageren op veranderingen in zijn omgeving.",
-        {
-          "h2": "Een meetbaar verschil in de proeven"
-        },
-        "In virtuele en fysieke tests kon een robotarm in ongeveer 92 procent van de gevallen blokjes oppakken en opbergen. Volgens MIT was dat circa 25 procentpunt hoger dan de eerstvolgende onderzochte aanpak. Dat is een concreet resultaat in een afgebakende taak, geen bewijs dat robots nu zelfstandig alle huishoudelijke of industriële klussen kunnen uitvoeren. Verder onderzoek moet uitwijzen hoe goed het systeem werkt bij andere taken en in minder voorspelbare omgevingen."
-      ],
-      "image_query": "preview:mit-robotgeheugen",
-      "image_alt": "Illustratie van een robot"
-    },
-    {
-      "article_slug": "eu-schonere-industriewarmte",
-      "title": "EU kent 543 miljoen euro toe aan 49 warmte- en waterstofprojecten",
-      "source": "CINEA / Europese Commissie",
-      "url": "https://cinea.ec.europa.eu/news-events/news/innovation-fund-awards-eur543-million-almost-50-heat-and-hydrogen-projects-2026-12-02_en?prefLang=es",
-      "category": "Energie & innovatie",
-      "teaser": "Het Europese Innovatiefonds meldt dat 49 projecten subsidieovereenkomsten ter waarde van 543 miljoen euro hebben gesloten voor schonere industriële warmte en waterstof.",
-      "article_body": [
-        "De Europese uitvoeringsorganisatie CINEA meldde op 2 december dat 49 projecten subsidieovereenkomsten hebben gesloten met een gezamenlijke waarde van 543 miljoen euro. De projecten komen voort uit twee financieringsrondes van het Europese Innovatiefonds die in december 2025 begonnen.",
-        {
-          "h2": "Van plannen naar getekende overeenkomsten"
-        },
-        "Een deel van de projecten is gericht op de warmte die fabrieken bij hun productie nodig hebben. Veel van die warmte wordt nu nog met fossiele brandstoffen opgewekt. De andere ronde gaat over waterstof. Voor de betrokken bedrijven vormen de overeenkomsten een concrete stap richting investeringen in schonere productie.",
-        {
-          "h2": "De uitstootwinst moet nog volgen"
-        },
-        "Het toegekende geld betekent niet dat de installaties al draaien of dat de verwachte uitstootvermindering al is bereikt. De projecten moeten worden gerealiseerd en hun prestaties moeten in de praktijk blijken. Het nieuwe aan dit bericht is dat de financiering voor deze groep projecten daadwerkelijk is vastgelegd. Daarmee komt het uitvoeren van de investeringsplannen dichterbij."
-      ],
-      "image_query": "preview:eu-schonere-industriewarmte",
-      "image_alt": "Industriële machine"
+      "image_query": "preview:immunotherapie"
     }
   ],
   "headlines": [
     {
-      "title": "Inflatie in november komt in eerste raming uit op 3,4 procent",
-      "url": "https://www.cbs.nl/nl-nl/nieuws/2026/49/inflatie-in-november-3-4-procent-bij-snelle-raming",
-      "source": "CBS",
-      "summary": "In oktober was dat 3,7 procent. De definitieve cijfers verschijnen op 8 december."
+      "title": "Kabinet brengt nieuwe ruimte voor rivieren in kaart",
+      "teaser": "Het ontwerp van het Nationaal Waterprogramma gaat op 21 december ter inzage. Grenslijnen liggen nog niet vast en uitvoering is volgens het kabinet pas na 2050 nodig.",
+      "source": "Rijksoverheid",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/ruimte-voor-de-rivier-om-overstromingen-te-voorkomen"
     },
     {
-      "title": "Zware regen leidt tot overstromingen in Zuid-Californië",
-      "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
-      "source": "The Guardian",
-      "summary": "Hevige regen veroorzaakte overstromingen en leidde tot evacuaties en verstoringen van het verkeer."
+      "title": "WMO verwacht El Niño tot ten minste maart",
+      "teaser": "Volgens de Wereld Meteorologische Organisatie nadert het uitzonderlijk sterke weerfenomeen zijn piek. De effecten op weer en zee kunnen langer aanhouden.",
+      "source": "WMO",
+      "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027"
     },
     {
-      "title": "Amerikaanse gezanten zouden senatoren bijpraten over Oekraïne",
-      "url": "https://www.investing.com/news/politics-news/trump-envoys-to-give-classified-us-senate-briefing-as-new-ukraine-talks-loom-5057982",
-      "source": "Reuters",
-      "summary": "Reuters meldde dinsdag dat een besloten briefing op het programma stond, voorafgaand aan nieuwe gesprekken over een mogelijk einde aan de oorlog."
+      "title": "Meerdere doden bij Israëlische luchtaanval in Gaza",
+      "teaser": "Israël zegt dat bij de aanval ook de militaire leider van Hamas omkwam.",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/47441d4acef979e171e5b765d8ea0e25"
     }
   ]
 }
