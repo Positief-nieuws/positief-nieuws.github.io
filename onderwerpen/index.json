@@ -3,57 +3,57 @@
     "label": "Cultuur",
     "slug": "cultuur",
     "url": "/cultuur/",
-    "nl_count": 9,
+    "nl_count": 10,
     "int_count": 10,
-    "latest": "2026-12-07"
+    "latest": "2026-12-10"
   },
   {
     "label": "Economie",
     "slug": "economie",
     "url": "/economie/",
-    "nl_count": 15,
+    "nl_count": 16,
     "int_count": 4,
-    "latest": "2026-12-07"
+    "latest": "2026-12-10"
   },
   {
     "label": "Energie & innovatie",
     "slug": "energie-en-innovatie",
     "url": "/energie-en-innovatie/",
-    "nl_count": 17,
-    "int_count": 17,
-    "latest": "2026-12-07"
+    "nl_count": 18,
+    "int_count": 18,
+    "latest": "2026-12-10"
   },
   {
     "label": "Gezondheid",
     "slug": "gezondheid",
     "url": "/gezondheid/",
-    "nl_count": 18,
+    "nl_count": 19,
     "int_count": 39,
-    "latest": "2026-12-07"
+    "latest": "2026-12-10"
   },
   {
     "label": "Mens",
     "slug": "mens",
     "url": "/mens/",
-    "nl_count": 51,
-    "int_count": 20,
-    "latest": "2026-12-03"
+    "nl_count": 52,
+    "int_count": 22,
+    "latest": "2026-12-10"
   },
   {
     "label": "Natuur & klimaat",
     "slug": "natuur-en-klimaat",
     "url": "/natuur-en-klimaat/",
-    "nl_count": 40,
-    "int_count": 52,
-    "latest": "2026-12-07"
+    "nl_count": 41,
+    "int_count": 54,
+    "latest": "2026-12-10"
   },
   {
     "label": "Wetenschap",
     "slug": "wetenschap",
     "url": "/wetenschap/",
     "nl_count": 12,
-    "int_count": 29,
-    "latest": "2026-12-07"
+    "int_count": 30,
+    "latest": "2026-12-10"
   },
   {
     "label": "Sport",

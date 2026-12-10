@@ -5213,6 +5213,108 @@
       "check_frequency": "manual",
       "limitations": "Verwachting; verschillende regionale gevolgen.",
       "channels": []
+    },
+    {
+      "source_id": "spaarnediners",
+      "organization_id": "spaarnediners",
+      "name": "Spaarnediners",
+      "website": "https://spaarnediners.nl/",
+      "category": "A",
+      "topics": [
+        "Mens"
+      ],
+      "geography": "nl",
+      "source_type": "original_publication",
+      "reliability_notes": "De cijfers en reacties komen van de organisator; vervolg is afhankelijk van fondsenwerving.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "De cijfers en reacties komen van de organisator; vervolg is afhankelijk van fondsenwerving.",
+      "channels": []
+    },
+    {
+      "source_id": "greenpeace-nederland",
+      "organization_id": "greenpeace-nederland",
+      "name": "Greenpeace Nederland",
+      "website": "https://www.greenpeace.org/",
+      "category": "A",
+      "topics": [
+        "Natuur & klimaat"
+      ],
+      "geography": "nl",
+      "source_type": "original_publication",
+      "reliability_notes": "Nog geen uitslagen of bewezen herkomst van verontreiniging.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Nog geen uitslagen of bewezen herkomst van verontreiniging.",
+      "channels": []
+    },
+    {
+      "source_id": "de-utrechtse-internet-courant",
+      "organization_id": "de-utrechtse-internet-courant",
+      "name": "De Utrechtse Internet Courant",
+      "website": "https://www.duic.nl/",
+      "category": "B",
+      "topics": [
+        "Economie"
+      ],
+      "geography": "nl",
+      "source_type": "original_publication",
+      "reliability_notes": "Eén winkel; geen uitspraak over besteding of vervolg.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Eén winkel; geen uitspraak over besteding of vervolg.",
+      "channels": []
+    },
+    {
+      "source_id": "destatis",
+      "organization_id": "destatis",
+      "name": "Destatis",
+      "website": "https://www.destatis.de/",
+      "category": "A",
+      "topics": [
+        "Energie & innovatie"
+      ],
+      "geography": "int",
+      "source_type": "original_publication",
+      "reliability_notes": "Voorlopige kwartaalcijfers voor in Duitsland opgewekte en ingevoede stroom.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Voorlopige kwartaalcijfers voor in Duitsland opgewekte en ingevoede stroom.",
+      "channels": []
+    },
+    {
+      "source_id": "xinhua",
+      "organization_id": "xinhua",
+      "name": "Xinhua",
+      "website": "https://chinaview.cn/",
+      "category": "B",
+      "topics": [
+        "Natuur & klimaat"
+      ],
+      "geography": "int",
+      "source_type": "original_publication",
+      "reliability_notes": "Lokale recordtelling uit vorig seizoen, geen actuele winterstand of mondiaal populatiecijfer.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Lokale recordtelling uit vorig seizoen, geen actuele winterstand of mondiaal populatiecijfer.",
+      "channels": []
+    },
+    {
+      "source_id": "kansfonds",
+      "organization_id": "kansfonds",
+      "name": "Kansfonds",
+      "website": "https://www.kansfonds.nl/",
+      "category": "A",
+      "topics": [
+        "Actualiteit"
+      ],
+      "geography": "nl",
+      "source_type": "original_publication",
+      "reliability_notes": "Het is een schatting met bandbreedte.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Het is een schatting met bandbreedte.",
+      "channels": []
     }
   ]
 }

@@ -1,0 +1,553 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-10",
+  "news_sha256": "3aff817b1013fd30e6684b01ed5d92085f41f102a7ce27b983a5baa4893a44b9",
+  "approved": true,
+  "approved_by": "Tom de Haas",
+  "variation_exception_reason": "",
+  "articles": {
+    "nl:3d-geprinte-medicatie": {
+      "source_id": "tno",
+      "organization_id": "tno",
+      "article_url": "https://www.tno.nl/nl/newsroom/2026/12/3d-geprinte-medicatie-maat-eerst-patient/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "checked_on": "2026-12-10",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "3d-geprinte-medicatie",
+      "evidence": {
+        "primary_url": "https://www.tno.nl/nl/newsroom/2026/12/3d-geprinte-medicatie-maat-eerst-patient/",
+        "claim": "Eerste Nederlandse patiënt krijgt 3D-geprinte medicijnen op maat voorgeschreven",
+        "support": "TNO beschrijft het eerste voorschrift in reguliere zorg, hydrocortison en verschillende tabletsterktes.",
+        "limitations": "Eén patiënt; opschaling nog te onderzoeken.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie, gelabeld als AI-illustratie. Beeldbestand 3d-geprinte-medicatie.jpg."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, onderwerp en titel."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "TNO beschrijft het eerste voorschrift in reguliere zorg, hydrocortison en verschillende tabletsterktes.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:spaarnediners-jongerendiner": {
+      "source_id": "spaarnediners",
+      "organization_id": "spaarnediners",
+      "article_url": "https://spaarnediners.nl/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-09",
+      "event_date": "2026-12-07",
+      "checked_on": "2026-12-10",
+      "dates_checked": true,
+      "new_development": "Site meldt het eerste jongerendiner met COA en Rudolf Steiner College. De organisator bevestigt per e-mail op 9 december zestig deelnemers en twee aanmeldingen als vrijwilliger; e-mail van 10 december bevestigt de herkomst van de tip.",
+      "topic_id": "spaarnediners-jongerendiner",
+      "evidence": {
+        "primary_url": "https://spaarnediners.nl/",
+        "claim": "Zestig jongeren koken en eten samen bij het eerste Haarlemse jongerendiner",
+        "support": "Site meldt het eerste jongerendiner met COA en Rudolf Steiner College. De organisator bevestigt per e-mail op 9 december zestig deelnemers en twee aanmeldingen als vrijwilliger; e-mail van 10 december bevestigt de herkomst van de tip.",
+        "limitations": "De cijfers en reacties komen van de organisator; vervolg is afhankelijk van fondsenwerving.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Twee door Spaarnediners aangeleverde foto’s. Organisator bevestigt per mail van 10 december dat deze gebruikt mogen worden zonder copyrightvermelding en dat gezichten zonder toestemming vooraf zijn bewerkt."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, onderwerp en titel."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Site meldt het eerste jongerendiner met COA en Rudolf Steiner College. De organisator bevestigt per e-mail op 9 december zestig deelnemers en twee aanmeldingen als vrijwilliger; e-mail van 10 december bevestigt de herkomst van de tip.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:magneetveld-groene-waterstof": {
+      "source_id": "universiteit-twente",
+      "organization_id": "universiteit-twente",
+      "article_url": "https://www.utwente.nl/over-ons/nieuws-events-ceremonies/nieuws/2026/12/1325247/magneetveld-versnelt-productie-van-groene-waterstof-door-betere-stroomgeleiding",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "checked_on": "2026-12-10",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "magneetveld-groene-waterstof",
+      "evidence": {
+        "primary_url": "https://www.utwente.nl/over-ons/nieuws-events-ceremonies/nieuws/2026/12/1325247/magneetveld-versnelt-productie-van-groene-waterstof-door-betere-stroomgeleiding",
+        "claim": "Twentse onderzoekers achterhalen hoe een magneetveld een waterstoftest beïnvloedt",
+        "support": "Universiteit Twente meldt dat de schijnbare versnelling grotendeels verdwijnt bij correctie voor weerstand in het magneetveld.",
+        "limitations": "Experiment op labschaal, geen bewijs voor industriële besparing.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie, gelabeld als AI-illustratie. Beeldbestand magneetveld-groene-waterstof.jpg."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, onderwerp en titel."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Universiteit Twente meldt dat de schijnbare versnelling grotendeels verdwijnt bij correctie voor weerstand in het magneetveld.",
+      "scores": {
+        "positive_value": 1,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 2
+      }
+    },
+    "nl:pfas-burgeronderzoek-dordrecht": {
+      "source_id": "greenpeace-nederland",
+      "organization_id": "greenpeace-nederland",
+      "article_url": "https://www.greenpeace.org/nl/algemeen/85615/basisscholieren-nemen-eerste-pfas-monsters-in-zwemwater-dordrecht/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "checked_on": "2026-12-10",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "pfas-burgeronderzoek-dordrecht",
+      "evidence": {
+        "primary_url": "https://www.greenpeace.org/nl/algemeen/85615/basisscholieren-nemen-eerste-pfas-monsters-in-zwemwater-dordrecht/",
+        "claim": "Dordtse scholieren trappen burgeronderzoek naar PFAS in zwemwater af",
+        "support": "Organisator meldt eerste monsters door basisschool De Regenboog en deelname door inwoners; NOS Jeugdjournaal bevestigt de start.",
+        "limitations": "Nog geen uitslagen of bewezen herkomst van verontreiniging.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie, gelabeld als AI-illustratie. Beeldbestand pfas-burgeronderzoek-dordrecht.jpg."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, onderwerp en titel."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Organisator meldt eerste monsters door basisschool De Regenboog en deelname door inwoners; NOS Jeugdjournaal bevestigt de start.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:white-friday-voedselbank": {
+      "source_id": "de-utrechtse-internet-courant",
+      "organization_id": "de-utrechtse-internet-courant",
+      "article_url": "https://www.duic.nl/nieuws/positief/61708/white-friday-actie-utrechtse-gert-jan-voor-voedselbank-groot-succes-klanten-reageerden-echt-fantastisch",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-04",
+      "checked_on": "2026-12-10",
+      "dates_checked": true,
+      "new_development": "Interview van DUIC met de initiatiefnemer en verslag van Biernet bevestigen een cheque van ruim 1.650 euro voor Voedselbank Utrecht.",
+      "topic_id": "white-friday-voedselbank",
+      "evidence": {
+        "primary_url": "https://www.duic.nl/nieuws/positief/61708/white-friday-actie-utrechtse-gert-jan-voor-voedselbank-groot-succes-klanten-reageerden-echt-fantastisch",
+        "claim": "Utrechtse winkel draait Black Friday om en haalt ruim € 1.650 op voor de Voedselbank",
+        "support": "Interview van DUIC met de initiatiefnemer en verslag van Biernet bevestigen een cheque van ruim 1.650 euro voor Voedselbank Utrecht.",
+        "limitations": "Eén winkel; geen uitspraak over besteding of vervolg.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie, gelabeld als AI-illustratie. Beeldbestand white-friday-voedselbank.jpg."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, onderwerp en titel."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Interview van DUIC met de initiatiefnemer en verslag van Biernet bevestigen een cheque van ruim 1.650 euro voor Voedselbank Utrecht.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 2
+      }
+    },
+    "nl:laatste-cafe-bavel": {
+      "source_id": "omroep-brabant",
+      "organization_id": "omroep-brabant",
+      "article_url": "https://www.omroepbrabant.nl/nieuws/6037330/drie-vrienden-redden-laatste-cafe-in-het-dorp-nu-3-uurkes-vurraf-kroeg",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "checked_on": "2026-12-10",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "laatste-cafe-bavel",
+      "evidence": {
+        "primary_url": "https://www.omroepbrabant.nl/nieuws/6037330/drie-vrienden-redden-laatste-cafe-in-het-dorp-nu-3-uurkes-vurraf-kroeg",
+        "claim": "Drie vrienden houden het laatste café van Bavel open",
+        "support": "Omroep Brabant interviewde de uitbater op 7 december bij de carnavalsbekendmaking. Hij beschrijft hoe hij samen met twee vrienden het laatste café overnam.",
+        "limitations": "Overname dateert van vóór de bekendmaking; precieze overdrachtsdatum niet genoemd.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie, gelabeld als AI-illustratie. Beeldbestand laatste-cafe-bavel.jpg."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, onderwerp en titel."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Omroep Brabant interviewde de uitbater op 7 december bij de carnavalsbekendmaking. Hij beschrijft hoe hij samen met twee vrienden het laatste café overnam.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 1
+      }
+    },
+    "int:roman-telescoop-eerste-beelden": {
+      "source_id": "esa",
+      "organization_id": "esa",
+      "article_url": "https://www.esa.int/sl/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "checked_on": "2026-12-10",
+      "dates_checked": true,
+      "new_development": "ESA meldt eerste Roman-beelden, waaronder een Melkwegmozaïek van meer dan tien miljard pixels.",
+      "topic_id": "roman-telescoop-eerste-beelden",
+      "evidence": {
+        "primary_url": "https://www.esa.int/sl/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+        "claim": "Nieuwe Roman-ruimtetelescoop toont de Melkweg op ruim tien miljard pixels",
+        "support": "ESA meldt eerste Roman-beelden, waaronder een Melkwegmozaïek van meer dan tien miljard pixels.",
+        "limitations": "Inbedrijfstelling loopt nog; geen ontdekkingen toegeschreven aan toekomstige waarnemingen.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie, gelabeld als AI-illustratie. Beeldbestand roman-telescoop-eerste-beelden.jpg."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, onderwerp en titel."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "ESA meldt eerste Roman-beelden, waaronder een Melkwegmozaïek van meer dan tien miljard pixels.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:arabische-oryx-herstel": {
+      "source_id": "iucn",
+      "organization_id": "iucn",
+      "article_url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red?language=en",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "checked_on": "2026-12-10",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "arabische-oryx-herstel",
+      "evidence": {
+        "primary_url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red?language=en",
+        "claim": "Arabische oryx geldt als minder bedreigd na terugkeer in het wild",
+        "support": "IUCN verlaagt status Arabische oryx van kwetsbaar naar gevoelig en beschrijft fok en herintroductie.",
+        "limitations": "Aanpassing van wereldwijd risico; afzonderlijke populaties blijven kwetsbaar.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie, gelabeld als AI-illustratie. Beeldbestand arabische-oryx-herstel.jpg."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, onderwerp en titel."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "IUCN verlaagt status Arabische oryx van kwetsbaar naar gevoelig en beschrijft fok en herintroductie.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 2
+      }
+    },
+    "int:scholen-vasylkiv-herstel": {
+      "source_id": "undp",
+      "organization_id": "undp",
+      "article_url": "https://www.undp.org/ukraine/press-releases/nearly-1000-students-benefit-undp-and-spain-restore-two-war-damaged-schools-vasylkiv",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-07",
+      "event_date": "2026-12-04",
+      "checked_on": "2026-12-10",
+      "dates_checked": true,
+      "new_development": "UNDP meldt afgerond herstel van twee scholen, 964 leerlingen en verbeteringen aan toegankelijkheid en isolatie.",
+      "topic_id": "scholen-vasylkiv-herstel",
+      "evidence": {
+        "primary_url": "https://www.undp.org/ukraine/press-releases/nearly-1000-students-benefit-undp-and-spain-restore-two-war-damaged-schools-vasylkiv",
+        "claim": "Twee herstelde Oekraïense scholen bieden 964 leerlingen betere lesomstandigheden",
+        "support": "UNDP meldt afgerond herstel van twee scholen, 964 leerlingen en verbeteringen aan toegankelijkheid en isolatie.",
+        "limitations": "Projectrapportage; geen leerprestaties gemeten.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie, gelabeld als AI-illustratie. Beeldbestand scholen-vasylkiv-herstel.jpg."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, onderwerp en titel."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "UNDP meldt afgerond herstel van twee scholen, 964 leerlingen en verbeteringen aan toegankelijkheid en isolatie.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:duitsland-hernieuwbare-stroom": {
+      "source_id": "destatis",
+      "organization_id": "destatis",
+      "article_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-04",
+      "event_date": "2026-09-30",
+      "checked_on": "2026-12-10",
+      "dates_checked": true,
+      "new_development": "Destatis meldt 12,2 procent meer hernieuwbare opwek dan in derde kwartaal 2025 en een aandeel van 65,4 procent.",
+      "topic_id": "duitsland-hernieuwbare-stroom",
+      "evidence": {
+        "primary_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
+        "claim": "Duitsland wekt in het derde kwartaal 12,2 procent meer hernieuwbare stroom op",
+        "support": "Destatis meldt 12,2 procent meer hernieuwbare opwek dan in derde kwartaal 2025 en een aandeel van 65,4 procent.",
+        "limitations": "Voorlopige kwartaalcijfers voor in Duitsland opgewekte en ingevoede stroom.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie, gelabeld als AI-illustratie. Beeldbestand duitsland-hernieuwbare-stroom.jpg."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, onderwerp en titel."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Destatis meldt 12,2 procent meer hernieuwbare opwek dan in derde kwartaal 2025 en een aandeel van 65,4 procent.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:zwartnekkraanvogels-caohai": {
+      "source_id": "xinhua",
+      "organization_id": "xinhua",
+      "article_url": "https://chinaview.cn/20261208/ead62d9a7c2045f18b9f1c18345039c1/c.html",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-08",
+      "event_date": "2026-03-31",
+      "checked_on": "2026-12-10",
+      "dates_checked": true,
+      "new_development": "Xinhua rapporteert in december 2.898 zwartnekkraanvogels in het winterseizoen 2025–2026. Fix The News en de Chinese overheidsvoorlichting noemen hetzelfde aantal.",
+      "topic_id": "zwartnekkraanvogels-caohai",
+      "evidence": {
+        "primary_url": "https://chinaview.cn/20261208/ead62d9a7c2045f18b9f1c18345039c1/c.html",
+        "claim": "Bij Chinees meer overwinteren bijna 2.900 zwartnekkraanvogels",
+        "support": "Xinhua rapporteert in december 2.898 zwartnekkraanvogels in het winterseizoen 2025–2026. Fix The News en de Chinese overheidsvoorlichting noemen hetzelfde aantal.",
+        "limitations": "Lokale recordtelling uit vorig seizoen, geen actuele winterstand of mondiaal populatiecijfer.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie, gelabeld als AI-illustratie. Beeldbestand zwartnekkraanvogels-caohai.jpg."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, onderwerp en titel."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Xinhua rapporteert in december 2.898 zwartnekkraanvogels in het winterseizoen 2025–2026. Fix The News en de Chinese overheidsvoorlichting noemen hetzelfde aantal.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 2
+      }
+    },
+    "int:vrouwen-srebrenica": {
+      "source_id": "undp",
+      "organization_id": "undp",
+      "article_url": "https://www.undp.org/bosnia-herzegovina/stories/women-srebrenicas-villages-take-their-step-forward",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "checked_on": "2026-12-10",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "vrouwen-srebrenica",
+      "evidence": {
+        "primary_url": "https://www.undp.org/bosnia-herzegovina/stories/women-srebrenicas-villages-take-their-step-forward",
+        "claim": "Vrouwen uit dorpen rond Srebrenica zetten eigen buurtinitiatieven op",
+        "support": "UNDP noemt drie trainingsonderdelen en twee door deelnemers uitgevoerde lokale initiatieven.",
+        "limitations": "Projectpartner beschrijft deelnemerservaringen; geen gemeten langetermijneffect.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie, gelabeld als AI-illustratie. Beeldbestand vrouwen-srebrenica.jpg."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, onderwerp en titel."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "UNDP noemt drie trainingsonderdelen en twee door deelnemers uitgevoerde lokale initiatieven.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 1
+      }
+    },
+    "headlines:0": {
+      "source_id": "kansfonds",
+      "organization_id": "kansfonds",
+      "article_url": "https://www.kansfonds.nl/artikelen/omvang-dak-en-thuisloosheid-in-nederland-geschat-op-77-000-tot-86-000-mensen/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "checked_on": "2026-12-10",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "ethos-2026-landelijke-schatting",
+      "evidence": {
+        "primary_url": "https://www.kansfonds.nl/artikelen/omvang-dak-en-thuisloosheid-in-nederland-geschat-op-77-000-tot-86-000-mensen/",
+        "claim": "Kansfonds schat 77.000 tot 86.000 dak- of thuisloze mensen",
+        "support": "Kansfonds schat 77.000–86.000 mensen op basis van ETHOS-tellingen.",
+        "limitations": "Het is een schatting met bandbreedte.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, onderwerp en titel."
+      }
+    },
+    "headlines:1": {
+      "source_id": "apnews-com",
+      "organization_id": "apnews-com",
+      "article_url": "https://apnews.com/article/63c1dbc6dbec88a96ea8d3eb9b52163e",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "checked_on": "2026-12-10",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "saksen-anhalt-siegmund",
+      "evidence": {
+        "primary_url": "https://apnews.com/article/63c1dbc6dbec88a96ea8d3eb9b52163e",
+        "claim": "AfD-politicus gekozen tot regeringsleider in Saksen-Anhalt",
+        "support": "Associated Press verslaat de verkiezing van Ulrich Siegmund tot regeringsleider van Saksen-Anhalt.",
+        "limitations": "Deelstaatregering; geen uitspraak over andere regeringen.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, onderwerp en titel."
+      }
+    },
+    "headlines:2": {
+      "source_id": "who",
+      "organization_id": "who",
+      "article_url": "https://www.who.int/singapore/news/detail-global/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "checked_on": "2026-12-10",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "world-malaria-report-2026",
+      "evidence": {
+        "primary_url": "https://www.who.int/singapore/news/detail-global/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+        "claim": "WHO waarschuwt dat vooruitgang tegen malaria vertraagt",
+        "support": "Het World malaria report en het WHO-bericht melden vertraagde vooruitgang.",
+        "limitations": "Mondiale schattingen en verschillen per land.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het editiearchief op URL, onderwerp en titel."
+      }
+    }
+  }
+}
