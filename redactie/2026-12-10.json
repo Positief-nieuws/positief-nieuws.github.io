@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "edition_date": "2026-12-10",
-  "news_sha256": "3aff817b1013fd30e6684b01ed5d92085f41f102a7ce27b983a5baa4893a44b9",
+  "news_sha256": "c4b04e1f4afe67b152d4e380d21e3106a0e5b4ac7bf4728fb59d79b0d59b6930",
   "approved": true,
   "approved_by": "Tom de Haas",
   "variation_exception_reason": "",
@@ -96,7 +96,7 @@
       "topic_id": "magneetveld-groene-waterstof",
       "evidence": {
         "primary_url": "https://www.utwente.nl/over-ons/nieuws-events-ceremonies/nieuws/2026/12/1325247/magneetveld-versnelt-productie-van-groene-waterstof-door-betere-stroomgeleiding",
-        "claim": "Twentse onderzoekers achterhalen hoe een magneetveld een waterstoftest beïnvloedt",
+        "claim": "Twentse onderzoekers maken proeven met groene waterstof betrouwbaarder",
         "support": "Universiteit Twente meldt dat de schijnbare versnelling grotendeels verdwijnt bij correctie voor weerstand in het magneetveld.",
         "limitations": "Experiment op labschaal, geen bewijs voor industriële besparing.",
         "verified": true

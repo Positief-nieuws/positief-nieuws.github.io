@@ -58,28 +58,6 @@
       ]
     },
     {
-      "title": "Twentse onderzoekers achterhalen hoe een magneetveld een waterstoftest beïnvloedt",
-      "teaser": "Een magneetveld verlaagt in de proefopstelling de elektrische weerstand. Nadat de onderzoekers daarvoor corrigeerden, verdween het grootste deel van de schijnbare versnelling van de reactie zelf.",
-      "source": "Universiteit Twente",
-      "url": "https://www.utwente.nl/over-ons/nieuws-events-ceremonies/nieuws/2026/12/1325247/magneetveld-versnelt-productie-van-groene-waterstof-door-betere-stroomgeleiding",
-      "article_slug": "magneetveld-groene-waterstof",
-      "category": "Energie & innovatie",
-      "image_query": "preview:magneetveld-groene-waterstof",
-      "image_alt": "AI-illustratie: Laboratoriumopstelling voor elektrolyse",
-      "article_body": [
-        "Een magnetisch veld kan in een proefopstelling veranderen hoe goed elektriciteit door het systeem stroomt. Onderzoekers van de Universiteit Twente wilden weten wat dat betekent voor de productie van waterstof met behulp van elektriciteit. Hun meetresultaten helpen twee effecten van elkaar te onderscheiden die gemakkelijk op één hoop terechtkomen.",
-        {
-          "h2": "Wat verandert er in het magneetveld?"
-        },
-        "Om met elektrolyse waterstof te maken, loopt er stroom door een opstelling waarin water wordt gesplitst. De elektrische weerstand beïnvloedt hoeveel spanning daarvoor nodig is. Wie wil meten of de chemische reactie zelf sneller gaat, moet rekening houden met die weerstand.",
-        "Als de onderzoekers rekenden met de weerstand die ze buiten het magneetveld hadden gemeten, leek een maatstaf voor de reactiesnelheid bijna twintig procent beter. Toen ze de weerstand gebruikten die ze binnen het magneetveld hadden gemeten, bleef diezelfde maatstaf vrijwel gelijk. De verandering in stroomgeleiding verklaarde dus het grootste deel van het aanvankelijk gemeten verschil.",
-        {
-          "h2": "Een nauwkeurigere manier om proeven te vergelijken"
-        },
-        "Het resultaat helpt onderzoekers om hun metingen beter te interpreteren. Ze kunnen voortaan gerichter kijken of een verandering voortkomt uit de chemische reactie of uit de manier waarop stroom door de opstelling gaat. Hoeveel energie deze aanpak in een grotere installatie zou besparen, is met deze proef niet vastgesteld."
-      ]
-    },
-    {
       "title": "Dordtse scholieren trappen burgeronderzoek naar PFAS in zwemwater af",
       "teaser": "Leerlingen van basisschool De Regenboog namen op 8 december de eerste watermonsters van een nieuw burgeronderzoek. Ook inwoners van de Drechtsteden kunnen monsters aanleveren voor analyse.",
       "source": "Greenpeace Nederland",
@@ -143,6 +121,28 @@
           "h2": "Ook volgend carnaval aan de Kloosterstraat"
         },
         "Omroep Brabant wil op 5 februari vanuit de kroeg verslag doen van de start van carnaval. Voor de verenigingen in Bavel is de vertrouwde plek er deze winter nog. De overname leverde daarmee iets concreets op voor het dorp: een ontmoetingsplek die anders dreigde te verdwijnen kan in gebruik blijven."
+      ]
+    },
+    {
+      "title": "Twentse onderzoekers maken proeven met groene waterstof betrouwbaarder",
+      "teaser": "In een Twentse proef leek een magneet de chemische reactie bijna twintig procent te versnellen. Een extra meting liet zien waar de winst echt zat: de stroom liep makkelijker door de opstelling.",
+      "source": "Universiteit Twente",
+      "url": "https://www.utwente.nl/over-ons/nieuws-events-ceremonies/nieuws/2026/12/1325247/magneetveld-versnelt-productie-van-groene-waterstof-door-betere-stroomgeleiding",
+      "article_slug": "magneetveld-groene-waterstof",
+      "category": "Energie & innovatie",
+      "image_query": "preview:magneetveld-groene-waterstof",
+      "image_alt": "AI-illustratie: Laboratoriumopstelling voor elektrolyse",
+      "article_body": [
+        "Wie water met elektriciteit splitst om waterstof te maken, heeft er baat bij als de proefopstelling de stroom goed geleidt. Onderzoekers van de Universiteit Twente hebben nu laten zien hoe je die betere geleiding kunt onderscheiden van een verandering in de chemische reactie zelf. Zo wordt duidelijker welke verbetering in het lab daadwerkelijk is bereikt en waar onderzoekers verder kunnen zoeken.",
+        {
+          "h2": "Dezelfde katalysator, een andere onderlaag"
+        },
+        "Het team vergeleek twee opstellingen met dezelfde katalysator, het materiaal dat de reactie helpt verlopen. Alleen de laag die stroom naar de katalysator voert, verschilde. Met een magneet erbij liep er meer stroom door de opstelling met een magnetische onderlaag. De elektrische weerstand van die laag daalde.",
+        "Een veelgebruikte maatstaf voor de reactiesnelheid leek aanvankelijk bijna twintig procent te verbeteren. Toen de onderzoekers voor hun berekening de weerstand gebruikten die ze in het magneetveld zelf hadden gemeten, bleef die maatstaf vrijwel gelijk. De winst in deze proef zat dus in de stroomgeleiding.",
+        {
+          "h2": "Waarom die extra meting telt"
+        },
+        "Andere teams kunnen de extra meting gebruiken om hun eigen resultaten beter te duiden. Dat helpt ze bepalen of verder onderzoek naar de katalysator zinvol is of dat ze meer kunnen bereiken door de stroomgeleiding te verbeteren. De studie toont nog niet aan hoeveel energie of geld dat in een grote installatie kan besparen."
       ]
     }
   ],
