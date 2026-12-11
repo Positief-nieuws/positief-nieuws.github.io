@@ -442,7 +442,9 @@ def build_body(data, nl, international, headlines):
         f'<p style="margin:0;font:13px/1.5 Arial,Helvetica,sans-serif;color:{MUTED};">Liever een formulier gebruiken? <a href="{SITE_URL}tip/" style="color:{GREEN_DARK};text-decoration:underline;">Tip de redactie.</a></p></td></tr>', bg="#ffffff")
     footer = email_table(
         f'<tr><td align="center" bgcolor="#f5f7f5" style="padding:20px 12px;font:12px/1.6 Arial,Helvetica,sans-serif;color:{MUTED};">'
-        f'Positief nieuws · Dit gebeurt ook.<br>{{{{ address }}}}<br>'
+        f'Positief Nieuws · Dit gebeurt ook.<br>'
+        f'<a href="{SITE_URL}" style="color:{GREEN_DARK};text-decoration:underline;">positief-nieuws.nl</a> · Nederland<br>'
+        f'Postadres via nieuwsbriefdienst Kit:<br>{{{{ address }}}}<br>'
         f'<a href="{{{{ unsubscribe_url }}}}" style="color:{GREEN_DARK};text-decoration:underline;">Afmelden</a></td></tr>', bg="#f5f7f5")
     inner = (
         header + email_spacer(18) + brand + email_spacer(20) + introduction + email_spacer(22)
