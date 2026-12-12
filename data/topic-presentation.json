@@ -1,0 +1,113 @@
+{
+  "mens": {
+    "intro": "Verhalen over mensen die iets voor elkaar betekenen.",
+    "description": "Samenleven, omzien naar elkaar en nieuwe kansen.",
+    "hero": "/images/onderwerpen/mens-nieuw-00.webp",
+    "cards": {
+      "/artikelen/2026-11-16/kinderen-met-en-zonder-beperking-samen-op-school/": "/images/onderwerpen/mens-nieuw-16.webp",
+      "/artikelen/2026-11-09/ready2work-jongeren-leerwerkplekken/": "/images/onderwerpen/mens-nieuw-21.webp",
+      "/artikelen/2026-10-19/355-miljoen-bereikbaarheid-nieuwe-woningen/": "/images/onderwerpen/mens-nieuw-31.webp",
+      "/artikelen/2026-10-15/4mijl4you-samen-bewegen-groningen/": "/images/onderwerpen/mens-nieuw-32.webp",
+      "/artikelen/2026-10-15/dress-for-success-rotterdam-25-jaar/": "/images/onderwerpen/mens-nieuw-33.webp",
+      "/artikelen/2026-09-28/azc-nuenen-open-dag-930-bezoekers-85-vrijwilligers/": "/images/onderwerpen/mens-nieuw-43.webp",
+      "/artikelen/2026-11-19/mexico/": "/images/onderwerpen/mens-nieuw-57.webp",
+      "/artikelen/2026-11-12/trinidad-tobago-uitspraak/": "/images/onderwerpen/mens-nieuw-58.webp",
+      "/artikelen/2026-11-12/jordani-helpt-leerlingen-op-300-scholen-hun-achterstand-inhalen/": "/images/onderwerpen/mens-nieuw-59.webp",
+      "/artikelen/2026-11-05/esk-valley-samen-leven/": "/images/onderwerpen/mens-nieuw-62.webp",
+      "/artikelen/2026-11-02/botswana-san-landrechten-routekaart/": "/images/onderwerpen/mens-nieuw-63.webp",
+      "/artikelen/2026-11-02/britse-moedergroepen-subsidies/": "/images/onderwerpen/mens-nieuw-64.webp",
+      "/artikelen/2026-10-15/hongarije-beperkingen-lhbti-informatie/": "/images/onderwerpen/mens-nieuw-67.webp",
+      "/artikelen/2026-10-08/financiering-landrechten-bosgemeenschappen/": "/images/onderwerpen/mens-nieuw-68.webp",
+      "/artikelen/2026-09-28/onbekende-doneert-nier-na-facebook-oproep/": "/images/onderwerpen/mens-nieuw-69.webp"
+    }
+  },
+  "natuur-en-klimaat": {
+    "intro": "Verhalen over natuurherstel, soortenbescherming en een schonere leefomgeving.",
+    "description": "Natuurherstel, soortenbescherming en een schonere leefomgeving.",
+    "hero": "/images/onderwerpen/natuur-en-klimaat.webp",
+    "cards": {
+      "/artikelen/2026-11-12/nederlandse-economie-groeit-co-uitstoot-daalt/": "/images/onderwerpen/natuur-en-klimaat-nieuw-13.webp",
+      "/artikelen/2026-11-12/waterroofkever-onnerpolder/": "/images/onderwerpen/natuur-en-klimaat-nieuw-15.webp",
+      "/artikelen/2026-11-02/utrechtse-heuvelrug-35-hectare-natuur/": "/images/onderwerpen/natuur-en-klimaat-nieuw-20.webp",
+      "/artikelen/2026-10-15/korendijkse-slikken-meer-weidevogels/": "/images/onderwerpen/natuur-en-klimaat-nieuw-25.webp",
+      "/artikelen/2026-10-08/berghof-verbindt-limburgse-natuur/": "/images/onderwerpen/natuur-en-klimaat-nieuw-30.webp",
+      "/artikelen/2026-09-28/cameras-ai-vogelaanvaringen-windmolens-op-zee/": "/images/onderwerpen/natuur-en-klimaat-nieuw-32.webp",
+      "/artikelen/2026-11-23/vn-chemicalien-afspraken/": "/images/onderwerpen/natuur-en-klimaat-nieuw-53.webp",
+      "/artikelen/2026-10-29/wereldwijd-natuurherstel-vn/": "/images/onderwerpen/natuur-en-klimaat-nieuw-65.webp",
+      "/artikelen/2026-10-29/vietnam/": "/images/onderwerpen/natuur-en-klimaat-nieuw-66.webp",
+      "/artikelen/2026-10-22/mangroven-keren-terug-madagaskar/": "/images/onderwerpen/natuur-en-klimaat-nieuw-70.webp",
+      "/artikelen/2026-10-15/keswick-marsh-natuurherstel/": "/images/onderwerpen/natuur-en-klimaat-nieuw-72.webp",
+      "/artikelen/2026-10-15/wereldwijde-natuurgebieden-ruimer-geteld/": "/images/onderwerpen/natuur-en-klimaat-nieuw-73.webp",
+      "/artikelen/2026-10-12/acht-orang-oetans-beschermd-bos/": "/images/onderwerpen/natuur-en-klimaat-nieuw-75.webp"
+    }
+  },
+  "gezondheid": {
+    "intro": "Verhalen over betere zorg, preventie en kwaliteit van leven.",
+    "description": "Betere zorg, preventie en kwaliteit van leven.",
+    "hero": "/images/onderwerpen/gezondheid.webp",
+    "cards": {
+      "/artikelen/2026-10-12/hodgkinlymfoom-betere-standaardbehandeling/": "/images/onderwerpen/gezondheid-nieuw-08.webp",
+      "/artikelen/2026-09-28/bloedwaarden-opvlamming-kinderspierziekte-eerder-signaleren/": "/images/onderwerpen/gezondheid-nieuw-12.webp",
+      "/artikelen/2026-12-03/guyana-overdracht-hiv-syfilis/": "/images/onderwerpen/gezondheid-nieuw-22.webp",
+      "/artikelen/2026-12-03/gent-kloppend-donorhart/": "/images/onderwerpen/gezondheid-nieuw-23.webp",
+      "/artikelen/2026-11-26/betere-waterbron/": "/images/onderwerpen/gezondheid-nieuw-26.webp",
+      "/artikelen/2026-11-23/finland-bewegen-70-plussers/": "/images/onderwerpen/gezondheid-nieuw-29.webp",
+      "/artikelen/2026-11-16/rsv-prikken-minder-ziekenhuisopnames-babys/": "/images/onderwerpen/gezondheid-nieuw-30.webp",
+      "/artikelen/2026-11-16/geboortezorg-6500-zorginstellingen-who/": "/images/onderwerpen/gezondheid-nieuw-31.webp",
+      "/artikelen/2026-11-12/barbados-hiv-moeder-kind/": "/images/onderwerpen/gezondheid-nieuw-33.webp",
+      "/artikelen/2026-11-05/belfast-robot-complexe-operaties/": "/images/onderwerpen/gezondheid-nieuw-35.webp",
+      "/artikelen/2026-11-02/egypte-hepatitis-c-teruggedrongen/": "/images/onderwerpen/gezondheid-nieuw-36.webp",
+      "/artikelen/2026-10-26/sociale-activiteiten-hersengezondheid/": "/images/onderwerpen/gezondheid-nieuw-38.webp",
+      "/artikelen/2026-10-15/berehale-900-gezinnen-water-aan-huis/": "/images/onderwerpen/gezondheid-nieuw-41.webp",
+      "/artikelen/2026-09-28/hittebestendige-rna-vaccins-ai-formulering/": "/images/onderwerpen/gezondheid-nieuw-46.webp"
+    }
+  },
+  "energie-en-innovatie": {
+    "intro": "Verhalen over schonere energie en slimme oplossingen.",
+    "description": "Schonere energie en slimme oplossingen.",
+    "hero": "/images/onderwerpen/energie-en-innovatie-nieuw-00.webp",
+    "cards": {
+      "/artikelen/2026-12-03/mit-robotgeheugen/": "/images/onderwerpen/energie-en-innovatie-nieuw-23.webp",
+      "/artikelen/2026-12-03/eu-schonere-industriewarmte/": "/images/onderwerpen/energie-en-innovatie-nieuw-24.webp",
+      "/artikelen/2026-11-05/siliconen-grondstof-terugwinnen/": "/images/onderwerpen/energie-en-innovatie-nieuw-28.webp",
+      "/artikelen/2026-10-08/zonnepompen-amazone-water/": "/images/onderwerpen/energie-en-innovatie-nieuw-33.webp",
+      "/artikelen/2026-10-01/oekraine-energieapparatuur-sneller-installeren-undp/": "/images/onderwerpen/energie-en-innovatie-nieuw-36.webp"
+    }
+  },
+  "wetenschap": {
+    "intro": "Verhalen over onderzoek dat ons meer leert over de wereld.",
+    "description": "Onderzoek dat ons meer leert over de wereld.",
+    "hero": "/images/onderwerpen/wetenschap-nieuw-00.webp",
+    "cards": {
+      "/artikelen/2026-11-12/nieuwe-databank-helpt-risico-s-van-medicijnresten-inschatten/": "/images/onderwerpen/wetenschap-nieuw-03.webp",
+      "/artikelen/2026-10-22/studentenidee-wordt-hulpmiddel/": "/images/onderwerpen/wetenschap-nieuw-04.webp",
+      "/artikelen/2026-11-09/dna-schakelaar-borstkanker/": "/images/onderwerpen/wetenschap-nieuw-20.webp",
+      "/artikelen/2026-10-05/nobelprijs-optogenetica-hersencellen-licht/": "/images/onderwerpen/wetenschap-nieuw-30.webp"
+    }
+  },
+  "cultuur": {
+    "intro": "Verhalen over kunst, erfgoed en de mensen die ze levend houden.",
+    "description": "Kunst, erfgoed en de mensen die ze levend houden.",
+    "hero": "/images/onderwerpen/cultuur-nieuw-00.webp",
+    "cards": {
+      "/artikelen/2026-10-08/allard-pierson-vaas-terug-sicilie/": "/images/onderwerpen/cultuur-nieuw-07.webp",
+      "/artikelen/2026-10-12/moldavie-klokkentoren-gerestaureerd/": "/images/onderwerpen/cultuur-nieuw-19.webp"
+    }
+  },
+  "economie": {
+    "intro": "Verhalen over werk, geld en nieuwe kansen.",
+    "description": "Werk, geld en nieuwe kansen.",
+    "hero": "/images/onderwerpen/economie-nieuw-00.webp",
+    "cards": {
+      "/artikelen/2026-11-26/nieuwbouwwoningen/": "/images/onderwerpen/economie-nieuw-07.webp",
+      "/artikelen/2026-11-09/roze-camper-potjes-check/": "/images/onderwerpen/economie-nieuw-09.webp",
+      "/artikelen/2026-11-02/twaalf-nieuwe-meedoenbalies-azc/": "/images/onderwerpen/economie-nieuw-11.webp"
+    }
+  },
+  "sport": {
+    "intro": "Verhalen over sport, bewegen en meedoen.",
+    "description": "Sport, bewegen en meedoen.",
+    "hero": "/images/onderwerpen/sport-nieuw-00.webp",
+    "cards": {}
+  }
+}

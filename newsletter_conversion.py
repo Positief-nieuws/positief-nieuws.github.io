@@ -52,7 +52,7 @@ def apply(phase=3):
         if phase>=2 and page=='topic':
             items=list(re.finditer(r'<article class="article".*?</article>',s,re.S))
             if items:
-                i=min(5,len(items))-1
+                i=min(6 if 'class="topic-archive-grid"' in s else 5,len(items))-1
                 s=s[:items[i].end()]+block('topic_inline','Ook het andere goede nieuws volgen?',True)+s[items[i].end():]
         if phase>=3 and page=='special':
             start=s.find('class="content-shell article-body"')

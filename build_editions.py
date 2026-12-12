@@ -14,6 +14,7 @@ from datetime import datetime
 from pathlib import Path
 from simple_analytics_badge import badge_html
 from newsletter_conversion import article_intro_markup
+from topic_presentation import style_topic_page, topic_directory
 from reader_question import edition_markup as reader_question_edition, home_markup as reader_question_home
 from tip_invitation import block as tip_invitation, apply_home as apply_home_tip
 from reader_discoveries import is_reader_tip, collect as collect_reader_discoveries, refresh as refresh_reader_discoveries
@@ -1192,14 +1193,10 @@ TOPIC_INDEX_ART = {
 }
 
 def render_topics_index(topics, latest):
-    cards = []
-    for topic in topics.values():
-        total = len(topic["nl"]) + len(topic["int"])
-        description, illustration = TOPIC_INDEX_ART.get(topic["label"], ("Ontdek hoopvolle verhalen over dit onderwerp.", ""))
-        cards.append(f'<a class="topic-card" href="/{esc(topic["slug"])}/"><div><span class="topic-card-count">{story_count(total)}</span><h2>{esc(topic["label"])}</h2><p>{esc(description)}</p><span class="topic-card-link">Bekijk de verhalen <span aria-hidden="true">→</span></span></div><svg class="topic-art" viewBox="0 0 78 78" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{illustration}</svg></a>')
+    directory = topic_directory(topics.values(), TOPIC_INDEX_ART)
     desc = "Bekijk positief nieuws per onderwerp. Eerst Nederlandse verhalen, daarna Engelstalige artikelen, steeds met de nieuwste verhalen bovenaan."
     schema = json.dumps({"@context":"https://schema.org","@type":"CollectionPage","name":"Onderwerpen · Positief nieuws","description":desc,"url":f"{SITE_URL}/onderwerpen/","isPartOf":{"@type":"WebSite","name":"Positief nieuws","url":SITE_URL+"/"}}, ensure_ascii=False)
-    return f"""<!DOCTYPE html><html lang="nl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Onderwerpen | Positief nieuws per thema</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{SITE_URL}/onderwerpen/"><meta property="og:title" content="Onderwerpen · Positief nieuws"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{SITE_URL}/onderwerpen/"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#17382b"><script type="application/ld+json">{schema}</script><style>{BASE_CSS}{TOPIC_INDEX_CSS}</style></head><body class="topics-index">{header_html('topics')}<main><section class="topics-intro"><div class="topics-shell"><div class="topics-intro-inner"><div><p class="kicker">Positief nieuws per thema</p><h1>Onderwerpen<b>.</b></h1><p class="lead">De wereld gaat op allerlei manieren vooruit. Ontdek de verhalen achter die vooruitgang, van een gezondere samenleving tot natuur die zich herstelt.</p></div></div><div class="topics-divider"><span>{len(topics)} thema’s om te ontdekken</span><span>Nieuwsgierig blijven.</span></div></div></section><section class="topics-grid-section" aria-label="Alle onderwerpen"><div class="topics-shell"><div class="topics-grid">{''.join(cards) if cards else '<p class="empty">Nog geen onderwerpen beschikbaar.</p>'}</div><p class="topics-note">Nederlandse en internationale verhalen. In elk onderwerp staat het nieuwste nieuws bovenaan.</p></div></section></main><footer>Positief nieuws · Dit gebeurt ook. · <a href="/contact/" onclick="if(window.sa_event)window.sa_event('contact_click')">Contact</a> · <a href="/tip/" onclick="if(window.sa_event)window.sa_event('tip_redactie_click')">Tip de redactie</a> · <a href="/partners/">Partners</a>{badge_html()}</footer>{analytics_html({'page_type':'topics'})}</body></html>"""
+    return f"""<!DOCTYPE html><html lang="nl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Onderwerpen | Positief nieuws per thema</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{SITE_URL}/onderwerpen/"><meta property="og:title" content="Onderwerpen · Positief nieuws"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{SITE_URL}/onderwerpen/"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#17382b"><script type="application/ld+json">{schema}</script><style>{BASE_CSS}{TOPIC_INDEX_CSS}</style><link rel="stylesheet" href="/topic-presentation.css"></head><body class="topics-index">{header_html('topics')}{directory}<footer>Positief nieuws · Dit gebeurt ook. · <a href="/contact/" onclick="if(window.sa_event)window.sa_event('contact_click')">Contact</a> · <a href="/tip/" onclick="if(window.sa_event)window.sa_event('tip_redactie_click')">Tip de redactie</a> · <a href="/partners/">Partners</a>{badge_html()}</footer>{analytics_html({'page_type':'topics'})}</body></html>"""
 
 
 TOPIC_DOSSIER_CSS = r"""
@@ -1792,7 +1789,7 @@ def write_topic_pages(topics):
     for slug, topic in topics.items():
         page_dir = Path(slug)
         page_dir.mkdir(parents=True, exist_ok=True)
-        (page_dir / "index.html").write_text(render_topic_page(topic), encoding="utf-8")
+        (page_dir / "index.html").write_text(style_topic_page(render_topic_page(topic), slug), encoding="utf-8")
         manifest.append({
             "label": topic["label"],
             "slug": slug,
