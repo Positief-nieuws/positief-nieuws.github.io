@@ -1115,16 +1115,53 @@ def _headline_html(item, number, date_value=None):
     return f"""<article class="article" style="padding-right:46px"><h3><a href="{url}" target="_blank" rel="noopener noreferrer" {tracking_attrs}>{title}</a></h3>{summary}<a class="arrow" href="{url}" target="_blank" rel="noopener noreferrer" aria-label="Lees {title}" {tracking_attrs}>↗</a></article>"""
 
 
+def archive_card(entry, image_cache, eager=False):
+    date_value = entry["date"]
+    data = json.loads((EDITIONS_DIR / entry["file"]).read_text(encoding="utf-8"))
+    nl = items(data, "nl")[:6]
+    world = items(data, "int")[:6]
+    headlines = items(data, "headlines")[:3]
+    stories = nl[:1] + world[:1] + nl[1:2]
+    photos = []
+    titles = []
+    for story in stories:
+        title = story.get("title") or story.get("headline")
+        if title:
+            titles.append(f"<li>{esc(title)}</li>")
+        picture = image_cache.get(f'{date_value}/{story.get("article_slug", "")}', {})
+        path = picture.get("image_path") if isinstance(picture, dict) else None
+        if path and path.startswith("/images/") and Path(path.lstrip("/")).is_file():
+            lazy = "" if eager else ' loading="lazy"'
+            photos.append(f'<img src="{esc(path)}" alt=""{lazy} decoding="async">')
+    strip = f'<div class="edition-preview-photos">{"".join(photos)}</div>' if photos else ""
+    teasers = f'<ul class="edition-preview-stories">{"".join(titles)}</ul>' if titles else ""
+    counts = f"{len(nl)} uit Nederland · {len(world)} uit de wereld · {len(headlines)} actualiteiten"
+    return (
+        f'<a href="/edities/{esc(date_value)}/" class="edition-preview">'
+        '<div class="edition-preview-mast"><span>Positief nieuws</span>'
+        '<span class="edition-preview-sun" aria-hidden="true">☀</span></div>'
+        f'<h2 class="edition-preview-date">{esc(fmt_date(date_value))}</h2>'
+        f'{strip}<p class="edition-preview-counts">{counts}</p>{teasers}'
+        '<span class="edition-preview-open">Lees deze editie <span aria-hidden="true">→</span></span></a>'
+    )
+
+
+def archive_main(entries):
+    image_cache = _load_pixabay_cache()
+    cards = "".join(archive_card(entry, image_cache, eager=index < 3) for index, entry in enumerate(entries))
+    return (
+        '<main class="edition-directory"><h1>Edities<span aria-hidden="true" style="color:#f57900">.</span></h1>'
+        '<p class="lead">Lees eerdere edities van Positief nieuws terug.</p>'
+        f'<div class="edition-directory-grid">{cards}</div>'
+        '<p class="edition-directory-footer">Liever lezen per thema? '
+        '<a href="/onderwerpen/">Bekijk de onderwerpen</a>.</p></main>'
+    )
+
+
 def render_archive(entries):
-    rows = []
-    for entry in entries:
-        date_value = entry["date"]
-        date_text = fmt_date(date_value)
-        short_date = " ".join(date_text.split()[:-1])
-        rows.append(f'<a class="archive-item" href="/edities/{date_value}/"><span class="archive-date">{esc(short_date)}</span><span class="archive-title">Positief nieuws · {esc(date_text)}</span><span class="archive-arrow">→</span></a>')
     desc = "Bekijk alle eerdere edities van Positief nieuws: 12 positieve nieuwsverhalen uit Nederland en de wereld, plus 3 belangrijke onderwerpen."
     schema = json.dumps({"@context":"https://schema.org","@type":"CollectionPage","name":"Archief van Positief nieuws","url":f"{SITE_URL}/edities/","description":desc,"isPartOf":{"@type":"WebSite","name":"Positief nieuws","url":SITE_URL+"/"}}, ensure_ascii=False)
-    return f"""<!DOCTYPE html><html lang="nl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Archief | Eerdere edities van Positief nieuws</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{SITE_URL}/edities/"><meta property="og:title" content="Archief · Positief nieuws"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{SITE_URL}/edities/"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#17382b"><script type="application/ld+json">{schema}</script><style>{BASE_CSS}</style></head><body>{header_html('archive')}<main><section class="hero"><div class="shell"><p class="kicker">Eerdere edities</p><h1>Archief<b>.</b></h1><p class="lead">Lees eerdere edities van Positief nieuws terug.</p><div class="rule"></div></div></section><section class="section"><div class="shell"><div class="archive-list">{''.join(rows)}</div><p class="small">Bekijk ook het overzicht van <a href="/onderwerpen/">onderwerpen</a>.</p></div></section></main><footer>Positief nieuws · Dit gebeurt ook. · <a href="/contact/" onclick="if(window.sa_event)window.sa_event('contact_click')">Contact</a> · <a href="/tip/" onclick="if(window.sa_event)window.sa_event('tip_redactie_click')">Tip de redactie</a> · <a href="/partners/">Partners</a>{badge_html()}</footer>{analytics_html({'page_type':'archive'})}</body></html>"""
+    return f"""<!DOCTYPE html><html lang="nl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Archief | Eerdere edities van Positief nieuws</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{SITE_URL}/edities/"><meta property="og:title" content="Archief · Positief nieuws"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{SITE_URL}/edities/"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#17382b"><script type="application/ld+json">{schema}</script><style>{BASE_CSS}</style><link rel="stylesheet" href="/edition-archive.css"></head><body>{header_html('archive')}{archive_main(entries)}<footer>Positief nieuws · Dit gebeurt ook. · <a href="/contact/" onclick="if(window.sa_event)window.sa_event('contact_click')">Contact</a> · <a href="/tip/" onclick="if(window.sa_event)window.sa_event('tip_redactie_click')">Tip de redactie</a> · <a href="/partners/">Partners</a>{badge_html()}</footer>{analytics_html({'page_type':'archive'})}</body></html>"""
 
 
 def collect_topics(edition_records):
