@@ -1063,6 +1063,24 @@ def pin_edition_template(markup, date_value, summary):
     markup = markup.replace('"./edities/index.json"', '"/edities/index.json"')
     markup = markup.replace('    loadNews();', f'    loadAnalytics("{date_value}");', 1)
     markup = markup.replace('<div class="shell archive-banner" id="archive-banner">', '<div class="shell archive-banner is-visible" id="archive-banner">', 1)
+    markup = re.sub(
+        r'<h1 class="brand-heading">(.*?)</h1>',
+        r'<div class="brand-heading">\1</div>', markup, count=1, flags=re.S,
+    )
+    heading = (
+        '<h1 class="edition-detail-title">Editie van '
+        f'<time datetime="{date_value}">{esc(fmt_date_short(date_value))}</time>'
+        '<span aria-hidden="true">.</span></h1>'
+    )
+    markup = re.sub(
+        r'(<main\b[^>]*\bid="main"[^>]*>)', lambda m: m[1] + heading, markup, count=1,
+    )
+    title_style = (
+        '<style>.edition-detail-title{margin:0 0 24px;padding-top:24px;'
+        'font-size:clamp(30px,5vw,52px);line-height:1.12;letter-spacing:-.04em}'
+        '.edition-detail-title span{color:#f57900}</style>'
+    )
+    markup = markup.replace('</head>', title_style + '</head>', 1)
     markup = re.sub(r'(<script src="/edition-analytics\.js\?v=\d+"[^>]*?) data-page-type="[^"]*" data-edition="[^"]*"', lambda m: f'{m[1]} data-page-type="edition" data-edition="{date_value}"', markup, count=1)
     markup = re.sub(r'window\.sa_metadata = Object\.assign\(\{\}, window\.sa_metadata, \{"page_type":\s*"homepage".*?\}\);', '', markup, flags=re.S)
     schema = re.search(r'(<script id="homepage-schema" type="application/ld\+json">)(.*?)(</script>)', markup, flags=re.S)
