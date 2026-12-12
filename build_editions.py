@@ -1041,51 +1041,47 @@ def note_paragraphs(note):
     return "".join(paragraphs)
 
 
-def render_edition(data, date_value):
-    date_text = fmt_date(date_value)
+def render_edition(data, date_value, template=None):
+    """Render a dated edition with the same template as the homepage."""
+    if template is None:
+        template = Path("index.html").read_text(encoding="utf-8")
+    page = render_homepage(data, template, date_value, archived=True)
+    return pin_edition_template(page, date_value, description(data, fmt_date(date_value)))
+
+
+def pin_edition_template(markup, date_value, summary):
+    """Keep archived pages on their server-rendered edition, even on refresh."""
     canonical = f"{SITE_URL}/edities/{date_value}/"
-    desc = description(data, date_text)
-    title = f"Positief nieuws · {date_text}"
-
-    nl_html = "\n".join(article_html(x, date_value, False, "nl") for x in items(data, "nl")[:6])
-    int_html = "\n".join(article_html(x, date_value, False, "int") for x in items(data, "int")[:6])
-    head_html = "\n".join(_headline_html(x, i, date_value) for i, x in enumerate(items(data, "headlines")[:3], 1))
-
-    note = (data.get("meta") or {}).get("personal_note") or {}
-    edition_note = ""
-    if note.get("show_on_edition") and note.get("text"):
-        edition_note = (
-            '<section class="section alt" id="persoonlijke-noot"><div class="shell">'
-            f'<h2>{esc(note.get("title", ""))}</h2>{note_paragraphs(note)}'
-            '<p>Veel leesplezier,<br>Tom</p></div></section>'
-        )
-
-    schema = json.dumps({
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        "name": title,
-        "description": desc,
-        "url": canonical,
-        "datePublished": date_value,
-        "dateModified": date_value,
-        "isPartOf": {"@type": "WebSite", "name": "Positief nieuws", "url": SITE_URL + "/"}
-    }, ensure_ascii=False)
-
-    return f"""<!DOCTYPE html><html lang="nl"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canonical}">
-<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="article"><meta property="og:url" content="{canonical}"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#17382b"><link rel="manifest" href="/manifest.json?v=6"><link rel="apple-touch-icon" href="/sun-apple-touch-icon.png?v=6"><script type="application/ld+json">{schema}</script><style>{BASE_CSS}.banner{{margin-top:18px;padding:10px 13px;border:1px solid var(--line);color:var(--green-dark);font-size:.75rem}}.end{{padding:72px 0 64px;text-align:center}}.end h2{{max-width:620px;margin:auto;font-size:clamp(2.2rem,5vw,3.3rem);line-height:1;letter-spacing:-.045em}}.back{{display:inline-flex;margin-top:18px;padding:9px 15px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:.72rem;font-weight:700}}</style><link rel="stylesheet" href="{SITE_THEME_HREF}"><link rel="stylesheet" href="/reader-question.css?v=1"></head><body>
-{header_html()}
-<div class="shell banner">Je leest de editie van {esc(date_text)}. <a href="/">Ga naar de nieuwste editie →</a></div>
-<section class="hero"><div class="shell"><p class="date">{esc(date_text)}</p><h1>Dit gebeurt ook<b>.</b></h1><p class="lead">In een paar minuten weet je wat er goed gaat én wat je verder moet weten in deze editie. Zonder eindeloos scrollen.</p><div class="rule"></div></div></section>
-<main>
-<section class="section alt"><div class="shell"><div class="heading"><p class="kicker">Goed nieuws uit Nederland</p><span class="count">6 verhalen</span></div>{nl_html}</div></section>
-<section class="section"><div class="shell"><div class="heading"><p class="kicker">Goed nieuws uit de wereld</p><span class="count">6 verhalen</span></div><p class="note">Zes positieve ontwikkelingen van buiten Nederland. Lees de samenvattingen en volledige artikelen in het Nederlands.</p>{int_html}</div></section>
-<section class="section alt"><div class="shell"><div class="heading"><p class="kicker">Wat je verder moet weten</p><span class="count">3 verhalen</span></div><p class="note">Niet per se positief, wel belangrijk.</p>{head_html}</div></section>
-{edition_note}
-{reader_question_edition(data, date_value)}
-<section class="end"><div class="shell"><h2>Dit was het voor deze editie.<br>Je bent weer bij.</h2><p>Geniet van je dag.</p><a class="back" href="/">Lees de nieuwste editie</a></div></section>
-</main><footer>Positief nieuws · Dit gebeurt ook. · <a href="/contact/" onclick="if(window.sa_event)window.sa_event('contact_click')">Contact</a> · <a href="/tip/" onclick="if(window.sa_event)window.sa_event('tip_redactie_click')">Tip de redactie</a> · <a href="/partners/">Partners</a>{badge_html()}</footer>{analytics_html({'page_type':'edition','edition':date_value})}</body></html>"""
+    title = f"Positief nieuws · {fmt_date(date_value)}"
+    markup = re.sub(r"<title>.*?</title>", lambda _: f"<title>{esc(title)}</title>", markup, count=1, flags=re.S)
+    meta = r'<meta\b[^>]*name="description"[^>]*>'
+    markup = re.sub(meta, lambda _: f'<meta name="description" content="{esc(summary)}">', markup, count=1)
+    markup = re.sub(r'<link\b[^>]*rel="canonical"[^>]*>', lambda _: f'<link rel="canonical" href="{canonical}">', markup, count=1)
+    markup = re.sub(r'<!-- social-meta:start -->.*?<!-- social-meta:end -->', "", markup, flags=re.S)
+    markup = markup.replace('<body class="pn-home">', f'<body class="pn-home" data-edition-date="{date_value}">', 1)
+    markup = markup.replace('href="./"', 'href="/"')
+    markup = markup.replace('"./edities/index.json"', '"/edities/index.json"')
+    markup = markup.replace('    loadNews();', f'    loadAnalytics("{date_value}");', 1)
+    markup = markup.replace('<div class="shell archive-banner" id="archive-banner">', '<div class="shell archive-banner is-visible" id="archive-banner">', 1)
+    markup = re.sub(r'(<script src="/edition-analytics\.js\?v=\d+"[^>]*?) data-page-type="[^"]*" data-edition="[^"]*"', lambda m: f'{m[1]} data-page-type="edition" data-edition="{date_value}"', markup, count=1)
+    markup = re.sub(r'window\.sa_metadata = Object\.assign\(\{\}, window\.sa_metadata, \{"page_type":\s*"homepage".*?\}\);', '', markup, flags=re.S)
+    schema = re.search(r'(<script id="homepage-schema" type="application/ld\+json">)(.*?)(</script>)', markup, flags=re.S)
+    graph = json.loads(schema[2])
+    for node in graph["@graph"]:
+        if node["@type"] == "CollectionPage":
+            node.update({"@id": canonical + "#edition", "url": canonical, "name": title, "description": summary,
+                         "datePublished": date_value, "dateModified": date_value,
+                         "mainEntity": {"@id": canonical + "#edition-stories"}})
+            node.pop("relatedLink", None)
+        elif node["@type"] == "ItemList":
+            node.update({"@id": canonical + "#edition-stories", "name": "Verhalen in deze editie"})
+    schema_json = json.dumps(graph, ensure_ascii=False, indent=2).replace("<", "\\u003c")
+    markup = markup[:schema.start()] + schema[1] + schema_json + schema[3] + markup[schema.end():]
+    from social_sharing import enhance, share_block
+    sharing = share_block("edition", canonical, title, home=True)
+    markup = re.sub(r'<!-- social-share:home:start -->.*?<!-- social-share:home:end -->', lambda _: sharing, markup, flags=re.S)
+    markup = markup.replace('</head>', f'<meta property="og:title" content="{esc(title)}"><meta name="twitter:title" content="{esc(title)}"></head>', 1)
+    return enhance(markup, Path(f"edities/{date_value}/index.html"))
 
 
 def _headline_html(item, number, date_value=None):
@@ -1902,11 +1898,17 @@ def update_homepage(data):
     homepage = Path("index.html")
     if not homepage.exists():
         raise FileNotFoundError("index.html ontbreekt voor de homepage-build.")
+    markup = homepage.read_text(encoding="utf-8")
     edition_date = get_date(data)
+    updated = render_homepage(data, markup, edition_date)
+    homepage.write_text(updated, encoding="utf-8")
+    print(f"Homepage bijgewerkt: editie {edition_date}.")
+
+
+def render_homepage(data, markup, edition_date, *, archived=False):
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(edition_date or "")):
         raise ValueError("Homepage vereist een geldige meta.edition_date of edition.date.")
     datetime.strptime(edition_date, "%Y-%m-%d")
-    markup = homepage.read_text(encoding="utf-8")
     graph = [
         {"@type": "Organization", "@id": SITE_URL + "/#publisher", "name": "Positief nieuws", "url": SITE_URL + "/", "logo": {"@type": "ImageObject", "url": SITE_URL + "/sun-icon-512.png", "width": 512, "height": 512}},
         {"@type": "WebSite", "@id": SITE_URL + "/#website", "url": SITE_URL + "/", "name": "Positief nieuws", "inLanguage": "nl-NL", "publisher": {"@id": SITE_URL + "/#publisher"}},
@@ -1918,6 +1920,11 @@ def update_homepage(data):
         if section == "nl" and edition_date == "2026-10-08":
             stories.sort(key=lambda item: {"telefoonvrije-school-meer-contact": 0, "berghof-verbindt-limburgse-natuur": 1}.get(item.get("article_slug"), 2))
         cards = homepage_cards_html(stories, edition_date, section)
+        if archived and section == "nl" and stories:
+            from newsletter_conversion import block
+            signup = block("home_hero")
+            signup = signup.replace('<section class="pn-newsletter"', '<section class="pn-newsletter" id="nieuwsbrief-boven"', 1)
+            cards = cards.replace('</section>', '</section>' + signup, 1)
         block = f'<!-- homepage-{section}:start --><div id="{section}-grid" class="article-list"' + ("" if stories else " hidden") + f'>{cards}</div><!-- homepage-{section}:end -->'
         markup, count = re.subn(rf'<!-- homepage-{section}:start -->.*?<!-- homepage-{section}:end -->', lambda _: block, markup, flags=re.S)
         if count != 1:
@@ -1946,7 +1953,7 @@ def update_homepage(data):
         markup = re.sub(r'(<body\b[^>]*>)', lambda m:m[0]+edition_bar, markup, count=1)
     note = (data.get('meta') or {}).get('personal_note') or {}
     note_html = ''
-    if note.get('text'):
+    if note.get('text') and (not archived or note.get('show_on_edition')):
         portrait = note.get('portrait_url', '')
         portrait_html = f'<img src="{esc(portrait)}" alt="Portretillustratie van Tom">' if portrait.startswith('/images/redactie/') else ''
         title_html = esc(str(note.get("title", "")).strip().rstrip(".")) + '<span class="pn-note-title-dot" style="color:#f57900" aria-hidden="true">.</span>'
@@ -1962,11 +1969,10 @@ def update_homepage(data):
         markup = markup.replace('</head>', '<link rel="stylesheet" href="/edition-layout.css?v=20261026-singleline"></head>', 1)
     markup = apply_homepage_brand_heading(markup)
     markup = markup.replace('/sun-icon-512.png', '/sun-orange.svg')
-    markup, question_count = re.subn(r'<!-- reader-question:start -->.*?<!-- reader-question:end -->', lambda _: reader_question_home(data), markup, flags=re.S)
+    markup, question_count = re.subn(r'<!-- reader-question:start -->.*?<!-- reader-question:end -->', lambda _: reader_question_edition(data, edition_date) if archived else reader_question_home(data), markup, flags=re.S)
     if question_count != 1:
         raise ValueError("Homepage-marker voor lezersvraag ontbreekt of is dubbel.")
-    homepage.write_text(apply_home_tip(markup), encoding="utf-8")
-    print(f"Homepage bijgewerkt: editie {edition_date}, {len(story_list)} direct leesbare verhalen.")
+    return apply_home_tip(markup)
 
 
 def build_site():
@@ -1979,6 +1985,7 @@ def build_site():
     entries = []
     edition_records = []
     dates = []
+    homepage_template = Path("index.html").read_text(encoding="utf-8")
     for json_path in sorted(EDITIONS_DIR.glob("????-??-??.json"), reverse=True):
         data = json.loads(json_path.read_text(encoding="utf-8"))
         date_value = get_date(data, json_path.stem)
@@ -1988,7 +1995,7 @@ def build_site():
         datetime.strptime(date_value, "%Y-%m-%d")
         page_dir = EDITIONS_DIR / date_value
         page_dir.mkdir(parents=True, exist_ok=True)
-        (page_dir / "index.html").write_text(render_edition(data, date_value), encoding="utf-8")
+        (page_dir / "index.html").write_text(render_edition(data, date_value, homepage_template), encoding="utf-8")
         entries.append({"date": date_value, "file": json_path.name, "url": f"/edities/{date_value}/"})
         edition_records.append((date_value, data))
         dates.append(date_value)
@@ -2200,7 +2207,8 @@ def refresh_site_design():
             continue  # Historical redirect pages keep their redirect and canonical target.
         home = path == Path("index.html")
         text = re.sub(r'<!-- site-design:start -->.*?<!-- site-design:end -->', '', text, flags=re.S)
-        if not home:
+        archived_home = bool(re.search(r'<body[^>]*data-edition-date="\d{4}-\d{2}-\d{2}"', text))
+        if not home and not archived_home:
             active = "about" if path.parts[0] == "over" else "archive" if path.parts[0] == "edities" else "topics" if path.parts[0] in {"onderwerpen", *(slug for _, slug in topics)} else ""
             markup = header_html(active)
             header, menu_script = markup.split("<script>", 1)

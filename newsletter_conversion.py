@@ -27,7 +27,7 @@ def apply(phase=3):
         if path == Path('nieuwsbrief/index.html'): continue
         s=path.read_text()
         if 'class="site-header"' not in s: continue
-        home=path==Path('index.html')
+        home = path == Path('index.html') or bool(re.search(r'<body[^>]*data-edition-date="\d{4}-\d{2}-\d{2}"', s))
         page='homepage' if home else 'article' if path.parts[0]=='artikelen' else 'special' if path.parts[0]=='specials' else 'topic' if 'topic-archive' in s else 'other'
         s=re.sub(r'<!-- newsletter:.*?:start -->.*?<!-- newsletter:.*?:end -->','',s,flags=re.S)
         s=re.sub(r'<link rel="stylesheet" href="/newsletter-conversion.css[^"]*">','',s)
