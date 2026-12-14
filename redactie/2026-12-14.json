@@ -1,0 +1,549 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-14",
+  "approved": true,
+  "approved_by": "Tom de Haas",
+  "articles": {
+    "nl:kersthuizen-music-for-shelter": {
+      "source_id": "music-for-shelter",
+      "organization_id": "music-for-shelter",
+      "article_url": "https://musicforshelter.nl/actualiteiten/inzameling-kleding-kersthuizen/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "checked_on": "2026-12-14",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "kersthuizen-music-for-shelter",
+      "evidence": {
+        "primary_url": "https://musicforshelter.nl/actualiteiten/inzameling-kleding-kersthuizen/",
+        "claim": "Van vijf aan de keukentafel van Iris Hond naar zo’n 1.050 kerstgasten",
+        "support": "De stichting bevestigde 300 en 750 verwachte gasten en ruim 325 vrijwilligers. Cynthia gaf toestemming voor het ene anonieme citaat van een eerdere editie.",
+        "limitations": "Het programma is aangekondigd, gastenaantal is verwacht.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie uit de goedgekeurde Preview, zichtbaar als AI gelabeld."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op bron en onderwerp."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De stichting bevestigde 300 en 750 verwachte gasten en ruim 325 vrijwilligers. Cynthia gaf toestemming voor het ene anonieme citaat van een eerdere editie.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:fiswear-winterwanten": {
+      "source_id": "fiswear",
+      "organization_id": "fiswear",
+      "article_url": "https://fiswear.com/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "checked_on": "2026-12-14",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "fiswear-winterwanten",
+      "evidence": {
+        "primary_url": "https://fiswear.com/",
+        "claim": "Fiswear maakt met een sociaal atelier winterwanten van opgespaarde reststof",
+        "support": "Een rechtstreeks ontvangen persbericht van Fiswear bevestigt de productie van wanten met BlueView uit opgeslagen snijafval. De link verwijst naar de openbare website van Fiswear.",
+        "limitations": "Aantallen, hoeveelheid stof en werkuren zijn niet vastgesteld.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie uit de goedgekeurde Preview, zichtbaar als AI gelabeld."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op bron en onderwerp."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Fiswear bevestigt in zijn persbericht de productie van wanten met BlueView uit opgeslagen snijafval.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 1,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:zaandam-oud-beton": {
+      "source_id": "nos",
+      "organization_id": "nos",
+      "article_url": "https://nos.nl/artikel/2643211-grote-bergen-oud-beton-dagelijks-afgedankt-terwijl-het-ook-kan-worden-hergebruikt",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "checked_on": "2026-12-14",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "zaandam-oud-beton",
+      "evidence": {
+        "primary_url": "https://nos.nl/artikel/2643211-grote-bergen-oud-beton-dagelijks-afgedankt-terwijl-het-ook-kan-worden-hergebruikt",
+        "claim": "In Zaandam wordt oud beton weer grondstof voor nieuw beton",
+        "support": "NOS beschrijft ter plaatse de terugwinning van bestanddelen uit sloopbeton en de nieuwe samenwerking van ingenieursbureaus.",
+        "limitations": "Geen projectbesparing of brede invoering geclaimd.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie uit de goedgekeurde Preview, zichtbaar als AI gelabeld."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op bron en onderwerp."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "NOS beschrijft ter plaatse de terugwinning van bestanddelen uit sloopbeton en de nieuwe samenwerking van ingenieursbureaus.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:sluisbuurt-ondergronds-afval": {
+      "source_id": "ams-oost",
+      "organization_id": "ams-oost",
+      "article_url": "https://www.ams-oost.nl/artikel/sluisbuurt-ondergronds-afvaltransportsysteem-in-gebruik",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-10",
+      "event_date": "2026-12-07",
+      "checked_on": "2026-12-14",
+      "dates_checked": true,
+      "new_development": "De gemeente bevestigt startdatum en werkwijze. AMS.Oost bevestigt de ingebruikname voor de eerste duizend woningen.",
+      "topic_id": "sluisbuurt-ondergronds-afval",
+      "evidence": {
+        "primary_url": "https://www.amsterdam.nl/vanaf-7-december-nieuw-ondergronds-afvalsysteem-sluisbuurt",
+        "claim": "In de Sluisbuurt gaat afval van de eerste duizend woningen door ondergrondse buizen",
+        "support": "De gemeente bevestigt startdatum en werkwijze. AMS.Oost bevestigt de ingebruikname voor de eerste duizend woningen.",
+        "limitations": "De uiteindelijke besparing in ritten en uitstoot is nog niet gemeten.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie uit de goedgekeurde Preview, zichtbaar als AI gelabeld."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op bron en onderwerp."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De gemeente bevestigt startdatum en werkwijze. AMS.Oost bevestigt de ingebruikname voor de eerste duizend woningen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:coevorden-bad-bentheim": {
+      "source_id": "provincie-drenthe",
+      "organization_id": "provincie-drenthe",
+      "article_url": "https://www.provincie.drenthe.nl/drenthedichtbij/diversen/nieuws-provincie/%40157460/vanaf-13-december-elk-uur-trein/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "checked_on": "2026-12-14",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "coevorden-bad-bentheim",
+      "evidence": {
+        "primary_url": "https://vgb-mob.de/stoerungen/",
+        "claim": "Na 87 jaar weer een reizigerstrein over de grens bij Coevorden",
+        "support": "Provincie Drenthe bevestigt de opening en terugkeer na 87 jaar. VGB bevestigt op 14 december een twee-uursdienst op het grensdeel met aanvullende bussen.",
+        "limitations": "Afwijkende dienstregeling door technische storing.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie uit de goedgekeurde Preview, zichtbaar als AI gelabeld."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op bron en onderwerp."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Provincie Drenthe bevestigt de opening en terugkeer na 87 jaar. VGB bevestigt op 14 december een twee-uursdienst op het grensdeel met aanvullende bussen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:nul-vrouwen-venlo": {
+      "source_id": "museum-van-bommel-van-dam",
+      "organization_id": "museum-van-bommel-van-dam",
+      "article_url": "https://www.vanbommelvandam.nl/tentoonstellingen/nul-vrouwen/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-12",
+      "event_date": "2026-12-12",
+      "checked_on": "2026-12-14",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "nul-vrouwen-venlo",
+      "evidence": {
+        "primary_url": "https://www.vanbommelvandam.nl/tentoonstellingen/nul-vrouwen/",
+        "claim": "Venlo zet vrouwelijke vernieuwers uit de Nul-periode in het licht",
+        "support": "Museum bevestigt de tentoonstelling vanaf 12 december met makers binnen en buiten Nul en ZERO.",
+        "limitations": "De formele groepen en kunst buiten de groepen worden onderscheiden.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie uit de goedgekeurde Preview, zichtbaar als AI gelabeld."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op bron en onderwerp."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Museum bevestigt de tentoonstelling vanaf 12 december met makers binnen en buiten Nul en ZERO.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:drinkwater-hygiene-who": {
+      "source_id": "who",
+      "organization_id": "who",
+      "article_url": "https://www.who.int/singapore/news/detail-global/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "checked_on": "2026-12-14",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "drinkwater-hygiene-who",
+      "evidence": {
+        "primary_url": "https://www.who.int/singapore/news/detail-global/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden",
+        "claim": "Schoner water en betere hygiëne hebben naar schatting 3,8 miljoen levens gered",
+        "support": "WHO becijfert vermeden sterfte door beter water, sanitair en hygiëne, gebaseerd op 183 landen.",
+        "limitations": "Modelmatige schattingen voor 2000 tot en met 2023.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie uit de goedgekeurde Preview, zichtbaar als AI gelabeld."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op bron en onderwerp."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "WHO becijfert vermeden sterfte door beter water, sanitair en hygiëne, gebaseerd op 183 landen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:rivierschildpadden-kemaman": {
+      "source_id": "mongabay",
+      "organization_id": "mongabay",
+      "article_url": "https://news.mongabay.com/short-article/2026/12/former-egg-collectors-lead-night-patrols-to-save-malaysias-endangered-river-turtles/",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "checked_on": "2026-12-14",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "rivierschildpadden-kemaman",
+      "evidence": {
+        "primary_url": "https://news.mongabay.com/short-article/2026/12/former-egg-collectors-lead-night-patrols-to-save-malaysias-endangered-river-turtles/",
+        "claim": "Voormalige eierzoekers beschermen nu de rivierschildpadden van Maleisië",
+        "support": "Mongabay interviewde betrokkenen en noemt ruim 8.200 vrijgelaten jongen sinds de start.",
+        "limitations": "Geen cijfers over overleving op lange termijn.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie uit de goedgekeurde Preview, zichtbaar als AI gelabeld."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op bron en onderwerp."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Mongabay interviewde betrokkenen en noemt ruim 8.200 vrijgelaten jongen sinds de start.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:wandelclubs-mostar": {
+      "source_id": "undp",
+      "organization_id": "undp",
+      "article_url": "https://www.undp.org/bosnia-herzegovina/stories/two-mostar-mountaineering-clubs-take-path-together-first-time",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "checked_on": "2026-12-14",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "wandelclubs-mostar",
+      "evidence": {
+        "primary_url": "https://www.undp.org/bosnia-herzegovina/stories/two-mostar-mountaineering-clubs-take-path-together-first-time",
+        "claim": "Twee wandelclubs uit Mostar trekken voor het eerst samen de bergen in",
+        "support": "UNDP beschrijft de gezamenlijke tochten, gemarkeerde routes en gemaakte samenwerkingsafspraak.",
+        "limitations": "Tochten in 2027 staan nog in voorbereiding.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie uit de goedgekeurde Preview, zichtbaar als AI gelabeld."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op bron en onderwerp."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "UNDP beschrijft de gezamenlijke tochten, gemarkeerde routes en gemaakte samenwerkingsafspraak.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:bepicolombo-mercurius": {
+      "source_id": "esa",
+      "organization_id": "esa",
+      "article_url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-10",
+      "event_date": "2026-12-09",
+      "checked_on": "2026-12-14",
+      "dates_checked": true,
+      "new_development": "ESA en JAXA bevestigen dat hun twee sondes op 9 december gescheiden zijn in een baan rond Mercurius.",
+      "topic_id": "bepicolombo-mercurius",
+      "evidence": {
+        "primary_url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+        "claim": "Voor het eerst draaien twee ruimtesondes tegelijk om Mercurius",
+        "support": "ESA en JAXA bevestigen dat hun twee sondes op 9 december gescheiden zijn in een baan rond Mercurius.",
+        "limitations": "Wetenschappelijke programma begint naar verwachting in april 2027.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie uit de goedgekeurde Preview, zichtbaar als AI gelabeld."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op bron en onderwerp."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "ESA en JAXA bevestigen dat hun twee sondes op 9 december gescheiden zijn in een baan rond Mercurius.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:antarctisch-ozongat-2026": {
+      "source_id": "copernicus",
+      "organization_id": "copernicus",
+      "article_url": "https://atmosphere.copernicus.eu/copernicus-third-largest-ozone-hole-record-closes-fast",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-07",
+      "event_date": "2026-12-05",
+      "checked_on": "2026-12-14",
+      "dates_checked": true,
+      "new_development": "Copernicus meldt de sluiting en de omvang. De internationale wetenschappelijke beoordeling bevestigt herstel op lange termijn.",
+      "topic_id": "antarctisch-ozongat-2026",
+      "evidence": {
+        "primary_url": "https://atmosphere.copernicus.eu/copernicus-third-largest-ozone-hole-record-closes-fast",
+        "claim": "Ozongat sluit begin december na een uitzonderlijk groot seizoen",
+        "support": "Copernicus meldt de sluiting en de omvang. De internationale wetenschappelijke beoordeling bevestigt herstel op lange termijn.",
+        "limitations": "De jaarlijkse sluiting is gebruikelijk en wisselt per seizoen.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie uit de goedgekeurde Preview, zichtbaar als AI gelabeld."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op bron en onderwerp."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Copernicus meldt de sluiting en de omvang. De internationale wetenschappelijke beoordeling bevestigt herstel op lange termijn.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:hihi-tiritiri-matangi": {
+      "source_id": "journal-of-applied-ecology",
+      "organization_id": "journal-of-applied-ecology",
+      "article_url": "https://www.discoverwildlife.com/animal-facts/birds/tiritiri-matangi-new-zealand-reforestation",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-10",
+      "event_date": "2026-12-03",
+      "checked_on": "2026-12-14",
+      "dates_checked": true,
+      "new_development": "Onderzoek relateert bosstructuur aan broedsucces van 99 vrouwtjes, opnieuw uitgelicht op 10 december.",
+      "topic_id": "hihi-tiritiri-matangi",
+      "evidence": {
+        "primary_url": "https://doi.org/10.1111/1365-2664.70679",
+        "claim": "In hersteld bos op Nieuw-Zeelands eiland brengen zeldzame hihi’s meer jongen groot",
+        "support": "Onderzoek relateert bosstructuur aan broedsucces van 99 vrouwtjes, opnieuw uitgelicht op 10 december.",
+        "limitations": "Waarnemingen uit één reservaat over 2016–2020.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie uit de goedgekeurde Preview, zichtbaar als AI gelabeld."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op bron en onderwerp."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Onderzoek relateert bosstructuur aan broedsucces van 99 vrouwtjes, opnieuw uitgelicht op 10 december.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 1,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "headlines:0": {
+      "source_id": "rijksoverheid",
+      "organization_id": "rijksoverheid",
+      "article_url": "https://www.rijksoverheid.nl/actueel/agenda/2026/12/11/ministerraad",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "checked_on": "2026-12-14",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "ministerraad",
+      "evidence": {
+        "primary_url": "https://www.rijksoverheid.nl/actueel/agenda/2026/12/11/ministerraad",
+        "claim": "Kabinet kiest Terneuzen voor uitwerking van twee nieuwe kerncentrales",
+        "support": "Het kabinet werkt de locatie in Zeeland verder uit met de gemeente en de provincie.",
+        "limitations": "Vervolg ligt nog in de toekomst.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op bron en onderwerp."
+      }
+    },
+    "headlines:1": {
+      "source_id": "raad-eu",
+      "organization_id": "raad-eu",
+      "article_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "checked_on": "2026-12-14",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards",
+      "evidence": {
+        "primary_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+        "claim": "EU-instellingen bereiken politiek akkoord over digitale euro en contant geld",
+        "support": "De teksten moeten nog formeel worden vastgesteld. De Europese Centrale Bank beslist uiteindelijk over uitgifte.",
+        "limitations": "Vervolg ligt nog in de toekomst.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op bron en onderwerp."
+      }
+    },
+    "headlines:2": {
+      "source_id": "europese-commissie",
+      "organization_id": "europese-commissie",
+      "article_url": "https://commission.europa.eu/news-and-media/news/higher-animal-welfare-standards-eu-2026-12-09_en",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "checked_on": "2026-12-14",
+      "dates_checked": true,
+      "new_development": "",
+      "topic_id": "higher-animal-welfare-standards-eu-2026-12-09_en",
+      "evidence": {
+        "primary_url": "https://commission.europa.eu/news-and-media/news/higher-animal-welfare-standards-eu-2026-12-09_en",
+        "claim": "Europese Commissie stelt uitfasering van pluimveekooien voor",
+        "support": "Het voorstel omvat ook het beëindigen van het systematisch doden van mannelijke eendagskuikens. Parlement en Raad moeten het nog behandelen.",
+        "limitations": "Vervolg ligt nog in de toekomst.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op bron en onderwerp."
+      }
+    }
+  },
+  "news_sha256": "3c16bbb38a3a3ae3dcf82b3b7e775ea6f24c9ac9e2c97d5cbc78bf3578d9d853"
+}

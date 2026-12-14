@@ -5315,6 +5315,168 @@
       "check_frequency": "manual",
       "limitations": "Het is een schatting met bandbreedte.",
       "channels": []
+    },
+    {
+      "source_id": "music-for-shelter",
+      "organization_id": "music-for-shelter",
+      "name": "Music for Shelter",
+      "website": "https://musicforshelter.nl/",
+      "category": "B",
+      "topics": [
+        "Mens"
+      ],
+      "geography": "nl",
+      "source_type": "original",
+      "reliability_notes": "Oorspronkelijke publicatie of rechtstreeks ontvangen bericht.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Feiten en belangen per editie beoordelen.",
+      "channels": [],
+      "enabled": true
+    },
+    {
+      "source_id": "fiswear",
+      "organization_id": "fiswear",
+      "name": "Fiswear",
+      "website": "https://fiswear.com/",
+      "category": "B",
+      "topics": [
+        "Economie"
+      ],
+      "geography": "nl",
+      "source_type": "original",
+      "reliability_notes": "Oorspronkelijke publicatie of rechtstreeks ontvangen bericht.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Feiten en belangen per editie beoordelen.",
+      "channels": [],
+      "enabled": true
+    },
+    {
+      "source_id": "ams-oost",
+      "organization_id": "ams-oost",
+      "name": "AMS.Oost",
+      "website": "https://www.ams-oost.nl/",
+      "category": "B",
+      "topics": [
+        "Energie & innovatie"
+      ],
+      "geography": "nl",
+      "source_type": "original",
+      "reliability_notes": "Oorspronkelijke publicatie of rechtstreeks ontvangen bericht.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Feiten en belangen per editie beoordelen.",
+      "channels": [],
+      "enabled": true
+    },
+    {
+      "source_id": "provincie-drenthe",
+      "organization_id": "provincie-drenthe",
+      "name": "Provincie Drenthe",
+      "website": "https://www.provincie.drenthe.nl/",
+      "category": "B",
+      "topics": [
+        "Economie"
+      ],
+      "geography": "nl",
+      "source_type": "original",
+      "reliability_notes": "Oorspronkelijke publicatie of rechtstreeks ontvangen bericht.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Feiten en belangen per editie beoordelen.",
+      "channels": [],
+      "enabled": true
+    },
+    {
+      "source_id": "museum-van-bommel-van-dam",
+      "organization_id": "museum-van-bommel-van-dam",
+      "name": "Museum van Bommel van Dam",
+      "website": "https://www.vanbommelvandam.nl/",
+      "category": "B",
+      "topics": [
+        "Cultuur"
+      ],
+      "geography": "nl",
+      "source_type": "original",
+      "reliability_notes": "Oorspronkelijke publicatie of rechtstreeks ontvangen bericht.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Feiten en belangen per editie beoordelen.",
+      "channels": [],
+      "enabled": true
+    },
+    {
+      "source_id": "copernicus",
+      "organization_id": "copernicus",
+      "name": "Copernicus",
+      "website": "https://atmosphere.copernicus.eu/",
+      "category": "B",
+      "topics": [
+        "Natuur & klimaat"
+      ],
+      "geography": "int",
+      "source_type": "original",
+      "reliability_notes": "Oorspronkelijke publicatie of rechtstreeks ontvangen bericht.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Feiten en belangen per editie beoordelen.",
+      "channels": [],
+      "enabled": true
+    },
+    {
+      "source_id": "journal-of-applied-ecology",
+      "organization_id": "journal-of-applied-ecology",
+      "name": "Journal of Applied Ecology",
+      "website": "https://www.discoverwildlife.com/",
+      "category": "B",
+      "topics": [
+        "Natuur & klimaat"
+      ],
+      "geography": "int",
+      "source_type": "original",
+      "reliability_notes": "Oorspronkelijke publicatie of rechtstreeks ontvangen bericht.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Feiten en belangen per editie beoordelen.",
+      "channels": [],
+      "enabled": true
+    },
+    {
+      "source_id": "raad-eu",
+      "organization_id": "raad-eu",
+      "name": "Raad van de Europese Unie",
+      "website": "https://www.consilium.europa.eu/",
+      "category": "B",
+      "topics": [
+        "Actualiteit"
+      ],
+      "geography": "int",
+      "source_type": "original",
+      "reliability_notes": "Oorspronkelijke publicatie of rechtstreeks ontvangen bericht.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Feiten en belangen per editie beoordelen.",
+      "channels": [],
+      "enabled": true
+    },
+    {
+      "source_id": "europese-commissie",
+      "organization_id": "europese-commissie",
+      "name": "Europese Commissie",
+      "website": "https://commission.europa.eu/",
+      "category": "B",
+      "topics": [
+        "Actualiteit"
+      ],
+      "geography": "int",
+      "source_type": "original",
+      "reliability_notes": "Oorspronkelijke publicatie of rechtstreeks ontvangen bericht.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Feiten en belangen per editie beoordelen.",
+      "channels": [],
+      "enabled": true
     }
   ]
 }
