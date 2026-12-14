@@ -55,26 +55,25 @@
       ]
     },
     {
-      "title": "Vossen en marters krijgen een beschutte oversteek onder de A9",
-      "teaser": "Bij het Amsterdamse Bos is de eerste van tien ecopassages klaar. Een wal van keien biedt kleine dieren dekking onder het viaduct.",
-      "source": "Rijkswaterstaat",
-      "url": "https://bezoekerscentrum.rijkswaterstaat.nl/SchipholAmsterdamAlmere/news/eerste-van-tien-ecopassages-langs-de-a9-gereed/",
-      "article_slug": "ecopassage-a9-amsterdamse-bos",
-      "category": "Natuur & klimaat",
-      "image_query": "redactioneel:a9-vos-archiefbeeld",
-      "image_alt": "Archiefbeeld van een rode vos",
+      "title": "In de Sluisbuurt gaat afval van de eerste duizend woningen door ondergrondse buizen",
+      "teaser": "Bewoners en ondernemers in de Amsterdamse Sluisbuurt gebruiken sinds 7 december een ondergronds systeem dat gescheiden afval naar een centraal punt brengt.",
+      "source": "AMS.Oost",
+      "url": "https://www.ams-oost.nl/artikel/sluisbuurt-ondergronds-afvaltransportsysteem-in-gebruik",
+      "article_slug": "sluisbuurt-ondergronds-afval",
+      "category": "Energie & innovatie",
+      "image_query": "preview:sluisbuurt-ondergronds-afval",
+      "image_alt": "AI-illustratie: Doorsnede met afvalbuizen onder woongebouwen",
       "article_body": [
-        "Wie bij de Nieuwe Meerlaan onder de A9 doorloopt, kan langs de onderdoorgang een lage wal van keien zien. Die is aangelegd voor dieren uit het Amsterdamse Bos. Rijkswaterstaat meldde op 9 december dat de passage klaar is. Het is de eerste van tien in het project op de A9 tussen Badhoevedorp en Holendrecht.",
+        "In de Amsterdamse Sluisbuurt begint de inzameling in de afvalruimte van een gebouw. Bewoners doen hun afval in de daarvoor bestemde openingen. Leidingwerk onder de wijk brengt het vervolgens naar een centraal inzamelpunt. De gemeente heeft het systeem op 7 december in gebruik genomen voor de eerste duizend woningen, meldt de lokale nieuwsredactie AMS.Oost.",
         {
-          "h2": "Waarom een wal van keien?"
+          "h2": "Afval uit de woonstraat halen"
         },
-        "De stenen liggen in verspringende rijen, op hooguit ongeveer een halve meter van elkaar. Zo kunnen kleine dieren onderweg dekking zoeken. Rijkswaterstaat noemt onder meer marters, vossen, egels, muizen en padden als dieren die in de omgeving voorkomen. De bedoeling is dat zij onder de snelweg door kunnen via de bestaande onderdoorgang.",
-        "Rijkswaterstaat en het Amsterdamse Bos experimenteerden eerder met boomstronken als beschutting. Uitgedroogd hout bleek brandgevoelig en rond de stronken kon afval blijven liggen. Bij de nieuwe passage koos Rijkswaterstaat daarom voor keien. De wal is een paar meter breed.",
+        "De installatie gebruikt luchtstroming om afval door de buizen te verplaatsen. Volgens AMS.Oost kan dat met ongeveer vijftig kilometer per uur. De fracties worden afzonderlijk afgevoerd. Bij het centrale punt wordt het afval verzameld en uiteindelijk alsnog met vrachtwagens weggehaald.",
+        "Het verschil zit in het laatste stuk door de woonstraten. Daar hoeft een inzamelwagen voor de aangesloten gebouwen niet meer langs afzonderlijke containers te rijden. De gemeente wil zo in een dichtbebouwde wijk ruimte op straat vrijhouden en lokaal vrachtverkeer beperken.",
         {
-          "h2": "Meer ruimte om zich te verplaatsen"
+          "h2": "De eerste woningen zijn aangesloten"
         },
-        "Een snelweg kan leefgebieden van elkaar scheiden. Daardoor is het voor dieren moeilijker om voedsel, een schuilplaats of soortgenoten te vinden aan de andere kant. Bij de Nieuwe Meerlaan wordt een bestaande route onder de weg bruikbaarder gemaakt door beschutting toe te voegen.",
-        "In totaal staan vier passages in het Amsterdamse Bos gepland en zes tussen de Amstel en Holendrecht. De passage bij de Nieuwe Meerlaan is de eerste die klaar is. Rijkswaterstaat meldt bij de oplevering nog geen tellingen. Hoe vaak dieren de route gebruiken, moet dus nog blijken."
+        "De start vindt plaats terwijl de Sluisbuurt verder wordt gebouwd. De bestaande straatcontainers worden volgens de gemeentelijke uitleg gefaseerd weggehaald. Hoeveel ritten, geluid of uitstoot het systeem op termijn bespaart, is bij de ingebruikname nog niet gemeten. Het concrete resultaat van deze week is dat bewoners en ondernemers het systeem al kunnen gebruiken."
       ]
     },
     {
@@ -97,28 +96,6 @@
           "h2": "Van de fabriek naar het ontwerp"
         },
         "Nederlandse ingenieursbureaus tekenden op 10 december een samenwerkingsovereenkomst om duurzamer beton sneller toe te passen. Hun keuzes aan de tekentafel bepalen welke materialen een aannemer kan gebruiken. De verwerking gebeurt al in Zaandam. Breder gebruik in grote constructies vraagt nog praktijkervaring en duidelijke afspraken over de geschiktheid van het materiaal."
-      ]
-    },
-    {
-      "title": "In de Sluisbuurt gaat afval van de eerste duizend woningen door ondergrondse buizen",
-      "teaser": "Bewoners en ondernemers in de Amsterdamse Sluisbuurt gebruiken sinds 7 december een ondergronds systeem dat gescheiden afval naar een centraal punt brengt.",
-      "source": "AMS.Oost",
-      "url": "https://www.ams-oost.nl/artikel/sluisbuurt-ondergronds-afvaltransportsysteem-in-gebruik",
-      "article_slug": "sluisbuurt-ondergronds-afval",
-      "category": "Energie & innovatie",
-      "image_query": "preview:sluisbuurt-ondergronds-afval",
-      "image_alt": "AI-illustratie: Doorsnede met afvalbuizen onder woongebouwen",
-      "article_body": [
-        "In de Amsterdamse Sluisbuurt begint de inzameling in de afvalruimte van een gebouw. Bewoners doen hun afval in de daarvoor bestemde openingen. Leidingwerk onder de wijk brengt het vervolgens naar een centraal inzamelpunt. De gemeente heeft het systeem op 7 december in gebruik genomen voor de eerste duizend woningen, meldt de lokale nieuwsredactie AMS.Oost.",
-        {
-          "h2": "Afval uit de woonstraat halen"
-        },
-        "De installatie gebruikt luchtstroming om afval door de buizen te verplaatsen. Volgens AMS.Oost kan dat met ongeveer vijftig kilometer per uur. De fracties worden afzonderlijk afgevoerd. Bij het centrale punt wordt het afval verzameld en uiteindelijk alsnog met vrachtwagens weggehaald.",
-        "Het verschil zit in het laatste stuk door de woonstraten. Daar hoeft een inzamelwagen voor de aangesloten gebouwen niet meer langs afzonderlijke containers te rijden. De gemeente wil zo in een dichtbebouwde wijk ruimte op straat vrijhouden en lokaal vrachtverkeer beperken.",
-        {
-          "h2": "De eerste woningen zijn aangesloten"
-        },
-        "De start vindt plaats terwijl de Sluisbuurt verder wordt gebouwd. De bestaande straatcontainers worden volgens de gemeentelijke uitleg gefaseerd weggehaald. Hoeveel ritten, geluid of uitstoot het systeem op termijn bespaart, is bij de ingebruikname nog niet gemeten. Het concrete resultaat van deze week is dat bewoners en ondernemers het systeem al kunnen gebruiken."
       ]
     },
     {
@@ -162,6 +139,29 @@
           "h2": "Een hoofdstuk dat het publiek kan bezoeken"
         },
         "Naast de werken is tijdens de tentoonstelling de documentaire Kusama in Holland te zien, met archiefmateriaal en herinneringen van mensen die haar toen meemaakten. Nul vrouwen staat van 12 december tot en met 23 mei 2027 op het programma in Venlo."
+      ]
+    },
+    {
+      "title": "Vossen en marters krijgen een beschutte oversteek onder de A9",
+      "teaser": "Bij het Amsterdamse Bos is de eerste van tien ecopassages klaar. Een wal van keien biedt kleine dieren dekking onder het viaduct.",
+      "source": "Rijkswaterstaat",
+      "url": "https://bezoekerscentrum.rijkswaterstaat.nl/SchipholAmsterdamAlmere/news/eerste-van-tien-ecopassages-langs-de-a9-gereed/",
+      "article_slug": "ecopassage-a9-amsterdamse-bos",
+      "category": "Natuur & klimaat",
+      "image_query": "redactioneel:a9-vos-archiefbeeld",
+      "image_alt": "Archiefbeeld van een rode vos",
+      "article_body": [
+        "Wie bij de Nieuwe Meerlaan onder de A9 doorloopt, kan langs de onderdoorgang een lage wal van keien zien. Die is aangelegd voor dieren uit het Amsterdamse Bos. Rijkswaterstaat meldde op 9 december dat de passage klaar is. Het is de eerste van tien in het project op de A9 tussen Badhoevedorp en Holendrecht.",
+        {
+          "h2": "Waarom een wal van keien?"
+        },
+        "De stenen liggen in verspringende rijen, op hooguit ongeveer een halve meter van elkaar. Zo kunnen kleine dieren onderweg dekking zoeken. Rijkswaterstaat noemt onder meer marters, vossen, egels, muizen en padden als dieren die in de omgeving voorkomen. De bedoeling is dat zij onder de snelweg door kunnen via de bestaande onderdoorgang.",
+        "Rijkswaterstaat en het Amsterdamse Bos experimenteerden eerder met boomstronken als beschutting. Uitgedroogd hout bleek brandgevoelig en rond de stronken kon afval blijven liggen. Bij de nieuwe passage koos Rijkswaterstaat daarom voor keien. De wal is een paar meter breed.",
+        {
+          "h2": "Meer ruimte om zich te verplaatsen"
+        },
+        "Een snelweg kan leefgebieden van elkaar scheiden. Daardoor is het voor dieren moeilijker om voedsel, een schuilplaats of soortgenoten te vinden aan de andere kant. Bij de Nieuwe Meerlaan wordt een bestaande route onder de weg bruikbaarder gemaakt door beschutting toe te voegen.",
+        "In totaal staan vier passages in het Amsterdamse Bos gepland en zes tussen de Amstel en Holendrecht. De passage bij de Nieuwe Meerlaan is de eerste die klaar is. Rijkswaterstaat meldt bij de oplevering nog geen tellingen. Hoe vaak dieren de route gebruiken, moet dus nog blijken."
       ]
     }
   ],
