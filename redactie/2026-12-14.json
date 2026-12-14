@@ -42,44 +42,6 @@
         "originality": 2
       }
     },
-    "nl:fiswear-winterwanten": {
-      "source_id": "fiswear",
-      "organization_id": "fiswear",
-      "article_url": "https://fiswear.com/",
-      "region": "nl",
-      "region_checked": true,
-      "publication_date": "2026-12-11",
-      "event_date": "2026-12-11",
-      "checked_on": "2026-12-14",
-      "dates_checked": true,
-      "new_development": "",
-      "topic_id": "fiswear-winterwanten",
-      "evidence": {
-        "primary_url": "https://fiswear.com/",
-        "claim": "Fiswear maakt met een sociaal atelier winterwanten van opgespaarde reststof",
-        "support": "Een rechtstreeks ontvangen persbericht van Fiswear bevestigt de productie van wanten met BlueView uit opgeslagen snijafval. De link verwijst naar de openbare website van Fiswear.",
-        "limitations": "Aantallen, hoeveelheid stof en werkuren zijn niet vastgesteld.",
-        "verified": true
-      },
-      "rights": {
-        "text": "original_summary",
-        "image": "licensed",
-        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie uit de goedgekeurde Preview, zichtbaar als AI gelabeld."
-      },
-      "duplicate_review": {
-        "checked": true,
-        "reason": "Vergelijking met eerdere edities op bron en onderwerp."
-      },
-      "positive_result": true,
-      "positive_result_explanation": "Fiswear bevestigt in zijn persbericht de productie van wanten met BlueView uit opgeslagen snijafval.",
-      "scores": {
-        "positive_value": 2,
-        "evidence": 1,
-        "recency": 2,
-        "relevance": 2,
-        "originality": 2
-      }
-    },
     "nl:zaandam-oud-beton": {
       "source_id": "nos",
       "organization_id": "nos",
@@ -545,5 +507,5 @@
       }
     }
   },
-  "news_sha256": "807e9a674281905a9d9fbe82f01abb0fef535304635f9c594629a7a823f7f23d"
+  "news_sha256": "07dea8cbbcc4c08dbdc7d652587643948073d93484e78e3a2c2a7f25ed44bf30"
 }

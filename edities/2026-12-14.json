@@ -1,7 +1,10 @@
 {
   "meta": {
     "edition_date": "2026-12-14",
-    "email_intro": "Vijf mensen schoven ooit aan bij Iris Hond thuis. Deze kerst rekenen de Kersthuizen op zo’n 1.050 gasten, met hulp van ruim 325 vrijwilligers. In deze editie lees je hoe die ene uitnodiging uitgroeide tot twee grote kersttafels en hoe je zelf kunt bijdragen. We nemen je ook mee naar Zaandam, waar oud beton grondstof wordt voor nieuw beton, en naar Maleisië, waar beschermers van rivierschildpadden hun werk voortzetten."
+    "email_intro": "Vijf mensen schoven ooit aan bij Iris Hond thuis. Deze kerst rekenen de Kersthuizen op zo’n 1.050 gasten, met hulp van ruim 325 vrijwilligers. In deze editie lees je hoe die ene uitnodiging uitgroeide tot twee grote kersttafels en hoe je zelf kunt bijdragen. We nemen je ook mee naar Zaandam, waar oud beton grondstof wordt voor nieuw beton, en naar Maleisië, waar beschermers van rivierschildpadden hun werk voortzetten.",
+    "withdrawn_story_counts": {
+      "nl": 1
+    }
   },
   "nl": [
     {
@@ -52,28 +55,6 @@
           "alt": "Twee mensen houden elkaars hand vast aan de kersttafel",
           "caption": "Een eerdere editie van de Kersthuizen. Foto: Jaap Kroon"
         }
-      ]
-    },
-    {
-      "title": "Fiswear maakt met een sociaal atelier winterwanten van opgespaarde reststof",
-      "teaser": "Reststukken van hoodies en sweaters krijgen in een sociaal atelier een nieuwe bestemming. Het Enschedese Fiswear en BlueView Groep maken er winterwanten van.",
-      "source": "Fiswear",
-      "url": "https://fiswear.com/",
-      "article_slug": "fiswear-winterwanten",
-      "category": "Economie",
-      "image_query": "preview:fiswear-winterwanten",
-      "image_alt": "AI-illustratie: Kleurrijke wanten van verschillende stukjes stof op een werktafel",
-      "article_body": [
-        "Bij het knippen van stof voor een hoodie blijven stukken over. Voor een nieuw kledingpand zijn die reststukken soms te klein, maar voor kleinere onderdelen bieden ze wel mogelijkheden. Het Enschedese bedrijf Fiswear zegt zulke stukken jarenlang te hebben bewaard. Samen met het sociale atelier van BlueView Groep maakt het er nu winterwanten van.",
-        {
-          "h2": "Een kleiner patroon geeft reststof een bestemming"
-        },
-        "Het nieuws zit in wat er met de voorraad gebeurt. De stof gaat terug naar de werktafel en krijgt als want opnieuw een functie. De samenwerking draait om een product dat beide partijen al zijn gaan maken. Hoeveel van de verzamelde voorraad ze hiermee kunnen gebruiken, is nog niet bekend.",
-        "BlueView Groep biedt mensen voor wie betaald werk niet vanzelfsprekend is een plek om werkzaamheden uit te voeren. Bij de wanten komt het hergebruik zo samen met werk in het atelier. Fiswear geeft in het persbericht geen afzonderlijke cijfers over hoeveel mensen aan deze productie hebben meegewerkt.",
-        {
-          "h2": "Hoe groot is de productie?"
-        },
-        "De redactie heeft gevraagd hoeveel paar er gemaakt zijn, hoeveel stof ermee is hergebruikt en hoeveel werkuren de productie oplevert. Ook is nog onbekend of er na deze serie meer volgt. Het verhaal laat zien hoe een bestaand atelier een bestemming kan geven aan kleinere reststukken, op een schaal die nog moet worden vastgesteld."
       ]
     },
     {
