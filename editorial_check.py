@@ -37,12 +37,23 @@ def valid_url(value):
     p=urlsplit(str(value or ''))
     return p.scheme in {'http','https'} and bool(p.hostname)
 
+def website_counts(news, counts):
+    """Allow an approved website correction to leave a vacancy in an edition."""
+    withdrawn = (news.get("meta") or {}).get("withdrawn_story_counts") or {}
+    return {
+        section: count - min(withdrawn.get(section, 0), count - 1)
+        if section in {"nl", "int"} and type(withdrawn.get(section)) is int
+        and withdrawn[section] > 0 else count
+        for section, count in counts.items()
+    }
+
+
 def check(news, dossier, policy=None, history=None, as_of=None, selection_review=None, candidate_pool=None, *, website=False, require_selection=True, require_approval=True):
     policy=policy or json.loads((ROOT/'editorial_policy.json').read_text(encoding='utf-8'))
     history=load_history() if history is None else history
     today=as_of or datetime.now(ZoneInfo(policy["timezone"])).date()
     errors,warnings=[],[]
-    counts=policy['counts']
+    counts=website_counts(news,policy['counts']) if website else policy['counts']
     edition=news.get('meta',{}).get('edition_date') or news.get('edition',{}).get('date')
     try:edition_day=date.fromisoformat(edition)
     except (ValueError,TypeError):edition_day=None;errors.append('Ongeldige editie-datum.')

@@ -31,15 +31,16 @@ def read_edition(path):
     news = json.loads(raw)
     day = date.fromisoformat(site.get_date(news)).isoformat()
     stories = []
-    for section, expected in (("nl", 6), ("int", 6), ("headlines", 3)):
+    counts = editorial_check.website_counts(news, {"nl": 6, "int": 6, "headlines": 3})
+    for section, expected in counts.items():
         items = site.items(news, section)
         if len(items) != expected:
             raise ValueError(f"{section}: verwacht {expected} verhalen, kreeg {len(items)}.")
         if section != "headlines":
             stories.extend(items)
     urls = [site.article_page_url(item, day) for item in stories if site.has_article_page(item)]
-    if len(set(urls)) != 12:
-        raise ValueError("De editie moet twaalf unieke, uitgewerkte artikelpagina’s bevatten.")
+    if len(set(urls)) != counts["nl"] + counts["int"]:
+        raise ValueError("De editie moet voor elk verhaal een unieke, uitgewerkte artikelpagina bevatten.")
     return raw, day, stories, urls
 
 

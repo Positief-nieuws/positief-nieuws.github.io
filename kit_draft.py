@@ -675,7 +675,12 @@ def main():
         previous = json.loads(subprocess.check_output(
             ["git", "show", f"{deployed}^:nieuws.json"], text=True,
         ))
-        draft = run_release(event, load_news(), raw_edition_date(previous), os.environ["GITHUB_REPOSITORY"])
+        previous_edition = raw_edition_date(previous)
+        current_edition = raw_edition_date(json.loads(NEWS_FILE.read_bytes()))
+        if current_edition == previous_edition:
+            print("Geen nieuwe reguliere productie-editie. Kit is niet aangeroepen.")
+            return
+        draft = run_release(event, load_news(), previous_edition, os.environ["GITHUB_REPOSITORY"])
         if draft:
             print(f"Kit-broadcast {int(draft['id'])} aanwezig voor deze editie.")
     except Exception as error:
