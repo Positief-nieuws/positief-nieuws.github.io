@@ -2536,5 +2536,13 @@
     "image_path": "/images/artikelen/2026-12-14/hihi-tiritiri-matangi.jpg",
     "caption": "AI-illustratie · Positief Nieuws",
     "source": "Positief Nieuws"
+  },
+  "2026-12-14/ecopassage-a9-amsterdamse-bos": {
+    "query": "redactioneel:a9-vos-archiefbeeld",
+    "image_path": "/images/artikelen/2026-12-14/ecopassage-a9-amsterdamse-bos.jpg",
+    "caption": "Archiefbeeld van een rode vos. Foto: Dirk-Jan van Roest / Wikimedia Commons (CC BY 2.0, verkleind).",
+    "source": "Wikimedia Commons",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Vos_Vulpes_vulpes_Red_fox_(39646067275).jpg",
+    "photographer": "Dirk-Jan van Roest"
   }
 }

@@ -1,10 +1,7 @@
 {
   "meta": {
     "edition_date": "2026-12-14",
-    "email_intro": "Vijf mensen schoven ooit aan bij Iris Hond thuis. Deze kerst rekenen de Kersthuizen op zo’n 1.050 gasten, met hulp van ruim 325 vrijwilligers. In deze editie lees je hoe die ene uitnodiging uitgroeide tot twee grote kersttafels en hoe je zelf kunt bijdragen. We nemen je ook mee naar Zaandam, waar oud beton grondstof wordt voor nieuw beton, en naar Maleisië, waar beschermers van rivierschildpadden hun werk voortzetten.",
-    "withdrawn_story_counts": {
-      "nl": 1
-    }
+    "email_intro": "Vijf mensen schoven ooit aan bij Iris Hond thuis. Deze kerst rekenen de Kersthuizen op zo’n 1.050 gasten, met hulp van ruim 325 vrijwilligers. In deze editie lees je hoe die ene uitnodiging uitgroeide tot twee grote kersttafels en hoe je zelf kunt bijdragen. We nemen je ook mee naar Zaandam, waar oud beton grondstof wordt voor nieuw beton, en naar Maleisië, waar beschermers van rivierschildpadden hun werk voortzetten."
   },
   "nl": [
     {
@@ -55,6 +52,29 @@
           "alt": "Twee mensen houden elkaars hand vast aan de kersttafel",
           "caption": "Een eerdere editie van de Kersthuizen. Foto: Jaap Kroon"
         }
+      ]
+    },
+    {
+      "title": "Vossen en marters krijgen een beschutte oversteek onder de A9",
+      "teaser": "Bij het Amsterdamse Bos is de eerste van tien ecopassages klaar. Een wal van keien biedt kleine dieren dekking onder het viaduct.",
+      "source": "Rijkswaterstaat",
+      "url": "https://bezoekerscentrum.rijkswaterstaat.nl/SchipholAmsterdamAlmere/news/eerste-van-tien-ecopassages-langs-de-a9-gereed/",
+      "article_slug": "ecopassage-a9-amsterdamse-bos",
+      "category": "Natuur & klimaat",
+      "image_query": "redactioneel:a9-vos-archiefbeeld",
+      "image_alt": "Archiefbeeld van een rode vos",
+      "article_body": [
+        "Wie bij de Nieuwe Meerlaan onder de A9 doorloopt, kan langs de onderdoorgang een lage wal van keien zien. Die is aangelegd voor dieren uit het Amsterdamse Bos. Rijkswaterstaat meldde op 9 december dat de passage klaar is. Het is de eerste van tien in het project op de A9 tussen Badhoevedorp en Holendrecht.",
+        {
+          "h2": "Waarom een wal van keien?"
+        },
+        "De stenen liggen in verspringende rijen, op hooguit ongeveer een halve meter van elkaar. Zo kunnen kleine dieren onderweg dekking zoeken. Rijkswaterstaat noemt onder meer marters, vossen, egels, muizen en padden als dieren die in de omgeving voorkomen. De bedoeling is dat zij onder de snelweg door kunnen via de bestaande onderdoorgang.",
+        "Rijkswaterstaat en het Amsterdamse Bos experimenteerden eerder met boomstronken als beschutting. Uitgedroogd hout bleek brandgevoelig en rond de stronken kon afval blijven liggen. Bij de nieuwe passage koos Rijkswaterstaat daarom voor keien. De wal is een paar meter breed.",
+        {
+          "h2": "Meer ruimte om zich te verplaatsen"
+        },
+        "Een snelweg kan leefgebieden van elkaar scheiden. Daardoor is het voor dieren moeilijker om voedsel, een schuilplaats of soortgenoten te vinden aan de andere kant. Bij de Nieuwe Meerlaan wordt een bestaande route onder de weg bruikbaarder gemaakt door beschutting toe te voegen.",
+        "In totaal staan vier passages in het Amsterdamse Bos gepland en zes tussen de Amstel en Holendrecht. De passage bij de Nieuwe Meerlaan is de eerste die klaar is. Rijkswaterstaat meldt bij de oplevering nog geen tellingen. Hoe vaak dieren de route gebruiken, moet dus nog blijken."
       ]
     },
     {

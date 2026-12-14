@@ -505,7 +505,44 @@
         "checked": true,
         "reason": "Vergelijking met eerdere edities op bron en onderwerp."
       }
+    },
+    "nl:ecopassage-a9-amsterdamse-bos": {
+      "source_id": "rijkswaterstaat",
+      "organization_id": "rijkswaterstaat",
+      "article_url": "https://bezoekerscentrum.rijkswaterstaat.nl/SchipholAmsterdamAlmere/news/eerste-van-tien-ecopassages-langs-de-a9-gereed/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "checked_on": "2026-12-14",
+      "dates_checked": true,
+      "topic_id": "ecopassage-a9-amsterdamse-bos",
+      "evidence": {
+        "primary_url": "https://bezoekerscentrum.rijkswaterstaat.nl/SchipholAmsterdamAlmere/news/eerste-van-tien-ecopassages-langs-de-a9-gereed/",
+        "claim": "Vossen en marters krijgen een beschutte oversteek onder de A9",
+        "support": "Rijkswaterstaat meldt op 9 december dat de eerste van tien passages klaar is bij de Nieuwe Meerlaan. De wal van keien geeft kleine dieren dekking.",
+        "limitations": "Aanleg bevestigd op 9 december; exacte opleverdag en dierpassages zijn niet gemeld.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Dirk-Jan van Roest, Wikimedia Commons, CC BY 2.0. Verkleind, bijschrift vermeldt dat het archiefbeeld is. https://commons.wikimedia.org/wiki/File:Vos_Vulpes_vulpes_Red_fox_(39646067275).jpg https://creativecommons.org/licenses/by/2.0/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Oudere editiebestanden en dossiers gecontroleerd op de bron-URL en de oplevering van de ecopassage bij de Nieuwe Meerlaan."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De eerste fysieke, beschutte ecopassage bij de Nieuwe Meerlaan ligt er.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
     }
   },
-  "news_sha256": "07dea8cbbcc4c08dbdc7d652587643948073d93484e78e3a2c2a7f25ed44bf30"
+  "news_sha256": "6d0b2e86e63c05eb7ebb3b968be2c5226c4dac6403192446aa0239ff27bbbacf"
 }
