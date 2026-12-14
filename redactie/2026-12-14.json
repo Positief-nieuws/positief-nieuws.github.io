@@ -26,7 +26,7 @@
       "rights": {
         "text": "original_summary",
         "image": "licensed",
-        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie uit de goedgekeurde Preview, zichtbaar als AI gelabeld."
+        "image_evidence": "Voor deze editie gegenereerde OpenAI-illustratie uit de goedgekeurde Preview, zichtbaar als AI gelabeld. Vier artikelbeelden uit eerdere edities vrijgegeven voor publicatie door de organisatie, met verplichte credit Jaap Kroon."
       },
       "duplicate_review": {
         "checked": true,
@@ -545,5 +545,5 @@
       }
     }
   },
-  "news_sha256": "3c16bbb38a3a3ae3dcf82b3b7e775ea6f24c9ac9e2c97d5cbc78bf3578d9d853"
+  "news_sha256": "807e9a674281905a9d9fbe82f01abb0fef535304635f9c594629a7a823f7f23d"
 }
