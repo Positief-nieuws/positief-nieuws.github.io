@@ -20,13 +20,14 @@ EXPECTED = {'/': {'home_hero', 'home_end'}, '/nieuwsbrief/': {'landing_main'}}
 class Page(HTMLParser):
     def __init__(self, text):
         super().__init__()
-        self.forms, self.scripts, self.ids, self.links = [], [], set(), []
+        self.forms, self.scripts, self.ids, self.links, self.metas = [], [], set(), [], []
         self.current = None
         self.feed(text)
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if a.get('id'): self.ids.add(a['id'])
+        if tag == 'meta': self.metas.append(a)
         if tag == 'a': self.links.append(a)
         if tag == 'form':
             self.current = {'attrs': a, 'inputs': []}
@@ -37,6 +38,30 @@ class Page(HTMLParser):
 
     def handle_endtag(self, tag):
         if tag == 'form': self.current = None
+
+
+def is_redirect_stub(text):
+    """A noindex redirect to our own homepage is not an article signup point."""
+    page = Page(text)
+    if page.forms:
+        return False
+    has_noindex = any(
+        meta.get('name', '').lower() == 'robots'
+        and 'noindex' in {part.strip().lower() for part in meta.get('content', '').split(',')}
+        for meta in page.metas
+    )
+    if not has_noindex:
+        return False
+    for meta in page.metas:
+        if meta.get('http-equiv', '').lower() != 'refresh':
+            continue
+        match = re.fullmatch(r'\s*0\s*;\s*url\s*=\s*(.+?)\s*', meta.get('content', ''), re.IGNORECASE)
+        if not match:
+            continue
+        target = urllib.parse.urlsplit(match.group(1).strip().strip('"').strip("'"))
+        if target.scheme == 'https' and target.hostname == urllib.parse.urlsplit(BASE).hostname:
+            return True
+    return False
 
 
 def form_checks(text, path, expected=None):
@@ -73,6 +98,8 @@ def inventory(root=Path('.')):
         relative = file.relative_to(root)
         path = '/' + (str(relative.parent) + '/' if relative.name == 'index.html' and str(relative.parent) != '.' else '' if relative.name == 'index.html' else str(relative))
         text = file.read_text()
+        if relative.parts[0] == 'artikelen' and relative.name == 'index.html' and is_redirect_stub(text):
+            continue
         page = Page(text)
         required = 'article_end' if relative.parts[0] == 'artikelen' else 'special_end' if relative.parts[0] == 'specials' else None
         if required and relative.name == 'index.html': expected.setdefault(path, set()).add(required)
