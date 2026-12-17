@@ -24,7 +24,7 @@
       "rights": {
         "text": "original_summary",
         "image": "licensed",
-        "image_evidence": "Illustratief beeld. Foto: cottonbro studio / Pexels. https://www.pexels.com/photo/a-woman-working-inside-a-workshop-7220827/ https://www.pexels.com/license/ . De binnengrafiek is door Positief Nieuws gemaakt op basis van CBS-cijfers."
+        "image_evidence": "Illustratief beeld. Foto: This_is_Engineering / Pixabay, ID 4904878. https://pixabay.com/photos/engineer-engineering-software-4904878/ https://pixabay.com/service/license-summary/ . Beeld en licentie gecontroleerd op 17 december 2026. De binnengrafiek is door Positief Nieuws gemaakt op basis van CBS-cijfers."
       },
       "duplicate_review": {
         "checked": true,
@@ -535,5 +535,5 @@
       }
     }
   },
-  "news_sha256": "bc3c1033bbda745b138c7486632950b71167e95ce0d023ef907d208a0c41bd49"
+  "news_sha256": "5c6baf843bebe91018f719dd07c87b27d12782135ffea1b0f9a484a092c1c57b"
 }

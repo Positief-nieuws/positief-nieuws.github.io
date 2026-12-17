@@ -2546,12 +2546,14 @@
     "photographer": "Dirk-Jan van Roest"
   },
   "2026-12-17/arbeidsdeelname-vrouwen-mannen-cbs": {
-    "query": "redactioneel:arbeidsdeelname-vrouwen-mannen-cbs",
-    "image_path": "/images/artikelen/2026-12-17/vrouw-aan-het-werk-werkplaats.jpg",
-    "caption": "Illustratief beeld. Foto: cottonbro studio / Pexels.",
-    "page_url": "https://www.pexels.com/photo/a-woman-working-inside-a-workshop-7220827/",
-    "source": "Pexels",
-    "photographer": "cottonbro studio"
+    "query": "id:4904878",
+    "pixabay_id": 4904878,
+    "image_path": "/images/artikelen/2026-12-17/vrouw-software-engineer-4904878.jpg",
+    "page_url": "https://pixabay.com/photos/engineer-engineering-software-4904878/",
+    "photographer": "This_is_Engineering",
+    "tags": "engineer, engineering, software, computer, coding, office, laptop, working",
+    "width": 7846,
+    "height": 5233
   },
   "2026-12-17/kompas-voor-kansen-veenendaal": {
     "query": "redactioneel:kompas-voor-kansen-veenendaal",
