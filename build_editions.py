@@ -22,7 +22,7 @@ from categories import (CATEGORY_ORDER, CATEGORY_ALIASES, canonical_category,
                         category_label, slugify_category)
 
 SITE_URL = "https://positief-nieuws.nl"
-SITE_THEME_HREF = "/site-theme.css?v=20261125-winter-1"
+SITE_THEME_HREF = "/site-theme.css?v=20261217-compact-corners"
 EDITIONS_DIR = Path("edities")
 TOPICS_DIR = Path("onderwerpen")
 TOPIC_MANIFEST = TOPICS_DIR / "index.json"

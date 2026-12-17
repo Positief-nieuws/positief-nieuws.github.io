@@ -292,3 +292,24 @@ body:not(.pn-home) main.article-page { padding-bottom: 20px; }
 body:not(.pn-home) main.article-page + footer { margin-top: 0; }
 
 /* Side-gutter decoration is exclusively managed by winter-season.css until explicit removal. The pre-winter design is preserved in Git history. */
+
+/* Editorial frames use a small radius. Keep rounded controls and avatars. */
+:root {
+  --pn-frame-radius: 4px;
+  --pn-image-radius: 2px;
+}
+
+body :is(.hero-card, .side-card, .list-item, .short, .panel, .compact-panel,
+         .article:not(main.article), .archive-item, .archive-card, .edition-preview,
+         .topic-card, .topic-directory-card, .topic-tile, .topic-signal, .topic-signal-note,
+         .pn-newsletter, .article-newsletter, .article-share, .pn-share,
+         .brand-note, .pn-personal-note, .callout, .dossier-note, .preview-note,
+         .reader-voice, .support, .support-card, .support-teaser, .signup-pending-card) {
+  border-radius: var(--pn-frame-radius) !important;
+}
+
+body :is(.article-thumb, .article-figure-media, .hero-photo, .side-card img,
+         .list-item > img, .related-thumb, .edition-preview-photos,
+         .topic-hero-visual, .topic-directory-art) {
+  border-radius: var(--pn-image-radius) !important;
+}
