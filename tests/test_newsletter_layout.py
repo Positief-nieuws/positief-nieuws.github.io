@@ -1,6 +1,5 @@
 """Regression checks for classic Outlook layout and private test broadcasts."""
 import os
-import re
 import unittest
 from unittest.mock import patch
 from html.parser import HTMLParser
@@ -20,39 +19,34 @@ class Images(HTMLParser):
 
 
 class NewsletterLayoutTests(unittest.TestCase):
-    def test_fitted_images_never_stretch_portrait(self):
-        with patch("social_sharing.dimensions", return_value=(800, 1200)):
-            self.assertEqual(kit.fitted_image_size("https://positief-nieuws.nl/images/photo.jpg", 286, 161), (107, 161))
-        with patch("social_sharing.dimensions", return_value=(1600, 900)):
-            self.assertEqual(kit.fitted_image_size("https://positief-nieuws.nl/images/photo.jpg", 286, 161), (286, 161))
-
-    def test_fixed_table_widths_and_mobile_stacking(self):
+    def test_fluid_single_column_and_outlook_fallback(self):
         data, nl, world, headlines = kit.load_news()
         body = kit.build_body(data, nl, world, headlines)
-        self.assertIn('class="pn-email-shell" width="640" align="center"', body)
+        self.assertIn('class="pn-email-shell" width="100%" align="center"', body)
         self.assertIn('<!--[if mso]>', body)
-        self.assertIn('class="email-column" width="300"', body)
-        self.assertIn('.email-column {display:block!important;width:100%!important;', body)
+        self.assertNotIn('class="email-column"', body)
+        self.assertIn('font-size:23px', body)
         self.assertNotIn('object-fit:', body)
         self.assertNotIn('width="660"', body)
         self.assertNotIn('class="story-intro"', body)
-        self.assertEqual(body.count('class="story-card"'), 15)
+        self.assertEqual(body.count('class="pn-email-story"'), 15)
         self.assertEqual(body.count('{{ unsubscribe_url }}'), 1)
         self.assertEqual(body.count('{{ address }}'), 1)
         self.assertIn('utm_source=kit', body)
         for image in Images(body).images:
-            self.assertLessEqual(int(image["width"]), 598)
+            self.assertLessEqual(int(image["width"]), 600)
         for item in nl + world:
             self.assertIn(kit.esc(item.get("email_title") or item["title"]), body)
 
-    def test_half_column_has_small_image_and_no_teaser(self):
+    def test_story_image_fills_column_without_fixed_height(self):
         article = {"title": "Voorbeeld", "teaser": "TEKST NIET OPNEMEN", "url": "https://example.org"}
         with patch.object(kit, "article_thumbnail_url", return_value="https://positief-nieuws.nl/images/example.jpg"), patch("social_sharing.dimensions", return_value=(1600, 900)):
-            markup = kit.article_html(article, {"meta": {"edition_date": "2026-11-26"}}, True, column=True)
+            markup = kit.article_html(article, {"meta": {"edition_date": "2026-11-26"}}, True)
         self.assertNotIn("TEKST NIET OPNEMEN", markup)
         image = Images(markup).images[0]
-        self.assertEqual(int(image["width"]), 286)
-        self.assertEqual(int(image["height"]), 161)
+        self.assertEqual(int(image["width"]), 600)
+        self.assertNotIn("height", image)
+        self.assertIn("width:100%;max-width:600px;height:auto", image["style"])
 
     def test_outlook_preview_stays_private_and_unscheduled(self):
         data = {"meta": {"edition_date": "2026-11-26"}}

@@ -245,8 +245,6 @@ def article_thumbnail_url(article, data):
 
 EMAIL_WIDTH = 640
 CONTENT_WIDTH = 600
-COLUMN_WIDTH = 300
-IMAGE_GAP = 6
 
 
 def email_table(content, width="100%", *, bg=None, attrs="", style=""):
@@ -260,47 +258,30 @@ def email_spacer(height):
     return email_table(f'<tr><td height="{height}" style="height:{height}px;font-size:1px;line-height:{height}px;">&nbsp;</td></tr>')
 
 
-def fitted_image_size(image_url, box_width, box_height):
-    """Fit locally hosted editorial photos without distortion or CSS cropping."""
-    from social_sharing import dimensions
-    path = urllib.parse.unquote(urllib.parse.urlparse(image_url).path).lstrip("/")
-    size = dimensions(Path(path))
-    if not size or not all(size):
-        return box_width, None
-    ratio = min(box_width / size[0], box_height / size[1], 1)
-    return max(1, round(size[0] * ratio)), max(1, round(size[1] * ratio))
-
-
-def article_html(article, data=None, prefer_own_page=False, featured=False, column=False):
+def article_html(article, data=None, prefer_own_page=False, featured=False):
     title = esc(article.get("email_title") or article.get("title"))
     raw_url = newsletter_article_url(data, article) if prefer_own_page and data and article.get("article_slug") else str(article.get("url") or "")
     url = esc(raw_url)
     image_url = article_thumbnail_url(article, data) if prefer_own_page else ""
     image_row = ""
     if image_url:
-        box_width = COLUMN_WIDTH - IMAGE_GAP * 2 - 2 if column else CONTENT_WIDTH - 2
-        box_height = round(box_width * 9 / 16) if column or featured else 210
-        image_width, image_height = fitted_image_size(image_url, box_width, box_height)
-        height_attr = f' height="{image_height}"' if image_height else ""
         image_row = (
-            f'<tr><td class="pn-photo" align="center" valign="middle" bgcolor="#edf3ef" height="{box_height}" '
-            f'style="height:{box_height}px;background-color:#edf3ef;font-size:0;line-height:0;">'
-            f'<a href="{url}" style="text-decoration:none;">'
-            f'<img src="{esc(image_url)}" width="{image_width}"{height_attr} '
+            '<tr><td style="font-size:0;line-height:0;">'
+            f'<a href="{url}" style="display:block;text-decoration:none;">'
+            f'<img src="{esc(image_url)}" width="{CONTENT_WIDTH}" '
             f'alt="{esc(article.get("image_alt") or article.get("title"))}" '
-            f'style="display:block;width:{image_width}px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;"></a></td></tr>'
+            f'style="display:block;width:100%;max-width:{CONTENT_WIDTH}px;height:auto;border:0;"></a></td></tr>'
         )
-    title_size = 26 if featured else (18 if prefer_own_page else 16)
-    padding = "18px 20px" if featured else "14px 15px"
+    title_size = 30 if featured else (23 if prefer_own_page else 19)
+    padding = "12px 0 0" if image_row else "0"
     title_row = (
-        f'<tr><td bgcolor="#ffffff" style="padding:{padding};background-color:#ffffff;">'
+        f'<tr><td style="padding:{padding};">'
         f'<h2 style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:{title_size}px;'
-        f'font-weight:700;line-height:1.3;color:{INK};">'
+        f'font-weight:700;line-height:1.28;color:{INK};">'
         f'<a href="{url}" style="color:{INK};text-decoration:none;">{title}</a></h2></td></tr>'
     )
-    card = email_table(image_row + title_row, bg="#ffffff", attrs='class="story-card"',
-                       style="width:100%;border:1px solid #dfe8e2;")
-    return card + email_spacer(14)
+    story = email_table(image_row + title_row, attrs='class="pn-email-story"')
+    return story + email_spacer(30 if prefer_own_page else 16)
 
 
 def section_header(label, count, note=""):
@@ -316,10 +297,10 @@ def section_header(label, count, note=""):
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"
              style="width:100%;border-collapse:collapse;border-bottom:1px solid {GREEN_DARK};">
         <tr>
-          <td style="padding:0 0 10px 0;font:800 12px Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:{GREEN};">
+          <td style="padding:0 0 10px 0;font:800 14px Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:{GREEN};">
             {esc(label)}
           </td>
-          <td align="right" style="padding:0 0 10px 12px;font:12px Arial,Helvetica,sans-serif;color:{INK};white-space:nowrap;">
+          <td align="right" style="padding:0 0 10px 12px;font:14px Arial,Helvetica,sans-serif;color:{INK};">
             {esc(count)}
           </td>
         </tr>
@@ -348,11 +329,11 @@ def build_share_block(data):
     return email_table(
         f'<tr><td align="center" bgcolor="#f0f5ee" style="padding:24px 18px;background-color:#f0f5ee;border:1px solid #dfe8e2;">'
         f'<h2 style="margin:0 0 10px;font:700 22px/1.3 Arial,Helvetica,sans-serif;color:{INK};">Deel een beetje hoop.</h2>'
-        f'<p style="margin:0 0 16px;font:15px/1.6 Arial,Helvetica,sans-serif;color:{MUTED};">Ken je iemand die wel wat positief nieuws kan gebruiken? Stuur deze nieuwsbrief gerust door.</p>'
+        f'<p style="margin:0 0 16px;font:18px/1.6 Arial,Helvetica,sans-serif;color:{MUTED};">Ken je iemand die wel wat positief nieuws kan gebruiken? Stuur deze nieuwsbrief gerust door.</p>'
         f'{buttons}'
-        f'<p style="margin:16px 0 0;font:13px/1.5 Arial,Helvetica,sans-serif;color:{INK};">Zelf ook twee keer per week positief nieuws ontvangen? '
+        f'<p style="margin:16px 0 0;font:15px/1.5 Arial,Helvetica,sans-serif;color:{INK};">Zelf ook twee keer per week positief nieuws ontvangen? '
         f'<a href="{SITE_URL}nieuwsbrief/" style="color:{GREEN_DARK};text-decoration:underline;">Meld je gratis aan.</a></p>'
-        f'<p style="margin:10px 0 0;font:13px/1.5 Arial,Helvetica,sans-serif;"><a href="{esc(newsletter_edition_url(data))}" style="color:{GREEN_DARK};text-decoration:underline;">Lees deze editie online</a></p></td></tr>',
+        f'<p style="margin:10px 0 0;font:15px/1.5 Arial,Helvetica,sans-serif;"><a href="{esc(newsletter_edition_url(data))}" style="color:{GREEN_DARK};text-decoration:underline;">Lees deze editie online</a></p></td></tr>',
         bg="#f0f5ee")
 
 
@@ -366,25 +347,13 @@ def homepage_email_order(data, stories):
 
 
 
-def email_pair(stories, data, own_pages=True):
-    if len(stories) == 1:
-        return article_html(stories[0], data, own_pages)
-    cells = ''.join(
-        f'<td class="email-column" width="{COLUMN_WIDTH}" valign="top" '
-        f'style="width:50%;padding:0 {IMAGE_GAP}px;vertical-align:top;">'
-        f'{article_html(item, data, own_pages, column=True)}</td>' for item in stories
-    )
-    return email_table(f'<tr>{cells}</tr>', attrs='class="pn-email-pair"',
-                       style="width:100%;table-layout:fixed;")
-
-
 def build_body(data, nl, international, headlines):
     nl = homepage_email_order(data, nl)
     nl_html = article_html(nl[0], data, True, featured=True)
-    nl_html += email_pair(nl[1:3], data)
-    nl_html += email_spacer(14) + section_header("Meer goed nieuws uit Nederland", "3 verhalen") + email_spacer(14)
-    nl_html += email_pair(nl[3:5], data) + email_pair(nl[5:], data)
-    world = ''.join(email_pair(international[i:i+2], data) for i in range(0, len(international), 2))
+    nl_html += ''.join(article_html(item, data, True) for item in nl[1:3])
+    nl_html += section_header("Meer goed nieuws uit Nederland", f"{len(nl[3:])} verhalen") + email_spacer(16)
+    nl_html += ''.join(article_html(item, data, True) for item in nl[3:])
+    world = ''.join(article_html(item, data, True) for item in international)
     briefing = ''.join(article_html(item, data) for item in headlines)
     note = (data.get("meta") or {}).get("personal_note") or {}
     personal_note = ""
@@ -392,7 +361,7 @@ def build_body(data, nl, international, headlines):
         personal_note = email_table(
             f'<tr><td bgcolor="#f0f5ee" style="padding:20px;background-color:#f0f5ee;">'
             f'<h2 style="margin:0 0 12px;font:700 22px/1.3 Arial,Helvetica,sans-serif;color:{INK};">{esc(note.get("title", ""))}</h2>'
-            f'<p style="margin:0;font:15px/1.65 Arial,Helvetica,sans-serif;color:{INK};">{esc(note["text"])}</p>'
+            f'<p style="margin:0;font:18px/1.65 Arial,Helvetica,sans-serif;color:{INK};">{esc(note["text"])}</p>'
             f'<p style="margin:12px 0 0;font:700 14px Arial,Helvetica,sans-serif;color:{INK};">Tom</p></td></tr>',
             bg="#f0f5ee") + email_spacer(22)
     preheader = esc(build_preheader(data, nl))
@@ -407,13 +376,13 @@ def build_body(data, nl, international, headlines):
             "Uit de wereld: " + " · ".join(article["title"] for article in international[:2]),
         ]
     intro_html = "".join(
-        f'<p style="margin:0 0 12px;font:15px/1.6 Arial,Helvetica,sans-serif;color:{INK};">{esc(paragraph)}</p>'
+        f'<p style="margin:0 0 12px;font:18px/1.6 Arial,Helvetica,sans-serif;color:{INK};">{esc(paragraph)}</p>'
         for paragraph in paragraphs
     )
     online = esc(newsletter_edition_url(data))
     header = email_table(
-        f'<tr><td style="padding:12px 0;border-bottom:1px solid #dfe8e2;font:13px/1.5 Arial,Helvetica,sans-serif;color:{INK};"><strong>{esc(edition_label)}</strong>&nbsp; {esc(edition_date)}</td>'
-        f'<td align="right" style="padding:12px 0 12px 8px;border-bottom:1px solid #dfe8e2;font:12px/1.5 Arial,Helvetica,sans-serif;"><a href="{online}" style="color:{GREEN_DARK};text-decoration:underline;">Online lezen</a></td></tr>')
+        f'<tr><td style="padding:12px 0;border-bottom:1px solid #dfe8e2;font:15px/1.5 Arial,Helvetica,sans-serif;color:{INK};"><strong>{esc(edition_label)}</strong>&nbsp; {esc(edition_date)}</td>'
+        f'<td align="right" style="padding:12px 0 12px 8px;border-bottom:1px solid #dfe8e2;font:14px/1.5 Arial,Helvetica,sans-serif;"><a href="{online}" style="color:{GREEN_DARK};text-decoration:underline;">Online lezen</a></td></tr>')
     brand = email_table(
         f'<tr><td width="40" valign="middle" style="padding:0 8px 0 0;width:40px;">'
         f'<a href="{online}"><img src="{SITE_URL}sun-orange.png" width="32" height="32" alt="" style="display:block;width:32px;height:32px;border:0;"></a></td>'
@@ -434,12 +403,12 @@ def build_body(data, nl, international, headlines):
             f'<tr><td bgcolor="#f4f8f5" style="padding:20px;border:1px solid #dfe8e2;background-color:#f4f8f5;">'
             f'<h2 style="margin:0 0 10px;font:700 20px/1.3 Arial,Helvetica,sans-serif;color:{INK};">Vraag aan de lezers.</h2>'
             f'<p style="margin:0 0 12px;font:700 16px/1.55 Arial,Helvetica,sans-serif;color:{INK};">{esc(question_text)}</p>'
-            f'<p style="margin:0;font:14px/1.6 Arial,Helvetica,sans-serif;color:{MUTED};">We zijn benieuwd naar jouw antwoord. Reageer op deze mail. We publiceren je reactie alleen met jouw uitdrukkelijke toestemming.</p></td></tr>', bg="#f4f8f5") + email_spacer(18)
+            f'<p style="margin:0;font:17px/1.6 Arial,Helvetica,sans-serif;color:{MUTED};">We zijn benieuwd naar jouw antwoord. Reageer op deze mail. We publiceren je reactie alleen met jouw uitdrukkelijke toestemming.</p></td></tr>', bg="#f4f8f5") + email_spacer(18)
     tip = email_table(
         f'<tr><td align="center" style="padding:18px 14px;border:1px solid #dfe8e2;background-color:#ffffff;">'
         f'<h2 style="margin:0 0 8px;font:700 18px/1.3 Arial,Helvetica,sans-serif;color:{INK};">We horen graag van je.</h2>'
-        f'<p style="margin:0 0 10px;font:14px/1.6 Arial,Helvetica,sans-serif;color:{INK};">Wat vond je van deze editie? Heb je een tip, een vraag of een verhaal dat je met ons wilt delen? Antwoord gewoon op deze mail.</p>'
-        f'<p style="margin:0;font:13px/1.5 Arial,Helvetica,sans-serif;color:{MUTED};">Liever een formulier gebruiken? <a href="{SITE_URL}tip/" style="color:{GREEN_DARK};text-decoration:underline;">Tip de redactie.</a></p></td></tr>', bg="#ffffff")
+        f'<p style="margin:0 0 10px;font:17px/1.6 Arial,Helvetica,sans-serif;color:{INK};">Wat vond je van deze editie? Heb je een tip, een vraag of een verhaal dat je met ons wilt delen? Antwoord gewoon op deze mail.</p>'
+        f'<p style="margin:0;font:15px/1.5 Arial,Helvetica,sans-serif;color:{MUTED};">Liever een formulier gebruiken? <a href="{SITE_URL}tip/" style="color:{GREEN_DARK};text-decoration:underline;">Tip de redactie.</a></p></td></tr>', bg="#ffffff")
     footer = email_table(
         f'<tr><td align="center" bgcolor="#f5f7f5" style="padding:20px 12px;font:12px/1.6 Arial,Helvetica,sans-serif;color:{MUTED};">'
         f'Positief nieuws · Dit gebeurt ook.<br>{{{{ address }}}}<br>'
@@ -457,17 +426,15 @@ def build_body(data, nl, international, headlines):
 <style>
 @media screen and (max-width:640px) {{
   .pn-email-shell {{width:100%!important;max-width:100%!important}}
-  .pn-email-padding {{padding:12px!important}}
-  .email-column {{display:block!important;width:100%!important;padding:0!important}}
-  .pn-photo {{height:auto!important}}
+  .pn-email-padding {{padding:10px!important}}
 }}
 </style>
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;color:transparent;font-size:1px;line-height:1px;mso-hide:all;">{preheader}{"&#8204;&nbsp;" * 100}</div>
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#f5f7f5" style="width:100%;border-collapse:collapse;">
 <tr><td align="center" style="padding:16px 0;">
 <!--[if mso]><table role="presentation" width="{EMAIL_WIDTH}" align="center" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->
-<table role="presentation" class="pn-email-shell" width="{EMAIL_WIDTH}" align="center" bgcolor="#ffffff" cellspacing="0" cellpadding="0" border="0" style="width:100%;max-width:{EMAIL_WIDTH}px;border-collapse:collapse;background-color:#ffffff;mso-table-lspace:0pt;mso-table-rspace:0pt;">
-<tr><td class="pn-email-padding" style="padding:20px;font-family:Arial,Helvetica,sans-serif;color:{INK};">{inner}</td></tr>
+<table role="presentation" class="pn-email-shell" width="100%" align="center" bgcolor="#ffffff" cellspacing="0" cellpadding="0" border="0" style="width:100%;max-width:{EMAIL_WIDTH}px;border-collapse:collapse;background-color:#ffffff;mso-table-lspace:0pt;mso-table-rspace:0pt;">
+<tr><td class="pn-email-padding" style="padding:16px 10px;font-family:Arial,Helvetica,sans-serif;color:{INK};">{inner}</td></tr>
 </table>
 <!--[if mso]></td></tr></table><![endif]-->
 </td></tr></table>"""
