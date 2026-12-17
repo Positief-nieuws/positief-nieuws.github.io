@@ -5477,6 +5477,132 @@
       "limitations": "Feiten en belangen per editie beoordelen.",
       "channels": [],
       "enabled": true
+    },
+    {
+      "source_id": "toetskompas",
+      "organization_id": "toetskompas",
+      "name": "Toetskompas",
+      "website": "https://toetskompas.nl/",
+      "category": "B",
+      "topics": [
+        "Mens"
+      ],
+      "geography": "nl",
+      "source_type": "original",
+      "reliability_notes": "Rechtstreekse bron of verslaggever ter plaatse.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Feiten en belangen per editie beoordelen.",
+      "channels": [],
+      "enabled": true
+    },
+    {
+      "source_id": "gemeente-meierijstad",
+      "organization_id": "gemeente-meierijstad",
+      "name": "Gemeente Meierijstad",
+      "website": "https://www.meierijstad.nl/",
+      "category": "B",
+      "topics": [
+        "Wetenschap"
+      ],
+      "geography": "nl",
+      "source_type": "original",
+      "reliability_notes": "Rechtstreekse bron of verslaggever ter plaatse.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Feiten en belangen per editie beoordelen.",
+      "channels": [],
+      "enabled": true
+    },
+    {
+      "source_id": "feeding-america",
+      "organization_id": "feeding-america",
+      "name": "Feeding America",
+      "website": "https://www.feedingamerica.org/",
+      "category": "B",
+      "topics": [
+        "Mens"
+      ],
+      "geography": "int",
+      "source_type": "original",
+      "reliability_notes": "Rechtstreekse bron of verslaggever ter plaatse.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Feiten en belangen per editie beoordelen.",
+      "channels": [],
+      "enabled": true
+    },
+    {
+      "source_id": "staatsblad-mato-grosso",
+      "organization_id": "staatsblad-mato-grosso",
+      "name": "Staatsblad Mato Grosso",
+      "website": "https://www.iomat.mt.gov.br/",
+      "category": "B",
+      "topics": [
+        "Natuur & klimaat"
+      ],
+      "geography": "int",
+      "source_type": "original",
+      "reliability_notes": "Rechtstreekse bron of verslaggever ter plaatse.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Feiten en belangen per editie beoordelen.",
+      "channels": [],
+      "enabled": true
+    },
+    {
+      "source_id": "zero-waste-europe",
+      "organization_id": "zero-waste-europe",
+      "name": "Stad Brussel / Zero Waste Europe",
+      "website": "https://zerowasteeurope.eu/",
+      "category": "B",
+      "topics": [
+        "Energie & innovatie"
+      ],
+      "geography": "int",
+      "source_type": "original",
+      "reliability_notes": "Rechtstreekse bron of verslaggever ter plaatse.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Feiten en belangen per editie beoordelen.",
+      "channels": [],
+      "enabled": true
+    },
+    {
+      "source_id": "oostenrijks-klimaatministerie",
+      "organization_id": "oostenrijks-klimaatministerie",
+      "name": "Oostenrijks ministerie van Klimaat en Milieu",
+      "website": "https://www.bmluk.gv.at/",
+      "category": "B",
+      "topics": [
+        "Natuur & klimaat"
+      ],
+      "geography": "int",
+      "source_type": "original",
+      "reliability_notes": "Rechtstreekse bron of verslaggever ter plaatse.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Feiten en belangen per editie beoordelen.",
+      "channels": [],
+      "enabled": true
+    },
+    {
+      "source_id": "autorite-concurrence",
+      "organization_id": "autorite-concurrence",
+      "name": "Autorité de la concurrence",
+      "website": "https://www.autoritedelaconcurrence.fr/",
+      "category": "B",
+      "topics": [
+        "Actualiteit"
+      ],
+      "geography": "int",
+      "source_type": "original",
+      "reliability_notes": "Rechtstreekse bron of verslaggever ter plaatse.",
+      "priority": "P3",
+      "check_frequency": "manual",
+      "limitations": "Feiten en belangen per editie beoordelen.",
+      "channels": [],
+      "enabled": true
     }
   ]
 }

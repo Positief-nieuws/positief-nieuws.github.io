@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://positief-nieuws.nl/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/over/</loc>
@@ -18,15 +18,19 @@
   </url>
   <url>
     <loc>https://positief-nieuws.nl/door-lezers-ontdekt/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/edities/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/onderwerpen/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/edities/2026-12-17/</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/edities/2026-12-14/</loc>
@@ -154,46 +158,94 @@
   </url>
   <url>
     <loc>https://positief-nieuws.nl/cultuur/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/economie/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/energie-en-innovatie/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/gezondheid/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/mens/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/natuur-en-klimaat/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/wetenschap/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://positief-nieuws.nl/sport/</loc>
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-17/arbeidsdeelname-vrouwen-mannen-cbs/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-17/kompas-voor-kansen-veenendaal/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-17/beek-noor-noorbeek-verondieping/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-17/energiehubs-nederland-rvo/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-17/bestuivers-meierijstad-bijenhotels/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-17/kerstbomen-brunssummerheide/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-17/feeding-america-donatie-mackenzie-scott/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-17/jaguarreservaten-pantanal/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-17/namibie-mazelen-rodehond-vaccinatie/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-17/dorset-jurafossielen-musea/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-17/brussel-wasbare-luiers-creches/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-17/oostenrijk-biodiversiteitsfonds-resultaten/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://positief-nieuws.nl/artikelen/2026-12-14/kersthuizen-music-for-shelter/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://positief-nieuws.nl/artikelen/2026-12-14/zaandam-oud-beton/</loc>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-14/sluisbuurt-ondergronds-afval/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://positief-nieuws.nl/artikelen/2026-12-14/sluisbuurt-ondergronds-afval/</loc>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-14/zaandam-oud-beton/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
@@ -202,6 +254,10 @@
   </url>
   <url>
     <loc>https://positief-nieuws.nl/artikelen/2026-12-14/nul-vrouwen-venlo/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://positief-nieuws.nl/artikelen/2026-12-14/ecopassage-a9-amsterdamse-bos/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
@@ -1290,9 +1346,5 @@
   </url>
   <url>
     <loc>https://positief-nieuws.nl/specials/waarom-nieuws-zo-negatief-lijkt/</loc>
-  </url>
-  <url>
-    <loc>https://positief-nieuws.nl/artikelen/2026-12-14/ecopassage-a9-amsterdamse-bos/</loc>
-    <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>

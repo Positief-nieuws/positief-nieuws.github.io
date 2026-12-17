@@ -1,0 +1,539 @@
+{
+  "edition_date": "2026-12-17",
+  "approved": true,
+  "approved_by": "Tom de Haas",
+  "articles": {
+    "nl:arbeidsdeelname-vrouwen-mannen-cbs": {
+      "source_id": "cbs",
+      "organization_id": "cbs",
+      "article_url": "https://www.cbs.nl/nl-nl/nieuws/2026/50/kleinste-verschil-in-arbeidsdeelname-tussen-mannen-en-vrouwen-ooit",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-11",
+      "event_date": "2025-12-31",
+      "checked_on": "2026-12-17",
+      "dates_checked": true,
+      "topic_id": "arbeidsdeelname-vrouwen-mannen-cbs",
+      "evidence": {
+        "primary_url": "https://www.cbs.nl/nl-nl/nieuws/2026/50/kleinste-verschil-in-arbeidsdeelname-tussen-mannen-en-vrouwen-ooit",
+        "claim": "Vrouwen werken veel vaker dan in 1987. Het verschil met mannen is kleiner dan ooit gemeten",
+        "support": "Nieuwe historische CBS-reeks maakt vergelijking mogelijk.",
+        "limitations": "Arbeidsdeelname telt betaald werk, ongeacht aantal uren. Reeks begint in 1987. CBS Emancipatiemonitor afzonderlijk geraadpleegd voor het onderscheid met economische zelfstandigheid: https://longreads.cbs.nl/emancipatiemonitor-2026/verdienen/",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld. Foto: cottonbro studio / Pexels. https://www.pexels.com/photo/a-woman-working-inside-a-workshop-7220827/ https://www.pexels.com/license/ . De binnengrafiek is door Positief Nieuws gemaakt op basis van CBS-cijfers."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op canonieke bron en concreet nieuwsfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Nieuwe historische CBS-reeks maakt vergelijking mogelijk.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      },
+      "new_development": "Nieuwe historische CBS-reeks maakt vergelijking mogelijk."
+    },
+    "nl:kompas-voor-kansen-veenendaal": {
+      "source_id": "toetskompas",
+      "organization_id": "toetskompas",
+      "article_url": "https://toetskompas.nl/kompas-voor-kansen",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "checked_on": "2026-12-17",
+      "dates_checked": true,
+      "topic_id": "kompas-voor-kansen-veenendaal",
+      "evidence": {
+        "primary_url": "https://toetskompas.nl/kompas-voor-kansen",
+        "claim": "Een groep 8 in Veenendaal begint met extra oefenhulp voor taal en rekenen",
+        "support": "De initiatiefnemer bevestigt rechtstreeks dat 28 leerlingen zijn gestart en ouders meertalige uitleg krijgen.",
+        "limitations": "De school gaf toestemming om naam te noemen volgens de initiatiefnemer. Geen eigen reactie van school of onafhankelijk effectonderzoek. Openbare programmapagina geeft algemeen kader; aantal leerlingen rechtstreeks bevestigd.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Roger Louwers in een klaslokaal. Foto aangeleverd door Toetskompas, vrijgegeven voor dit artikel. https://toetskompas.nl/kompas-voor-kansen "
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op canonieke bron en concreet nieuwsfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De initiatiefnemer bevestigt rechtstreeks dat 28 leerlingen zijn gestart en ouders meertalige uitleg krijgen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 1,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:beek-noor-noorbeek-verondieping": {
+      "source_id": "natuurmonumenten",
+      "organization_id": "natuurmonumenten",
+      "article_url": "https://www.natuurmonumenten.nl/natuurgebieden/noordal/nieuws/beekbodem-noor-verstevigd",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "checked_on": "2026-12-17",
+      "dates_checked": true,
+      "topic_id": "beek-noor-noorbeek-verondieping",
+      "evidence": {
+        "primary_url": "https://www.natuurmonumenten.nl/natuurgebieden/noordal/nieuws/beekbodem-noor-verstevigd",
+        "claim": "In Zuid-Limburg is 150 meter beekbodem opgehoogd om natte natuur te behouden",
+        "support": "Natuurmonumenten meldt ophoging over 150 meter met 90 centimeter.",
+        "limitations": "Geen effectmetingen na uitvoering.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Archiefbeeld van het landschap bij Noorbeek. Foto: Basvb / Wikimedia Commons (CC BY-SA 3.0, verkleind). https://commons.wikimedia.org/wiki/File:Noorbeek_%28158%29.JPG https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op canonieke bron en concreet nieuwsfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Natuurmonumenten meldt ophoging over 150 meter met 90 centimeter.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:energiehubs-nederland-rvo": {
+      "source_id": "rvo",
+      "organization_id": "rvo",
+      "article_url": "https://www.rvo.nl/nieuws/aantal-initiatieven-energiehubs-groeit",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-14",
+      "event_date": "2026-03-31",
+      "checked_on": "2026-12-17",
+      "dates_checked": true,
+      "topic_id": "energiehubs-nederland-rvo",
+      "evidence": {
+        "primary_url": "https://www.rvo.nl/nieuws/aantal-initiatieven-energiehubs-groeit",
+        "claim": "Nederland telt ongeveer 480 initiatieven voor energiehubs",
+        "support": "RVO meldt circa 480 initiatieven in maart tegenover 396 in september.",
+        "limitations": "48 procent nog verkennend. Groei meet initiatieven, geen operationele capaciteit.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld: zonnedak op een bedrijventerrein bij Venlo. Foto: Greenport Venlo / Wikimedia Commons (CC BY-SA 4.0, verkleind). https://commons.wikimedia.org/wiki/File:Zonnedak_PVH_Heylen_Greenport_Venlo_bedrijventerrein_bedrijfskavel_in_Greenport_Venlo_bij_A73_%28april_2020%29_%283%29_PP.jpg https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op canonieke bron en concreet nieuwsfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "RVO meldt circa 480 initiatieven in maart tegenover 396 in september.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      },
+      "new_development": "RVO meldt circa 480 initiatieven in maart tegenover 396 in september."
+    },
+    "nl:bestuivers-meierijstad-bijenhotels": {
+      "source_id": "gemeente-meierijstad",
+      "organization_id": "gemeente-meierijstad",
+      "article_url": "https://www.meierijstad.nl/Nieuws/2026/December_2026/Meierijstad_scoort_goed_bij_eerste_meting_van_biodiversiteit",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "checked_on": "2026-12-17",
+      "dates_checked": true,
+      "topic_id": "bestuivers-meierijstad-bijenhotels",
+      "evidence": {
+        "primary_url": "https://www.meierijstad.nl/Nieuws/2026/December_2026/Meierijstad_scoort_goed_bij_eerste_meting_van_biodiversiteit",
+        "claim": "Vrijwilligers tellen 27 soorten bestuivers in Meierijstad",
+        "support": "De gemeente meldt 27 soorten bestuivers en 859 bezette nestgangen bij de eerste meting.",
+        "limitations": "Geen trendmeting; vergelijking met locaties van hetzelfde programma.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Archiefbeeld van de zesvlekkige groefbij. Foto: Hectonichus / Wikimedia Commons (CC BY-SA 4.0, verkleind). https://commons.wikimedia.org/wiki/File:Halictidae_-_Halictus_sexcinctus_%28male%29.JPG https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op canonieke bron en concreet nieuwsfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De gemeente meldt 27 soorten bestuivers en 859 bezette nestgangen bij de eerste meting.",
+      "scores": {
+        "positive_value": 1,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      },
+      "older_exception_reason": "Eerste lokale meting; deze week opnieuw uitgelicht door Stad+Groen."
+    },
+    "nl:kerstbomen-brunssummerheide": {
+      "source_id": "natuurmonumenten",
+      "organization_id": "natuurmonumenten",
+      "article_url": "https://www.natuurmonumenten.nl/natuurgebieden/brunssummerheide/nieuws/kerstbomen-zagen-om-heide-te-helpen",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "checked_on": "2026-12-17",
+      "dates_checked": true,
+      "topic_id": "kerstbomen-brunssummerheide",
+      "evidence": {
+        "primary_url": "https://www.natuurmonumenten.nl/natuurgebieden/brunssummerheide/nieuws/kerstbomen-zagen-om-heide-te-helpen",
+        "claim": "Kerstboomzagers helpen de Brunssummerheide open te houden",
+        "support": "Natuurmonumenten toont hoe bezoekers onder aanwijzing jonge dennen zagen.",
+        "limitations": "Terugkerende activiteit. Geen nieuw effectcijfer.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Archiefbeeld van de Brunssummerheide. Foto: Mjungen / Wikimedia Commons (CC BY-SA 4.0, verkleind). https://commons.wikimedia.org/wiki/File:Brunssumer_Heide.jpg https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op canonieke bron en concreet nieuwsfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Natuurmonumenten toont hoe bezoekers onder aanwijzing jonge dennen zagen.",
+      "scores": {
+        "positive_value": 1,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:feeding-america-donatie-mackenzie-scott": {
+      "source_id": "feeding-america",
+      "organization_id": "feeding-america",
+      "article_url": "https://www.feedingamerica.org/about-us/press-room/a-historic-investment-in-feeding-americas-work-to-end-hunger",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "checked_on": "2026-12-17",
+      "dates_checked": true,
+      "topic_id": "feeding-america-donatie-mackenzie-scott",
+      "evidence": {
+        "primary_url": "https://www.feedingamerica.org/about-us/press-room/a-historic-investment-in-feeding-americas-work-to-end-hunger",
+        "claim": "Amerikaanse voedselbanken ontvangen samen 1 miljard dollar",
+        "support": "De ontvanger bevestigt een miljard dollar voor voedselbanken en 75 miljoen dollar voor de landelijke organisatie.",
+        "limitations": "Bestemming op lokaal niveau nog niet bekend.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Vrijwilligers pakken voedsel in bij de San Diego Food Bank, archiefbeeld. Foto: Jesse Monford / U.S. Navy / Wikimedia Commons (publiek domein, verkleind). https://commons.wikimedia.org/wiki/File:San_Diego_Food_Bank_170223-N-GZ228-002.jpg https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op canonieke bron en concreet nieuwsfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De ontvanger bevestigt een miljard dollar voor voedselbanken en 75 miljoen dollar voor de landelijke organisatie.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:jaguarreservaten-pantanal": {
+      "source_id": "staatsblad-mato-grosso",
+      "organization_id": "staatsblad-mato-grosso",
+      "article_url": "https://www.iomat.mt.gov.br/portal/edicoes/download/19480#page=3",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-11",
+      "event_date": "2026-12-10",
+      "checked_on": "2026-12-17",
+      "dates_checked": true,
+      "topic_id": "jaguarreservaten-pantanal",
+      "evidence": {
+        "primary_url": "https://www.iomat.mt.gov.br/portal/edicoes/download/19480#page=3",
+        "claim": "Twee nieuwe jaguarreservaten verbinden leefgebieden in de Pantanal",
+        "support": "Twee deelstaatdecreten wijzen de jaguarreservaten aan; Mongabay plaatst de ligging in de corridor.",
+        "limitations": "Nog geen gebruiksmetingen of gemeten populatie-effect.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Jaguar in de Braziliaanse Pantanal, archiefbeeld. Foto: Bart van Dorp / Wikimedia Commons (CC BY 2.0, verkleind). https://commons.wikimedia.org/wiki/File:Jaguar_in_Pantanal_Brazil_1.jpg https://creativecommons.org/licenses/by/2.0/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op canonieke bron en concreet nieuwsfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Twee deelstaatdecreten wijzen de jaguarreservaten aan; Mongabay plaatst de ligging in de corridor.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      },
+      "new_development": "Twee deelstaatdecreten wijzen de jaguarreservaten aan; Mongabay plaatst de ligging in de corridor."
+    },
+    "int:namibie-mazelen-rodehond-vaccinatie": {
+      "source_id": "who",
+      "organization_id": "who",
+      "article_url": "https://www.afro.who.int/countries/namibia/news/namibia-integration-protects-over-500000-children-measles-rubella-and-polio",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-10",
+      "event_date": "2026-11-18",
+      "checked_on": "2026-12-17",
+      "dates_checked": true,
+      "topic_id": "namibie-mazelen-rodehond-vaccinatie",
+      "evidence": {
+        "primary_url": "https://www.afro.who.int/countries/namibia/news/namibia-integration-protects-over-500000-children-measles-rubella-and-polio",
+        "claim": "Namibië bereikt ruim 545.000 kinderen met een prik tegen mazelen en rodehond",
+        "support": "WHO publiceert voorlopige cijfers van 545.789 kinderen tegen mazelen en rodehond en 79.067 tegen polio.",
+        "limitations": "Vaccingroepen kunnen overlappen. Voorlopige registraties.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Archiefbeeld: een poliovaccinatie in Namibië in 2011. Foto: Michael L. Washington / CDC, publiek domein. https://wwwn.cdc.gov/phil/Details.aspx?pid=19325 "
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op canonieke bron en concreet nieuwsfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "WHO publiceert voorlopige cijfers van 545.789 kinderen tegen mazelen en rodehond en 79.067 tegen polio.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      },
+      "new_development": "WHO publiceert voorlopige cijfers van 545.789 kinderen tegen mazelen en rodehond en 79.067 tegen polio."
+    },
+    "int:dorset-jurafossielen-musea": {
+      "source_id": "the-guardian",
+      "organization_id": "the-guardian",
+      "article_url": "https://www.theguardian.com/science/2026/dec/16/rare-jurassic-fossils--dorset-saved-for-uk",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "checked_on": "2026-12-17",
+      "dates_checked": true,
+      "topic_id": "dorset-jurafossielen-musea",
+      "evidence": {
+        "primary_url": "https://www.theguardian.com/science/2026/dec/16/rare-jurassic-fossils--dorset-saved-for-uk",
+        "claim": "Vijf Britse musea stellen Jurassic Coast-fossielen veilig",
+        "support": "Verslag ter plaatse met conservator bevestigt aankoop; West Dorset Magazine bevestigt museale verwerving.",
+        "limitations": "Verschillende totalen in berichtgeving; herkomst Anning deels onzeker.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Archiefbeeld van een fossiele ichthyosauriërskaak uit Lyme Regis. Foto: Mike Peel / Wikimedia Commons (CC BY-SA 4.0, verkleind). https://commons.wikimedia.org/wiki/File:At_London_2026_0343.jpg https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op canonieke bron en concreet nieuwsfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Verslag ter plaatse met conservator bevestigt aankoop; West Dorset Magazine bevestigt museale verwerving.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:brussel-wasbare-luiers-creches": {
+      "source_id": "zero-waste-europe",
+      "organization_id": "zero-waste-europe",
+      "article_url": "https://www.youtube.com/watch?v=Yw38zGTwQuI",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "checked_on": "2026-12-17",
+      "dates_checked": true,
+      "topic_id": "brussel-wasbare-luiers-creches",
+      "evidence": {
+        "primary_url": "https://zerowasteeurope.eu/wp-content/uploads/2025/01/Factsheet_nappies_CityBruxelles_EN_.pdf",
+        "claim": "Brusselse stadscrèches doen ervaring op met wasbare luiers",
+        "support": "Gemeentelijke projectfiche en BBC-reportage beschrijven praktijkproef en beoogde uitbreiding. Good News English lichtte het toe op 16 december.",
+        "limitations": "Schaalplan en milieuwinst blijven geraamd; beschikbare eerdere bron is ouder dan zeven dagen.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld van wasbare luiers op een plank. Foto: ParentingPatch / Wikimedia Commons (CC BY-SA 3.0, verkleind). https://commons.wikimedia.org/wiki/File:Cloth_Diapers_on_Changing_Table_Shelf.JPG https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op canonieke bron en concreet nieuwsfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Gemeentelijke projectfiche en BBC-reportage beschrijven praktijkproef en beoogde uitbreiding. Good News English lichtte het toe op 16 december.",
+      "scores": {
+        "positive_value": 1,
+        "evidence": 2,
+        "recency": 1,
+        "relevance": 2,
+        "originality": 2
+      },
+      "older_exception_reason": "De originele reportage en gemeentelijke fiche bevestigen de lopende proef. Opnieuw uitgelicht op 16 december via Good News English."
+    },
+    "int:oostenrijk-biodiversiteitsfonds-resultaten": {
+      "source_id": "oostenrijks-klimaatministerie",
+      "organization_id": "oostenrijks-klimaatministerie",
+      "article_url": "https://www.bmluk.gv.at/service/presse/klima-umwelt/2026/erfolge-fuer-den-artenschutz.html",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "checked_on": "2026-12-17",
+      "dates_checked": true,
+      "topic_id": "oostenrijk-biodiversiteitsfonds-resultaten",
+      "evidence": {
+        "primary_url": "https://www.bmluk.gv.at/service/presse/klima-umwelt/2026/erfolge-fuer-den-artenschutz.html",
+        "claim": "Oostenrijk voerde natuurmaatregelen uit op ruim 16.400 hectare",
+        "support": "Ministerie publiceert eerste balans met 252 projecten, 16.408 hectare maatregelen en 591 hectare extra beschermd gebied.",
+        "limitations": "Inventarisatie van maatregelen en oppervlak, geen onafhankelijke populatiemeting.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld van Oostenrijks hoogveen in Unken. Foto: Wald1siedel / Wikimedia Commons (CC BY-SA 3.0 AT, verkleind). https://commons.wikimedia.org/wiki/File:M%C3%A4ander_Hochmoor_im_Heutal%2C_Unken_02.JPG https://creativecommons.org/licenses/by-sa/3.0/at/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met eerdere edities op canonieke bron en concreet nieuwsfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Ministerie publiceert eerste balans met 252 projecten, 16.408 hectare maatregelen en 591 hectare extra beschermd gebied.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "headlines:0": {
+      "source_id": "rijksoverheid",
+      "organization_id": "rijksoverheid",
+      "article_url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/14/digitale-kijkwijzer-helpt-ouders-bij-veilig-gebruik-van-online-media-door-kinderen",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "checked_on": "2026-12-17",
+      "dates_checked": true,
+      "topic_id": "nieuwskop-rijksoverheid",
+      "evidence": {
+        "primary_url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/14/digitale-kijkwijzer-helpt-ouders-bij-veilig-gebruik-van-online-media-door-kinderen",
+        "claim": "Digitale Kijkwijzer voor sociale media aangekondigd",
+        "support": "Het NICAM gaat ouders informatie geven over kansen, risico’s en instellingen van grote platforms.",
+        "limitations": "Het hulpmiddel is aangekondigd.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met recente edities."
+      }
+    },
+    "headlines:1": {
+      "source_id": "autorite-concurrence",
+      "organization_id": "autorite-concurrence",
+      "article_url": "https://www.autoritedelaconcurrence.fr/en/article/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against-independent",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "checked_on": "2026-12-17",
+      "dates_checked": true,
+      "topic_id": "nieuwskop-autorite-concurrence",
+      "evidence": {
+        "primary_url": "https://www.autoritedelaconcurrence.fr/en/article/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against-independent",
+        "claim": "Frankrijk legt Meta een boete van €275 miljoen op",
+        "support": "De mededingingsautoriteit stelt dat Meta zijn dominante positie misbruikte tegenover onafhankelijke advertentiecontroleurs.",
+        "limitations": "De zaak gaat over toegang voor controleurs.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met recente edities."
+      }
+    },
+    "headlines:2": {
+      "source_id": "raad-eu",
+      "organization_id": "raad-eu",
+      "article_url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "checked_on": "2026-12-17",
+      "dates_checked": true,
+      "topic_id": "nieuwskop-raad-eu",
+      "evidence": {
+        "primary_url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/",
+        "claim": "EU-leiders bespreken steun aan Oekraïne en de interne markt",
+        "support": "De Europese Raad kwam op 16 december in Brussel bijeen. Naast steun aan Oekraïne stond de voortgang van de interne markt op de agenda.",
+        "limitations": "Voor de definitieve tekst de besluiten van de top volgen.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met recente edities."
+      }
+    }
+  },
+  "news_sha256": "bc3c1033bbda745b138c7486632950b71167e95ce0d023ef907d208a0c41bd49"
+}
