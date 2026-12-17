@@ -125,6 +125,27 @@ def get(url, headers=None):
         return response.read().decode('utf-8')
 
 
+def get_site_page(url):
+    """Retry a transient site/CDN response, but never hide a persistent failure."""
+    retryable_http = {403, 408, 429, 500, 502, 503, 504}
+    for attempt in range(3):
+        try:
+            return get(url)
+        except urllib.error.HTTPError as error:
+            if error.code not in retryable_http or attempt == 2:
+                raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if attempt == 2:
+                raise
+        time.sleep(2 ** attempt)
+
+
+def error_label(error):
+    if isinstance(error, urllib.error.HTTPError):
+        return f'HTTP {error.code}'
+    return type(error).__name__
+
+
 def check_hosted_form():
     """Read-only external check; access restrictions do not prove a broken form."""
     retryable = {408, 429, 500, 502, 503, 504}
@@ -170,10 +191,10 @@ def run(local=False):
         try:
             file = Path(path.lstrip('/') or '.')
             if path.endswith('/'): file = file / 'index.html'
-            return path, (file.read_text() if local else get(BASE + path)), None
+            return path, (file.read_text() if local else get_site_page(BASE + path)), None
         except Exception as error:
             return path, None, error
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=2) as pool:
         loaded = list(pool.map(read, expected))
     for path, text, error in loaded:
         try:
@@ -183,13 +204,13 @@ def run(local=False):
             for placement, point, ok in form_checks(text, path, expected[path]):
                 add(path + '#' + placement, point, 'PASS' if ok else 'FAIL')
         except Exception as e:
-            add(path, 'pagina laden', 'FAIL', type(e).__name__)
+            add(path, 'pagina laden', 'FAIL', error_label(e))
     try:
-        script = Path('edition-analytics.js').read_text() if local else get(BASE + '/edition-analytics.js')
+        script = Path('edition-analytics.js').read_text() if local else get_site_page(BASE + '/edition-analytics.js')
         for event in EVENTS:
             add('alle formulieren', 'meetcode ' + event, 'PASS' if "track('" + event + "'" in script else 'FAIL', 'Broncontrole; geen bewijs van ontvangst')
     except Exception as e:
-        add('alle formulieren', 'meetcode ophalen', 'FAIL', type(e).__name__)
+        add('alle formulieren', 'meetcode ophalen', 'FAIL', error_label(e))
     if not local:
         status, detail = check_hosted_form()
         add('Kit-formulier', 'GET bereikbaarheid en formulier', status, detail)
