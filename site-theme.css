@@ -313,3 +313,87 @@ body :is(.article-thumb, .article-figure-media, .hero-photo, .side-card img,
          .topic-hero-visual, .topic-directory-art) {
   border-radius: var(--pn-image-radius) !important;
 }
+
+/* Featured stories use photography as the entire card. */
+#today-view .homepage-top :is(.hero-card, .side-card):has(> .article-thumb) {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-content: end;
+  align-items: end;
+  min-height: 220px;
+  padding: 0;
+  border: 0;
+  background: #182e35;
+  color: #fff;
+}
+
+#today-view .homepage-top .hero-card:has(> .article-thumb) {
+  min-height: clamp(360px, 42vw, 560px);
+}
+
+#today-view .homepage-top :is(.hero-card, .side-card) > .article-thumb {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#today-view .homepage-top :is(.hero-card, .side-card) > .article-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#today-view .homepage-top :is(.hero-card, .side-card):has(> .article-thumb)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent 26%, rgba(12, 24, 28, .27) 50%, rgba(12, 24, 28, .91) 100%);
+}
+
+#today-view .homepage-top :is(.hero-card, .side-card):has(> .article-thumb) > :is(.hero-body, .side-body) {
+  position: relative;
+  z-index: 1;
+  padding: clamp(16px, 2.4vw, 30px);
+  color: #fff;
+  pointer-events: none;
+}
+
+#today-view .homepage-top :is(.hero-body, .side-body) a {
+  pointer-events: auto;
+}
+
+#today-view .homepage-top :is(.hero-card, .side-card):has(> .article-thumb)
+  :is(.article-title, .article-title a, .meta, .meta a) {
+  color: #fff;
+}
+
+#today-view .homepage-top :is(.hero-card, .side-card):has(> .article-thumb) .article-title {
+  text-shadow: 0 1px 5px rgba(0, 0, 0, .65);
+}
+
+#today-view .homepage-top .article-thumb:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: -5px;
+  z-index: 2;
+}
+
+@media (max-width: 760px) {
+  #today-view .homepage-top .hero-card:has(> .article-thumb) { min-height: 340px; }
+  #today-view .homepage-top .side-card:has(> .article-thumb) { min-height: 220px; }
+}
+
+#today-view .homepage-top :is(.hero-body, .side-body) > .meta {
+  display: none;
+}
+
+#today-view .homepage-top :is(.hero-card, .side-card):has(> .article-thumb) .article-title {
+  margin-bottom: 0;
+}
+
+/* Match the reader-discovery frame to other editorial sections. */
+body .pn-reader-discoveries {
+  border-radius: var(--pn-frame-radius) !important;
+}
