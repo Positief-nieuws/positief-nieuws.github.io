@@ -89,6 +89,32 @@ class MonitorTests(unittest.TestCase):
         broken = self.html.replace('</form>', '<input name="redirect_url"></form>', 1)
         self.assertIn('geen client-side succes of afwijkende redirect', self.failures(broken))
 
+    def test_site_page_recovers_from_transient_http_errors(self):
+        for status in (403, 429, 503):
+            with self.subTest(status=status):
+                error = m.urllib.error.HTTPError(m.BASE + '/', status, 'temporary', {}, None)
+                with patch.object(m, 'get', side_effect=[error, '<html>ok</html>']) as get, patch.object(m.time, 'sleep') as sleep:
+                    self.assertEqual(m.get_site_page(m.BASE + '/'), '<html>ok</html>')
+                    self.assertEqual(get.call_count, 2)
+                    sleep.assert_called_once_with(1)
+
+    def test_site_page_keeps_persistent_errors_visible(self):
+        for status, expected_calls in ((404, 1), (410, 1), (429, 3), (503, 3)):
+            with self.subTest(status=status):
+                error = m.urllib.error.HTTPError(m.BASE + '/missing/', status, 'error', {}, None)
+                with patch.object(m, 'get', side_effect=error) as get, patch.object(m.time, 'sleep') as sleep:
+                    with self.assertRaises(m.urllib.error.HTTPError) as caught:
+                        m.get_site_page(m.BASE + '/missing/')
+                    self.assertEqual(m.error_label(caught.exception), f'HTTP {status}')
+                    self.assertEqual(get.call_count, expected_calls)
+                    self.assertEqual(sleep.call_count, expected_calls - 1)
+
+    def test_site_page_retries_timeouts_but_does_not_hide_them(self):
+        with patch.object(m, 'get', side_effect=TimeoutError) as get, patch.object(m.time, 'sleep'):
+            with self.assertRaises(TimeoutError):
+                m.get_site_page(m.BASE + '/')
+            self.assertEqual(get.call_count, 3)
+
     def test_network_failure_is_recorded(self):
         with patch.object(m, 'get', side_effect=TimeoutError), patch.object(m.time, 'sleep'), patch.dict(m.os.environ, {}, clear=True):
             rows = m.run()
