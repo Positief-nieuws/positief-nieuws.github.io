@@ -40,6 +40,30 @@ class MonitorTests(unittest.TestCase):
             checks = m.form_checks(article.read_text(), '/artikelen/2026-10-18/test/', {'article_end'})
             self.assertTrue(any(not ok for _, _, ok in checks))
 
+    def test_noindex_internal_redirect_is_not_an_article_signup_point(self):
+        import tempfile
+        stub = (
+            '<!doctype html><html lang="nl">'
+            '<meta name="robots" content="noindex">'
+            '<meta http-equiv="refresh" content="0;url=https://positief-nieuws.nl/">'
+            '<link rel="canonical" href="https://positief-nieuws.nl/">'
+            '</html>'
+        )
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            redirected = root / 'artikelen/2026-12-14/old/index.html'
+            broken = root / 'artikelen/2026-12-14/broken/index.html'
+            redirected.parent.mkdir(parents=True)
+            broken.parent.mkdir(parents=True)
+            redirected.write_text(stub)
+            broken.write_text('<html>Article without its signup form</html>')
+            expected, _ = m.inventory(root)
+            self.assertTrue(m.is_redirect_stub(stub))
+            self.assertNotIn('/artikelen/2026-12-14/old/', expected)
+            self.assertEqual(expected['/artikelen/2026-12-14/broken/'], {'article_end'})
+            self.assertFalse(m.is_redirect_stub(stub.replace('positief-nieuws.nl/', 'example.com/')))
+            self.assertFalse(m.is_redirect_stub(stub.replace('noindex', 'index')))
+
     def test_end_only_flag_cannot_silently_remove_upper_form(self):
         import tempfile
         with tempfile.TemporaryDirectory() as directory:
@@ -132,7 +156,10 @@ class LatestEditionSignupTests(unittest.TestCase):
         from publish_edition import check_newsletter_forms
 
         date = json.loads(Path("nieuws.json").read_text(encoding="utf-8"))["meta"]["edition_date"]
-        articles = sorted((Path("artikelen") / date).rglob("index.html"))
+        articles = [
+            article for article in sorted((Path("artikelen") / date).rglob("index.html"))
+            if not m.is_redirect_stub(article.read_text(encoding="utf-8"))
+        ]
         self.assertEqual(len(articles), 12, "De nieuwste editie moet 12 artikelen bevatten")
         check_newsletter_forms([Path("index.html"), *articles])
 
