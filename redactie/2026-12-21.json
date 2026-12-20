@@ -1,0 +1,603 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-21",
+  "news_sha256": "4e7ec821232c73dc188d4c432bc849256e49cc48585ba11c2da413cb98db3a98",
+  "approved": true,
+  "approved_by": "Tom de Haas",
+  "variation_exception_reason": "",
+  "articles": {
+    "nl:salsa4kids-arena": {
+      "source_id": "bewijs-jeugdjournaal",
+      "organization_id": "bewijs-jeugdjournaal",
+      "article_url": "https://jeugdjournaal.nl/artikel/2644682-kinderen-krijgen-gratis-salsa-les-veel-nieuwe-kinderen-ontmoeten",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-19",
+      "event_date": "2026-12-19",
+      "checked_on": "2026-12-20",
+      "dates_checked": true,
+      "new_development": "Op zaterdag 19 december kregen honderden kinderen dansles en andere workshops in de Johan Cruijff ArenA. Stichting Voor Het Kind en Salsa Madhouse organiseerden de middag ook voor gezinnen voor wie zo’n uitje niet vanzelfsprekend is.",
+      "older_exception_reason": "",
+      "topic_id": "salsa4kids-arena",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://jeugdjournaal.nl/artikel/2644682-kinderen-krijgen-gratis-salsa-les-veel-nieuwe-kinderen-ontmoeten",
+        "claim": "Honderden kinderen krijgen gratis salsa-les in de Johan Cruijff ArenA",
+        "support": "Op zaterdag 19 december kregen honderden kinderen dansles en andere workshops in de Johan Cruijff ArenA. Stichting Voor Het Kind en Salsa Madhouse organiseerden de middag ook voor gezinnen voor wie zo’n uitje niet vanzelfsprekend is.",
+        "limitations": "Geen exact bezoekersaantal of uitsplitsing naar toegang.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Pexels, Kampus Production, foto 8813566. https://www.pexels.com/photo/children-dancing-at-a-park-8813566/ https://www.pexels.com/license/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met archief op bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Op zaterdag 19 december kregen honderden kinderen dansles en andere workshops in de Johan Cruijff ArenA. Stichting Voor Het Kind en Salsa Madhouse organiseerden de middag ook voor gezinnen voor wie zo’n uitje niet vanzelfsprekend is.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 1,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:schonere-lucht-rivm": {
+      "source_id": "rivm",
+      "organization_id": "rivm",
+      "article_url": "https://www.rivm.nl/nieuws/monitor-luchtkwaliteit-2026-lucht-wordt-schoner-maar-strengere-norm-in-2030-maakt-verdere",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-18",
+      "event_date": "2025-12-31",
+      "checked_on": "2026-12-20",
+      "dates_checked": true,
+      "new_development": "Langs Nederlandse wegen bleven stikstofdioxide en fijnstof in 2025 onder de toen geldende normen. De lucht wordt over langere tijd schoner, blijkt uit de nieuwe RIVM-monitor. Bij intensieve veehouderijen waren er wel overschrijdingen.",
+      "older_exception_reason": "",
+      "topic_id": "schonere-lucht-rivm",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.rivm.nl/publicaties/monitoringsrapportage-luchtkwaliteit-2026",
+        "claim": "Nederlandse lucht wordt schoner, ziet het RIVM",
+        "support": "Langs Nederlandse wegen bleven stikstofdioxide en fijnstof in 2025 onder de toen geldende normen. De lucht wordt over langere tijd schoner, blijkt uit de nieuwe RIVM-monitor. Bij intensieve veehouderijen waren er wel overschrijdingen.",
+        "limitations": "Dertien overschrijdingen nabij veehouderijen. Prognose voor 2030 gebruikt nieuwe regels.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Eigen gegenereerde illustratie, visueel gecontroleerd in preview en als illustratie bijgeschreven."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met archief op bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Langs Nederlandse wegen bleven stikstofdioxide en fijnstof in 2025 onder de toen geldende normen. De lucht wordt over langere tijd schoner, blijkt uit de nieuwe RIVM-monitor. Bij intensieve veehouderijen waren er wel overschrijdingen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:daniel-den-hoedbrug-rotterdam": {
+      "source_id": "bewijs-gemeente-rotterdam",
+      "organization_id": "bewijs-gemeente-rotterdam",
+      "article_url": "https://www.rotterdam.nl/daniel-den-hoedbrug-is-open",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-15",
+      "event_date": "2026-12-14",
+      "checked_on": "2026-12-20",
+      "dates_checked": true,
+      "new_development": "Naasten van mensen die in het Erasmus MC worden behandeld, kunnen vanuit het Familiehuis Daniel den Hoed via een nieuwe voetgangersbrug naar het ziekenhuis. De brug over de drukke ’s-Gravendijkwal is open.",
+      "older_exception_reason": "",
+      "topic_id": "daniel-den-hoedbrug-rotterdam",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.rotterdam.nl/daniel-den-hoedbrug-is-open",
+        "claim": "Nieuwe loopbrug brengt naasten dichter bij het Erasmus MC",
+        "support": "Naasten van mensen die in het Erasmus MC worden behandeld, kunnen vanuit het Familiehuis Daniel den Hoed via een nieuwe voetgangersbrug naar het ziekenhuis. De brug over de drukke ’s-Gravendijkwal is open.",
+        "limitations": "Geen gemeten gemiddelde tijdwinst.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Eigen gegenereerde illustratie, visueel gecontroleerd in preview en als illustratie bijgeschreven."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met archief op bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Naasten van mensen die in het Erasmus MC worden behandeld, kunnen vanuit het Familiehuis Daniel den Hoed via een nieuwe voetgangersbrug naar het ziekenhuis. De brug over de drukke ’s-Gravendijkwal is open.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:kersttassen-dronten": {
+      "source_id": "omroep-flevoland",
+      "organization_id": "omroep-flevoland",
+      "article_url": "https://preview.omroepflevoland.nl/nieuws/535660/vrijwilligers-pakken-500-kersttassen-in-voor-eenzame-ouderen%3A-%27dat-ze-weten-dat-ze-niet-alleen-zijn%27",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-17",
+      "event_date": "2026-12-17",
+      "checked_on": "2026-12-20",
+      "dates_checked": true,
+      "new_development": "Vrijwilligers maken vijfhonderd kersttassen klaar voor ouderen in de gemeente Dronten die zich eenzaam voelen. De bezorgers hebben ook tijd ingepland voor een gesprek en kunnen doorvragen of iemand vaker bezoek zou willen.",
+      "older_exception_reason": "",
+      "topic_id": "kersttassen-dronten",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://preview.omroepflevoland.nl/nieuws/535660/vrijwilligers-pakken-500-kersttassen-in-voor-eenzame-ouderen%3A-%27dat-ze-weten-dat-ze-niet-alleen-zijn%27",
+        "claim": "In Dronten gaan 500 kersttassen samen met een praatje aan de deur",
+        "support": "Vrijwilligers maken vijfhonderd kersttassen klaar voor ouderen in de gemeente Dronten die zich eenzaam voelen. De bezorgers hebben ook tijd ingepland voor een gesprek en kunnen doorvragen of iemand vaker bezoek zou willen.",
+        "limitations": "Vervolgbezoeken en effect op eenzaamheid zijn nog onbekend.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Eigen gegenereerde illustratie, visueel gecontroleerd in preview en als illustratie bijgeschreven."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met archief op bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Vrijwilligers maken vijfhonderd kersttassen klaar voor ouderen in de gemeente Dronten die zich eenzaam voelen. De bezorgers hebben ook tijd ingepland voor een gesprek en kunnen doorvragen of iemand vaker bezoek zou willen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 1,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:schildersbuurt-assen-terugkeer": {
+      "source_id": "bewijs-actium",
+      "organization_id": "bewijs-actium",
+      "article_url": "https://www.actiumwonen.nl/nieuws/schildersbuurt-viert-oplevering-woningen-met-onthulling-6-gevelkunstwerken/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-17",
+      "event_date": "2026-12-16",
+      "checked_on": "2026-12-20",
+      "dates_checked": true,
+      "new_development": "De eerste 33 nieuwe sociale huurwoningen in de Schildersbuurt zijn klaar. De eerste bewoners hebben hun sleutels gekregen. Door gefaseerd te bouwen, kunnen bewoners waar mogelijk terug naar hun eigen buurt.",
+      "older_exception_reason": "",
+      "topic_id": "schildersbuurt-assen-terugkeer",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.actiumwonen.nl/nieuws/schildersbuurt-viert-oplevering-woningen-met-onthulling-6-gevelkunstwerken/",
+        "claim": "In Assen keren de eerste bewoners terug naar hun vernieuwde Schildersbuurt",
+        "support": "De eerste 33 nieuwe sociale huurwoningen in de Schildersbuurt zijn klaar. De eerste bewoners hebben hun sleutels gekregen. Door gefaseerd te bouwen, kunnen bewoners waar mogelijk terug naar hun eigen buurt.",
+        "limitations": "Het betreft vervangende woningen. De volledige wijkvernieuwing loopt door.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Eigen gegenereerde illustratie, visueel gecontroleerd in preview en als illustratie bijgeschreven."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met archief op bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De eerste 33 nieuwe sociale huurwoningen in de Schildersbuurt zijn klaar. De eerste bewoners hebben hun sleutels gekregen. Door gefaseerd te bouwen, kunnen bewoners waar mogelijk terug naar hun eigen buurt.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:wooncompagnie-2500-warmtepompen": {
+      "source_id": "bewijs-wooncompagnie",
+      "organization_id": "bewijs-wooncompagnie",
+      "article_url": "https://wooncompagnie.nl/nieuws/2500e-warmtepomp-geplaatst-in-middenbeemster/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-17",
+      "event_date": "2026-12-08",
+      "checked_on": "2026-12-20",
+      "dates_checked": true,
+      "new_development": "In Middenbeemster heeft Wooncompagnie zijn 2.500e warmtepomp laten plaatsen. De huurders kregen een hybride installatie die een deel van het verwarmen van hun woning overneemt van de cv-ketel.",
+      "older_exception_reason": "",
+      "topic_id": "wooncompagnie-2500-warmtepompen",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://wooncompagnie.nl/nieuws/2500e-warmtepomp-geplaatst-in-middenbeemster/",
+        "claim": "Wooncompagnie plaatst zijn 2.500e warmtepomp in een huurwoning",
+        "support": "In Middenbeemster heeft Wooncompagnie zijn 2.500e warmtepomp laten plaatsen. De huurders kregen een hybride installatie die een deel van het verwarmen van hun woning overneemt van de cv-ketel.",
+        "limitations": "Geen gemeten jaarbesparing voor dit huishouden.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Eigen gegenereerde illustratie, visueel gecontroleerd in preview en als illustratie bijgeschreven."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met archief op bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "In Middenbeemster heeft Wooncompagnie zijn 2.500e warmtepomp laten plaatsen. De huurders kregen een hybride installatie die een deel van het verwarmen van hun woning overneemt van de cv-ketel.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 1,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:bhutan-malariavrij-who": {
+      "source_id": "who",
+      "organization_id": "who",
+      "article_url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "checked_on": "2026-12-20",
+      "dates_checked": true,
+      "new_development": "De Wereldgezondheidsorganisatie heeft Bhutan gecertificeerd als malariavrij. Het land registreerde het laatste lokaal opgelopen geval in november 2021. Snelle behandeling en samenwerking met India hielpen de overdracht te stoppen.",
+      "older_exception_reason": "",
+      "topic_id": "bhutan-malariavrij-who",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+        "claim": "Bhutan krijgt officieel de status malariavrij",
+        "support": "De Wereldgezondheidsorganisatie heeft Bhutan gecertificeerd als malariavrij. Het land registreerde het laatste lokaal opgelopen geval in november 2021. Snelle behandeling en samenwerking met India hielpen de overdracht te stoppen.",
+        "limitations": "Geïmporteerde gevallen blijven mogelijk.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Eigen gegenereerde illustratie, visueel gecontroleerd in preview en als illustratie bijgeschreven."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met archief op bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De Wereldgezondheidsorganisatie heeft Bhutan gecertificeerd als malariavrij. Het land registreerde het laatste lokaal opgelopen geval in november 2021. Snelle behandeling en samenwerking met India hielpen de overdracht te stoppen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:curacao-algenstofzuiger-koraal": {
+      "source_id": "wwf-nl",
+      "organization_id": "wwf-nl",
+      "article_url": "https://www.wwf.nl/wat-we-doen/actueel/nieuws/algenstofzuiger-helpt-koraalrif-curacao-herstellen",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-18",
+      "event_date": "2026-12-14",
+      "checked_on": "2026-12-20",
+      "dates_checked": true,
+      "new_development": "Met een onderwaterstofzuiger haalden twee duikers bij een eerste proef op Curaçao in een halfuur ongeveer tien kilo algen weg. Het apparaat is ontwikkeld om koralen meer ruimte te geven om te groeien.",
+      "older_exception_reason": "",
+      "topic_id": "curacao-algenstofzuiger-koraal",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.wwf.nl/wat-we-doen/actueel/nieuws/algenstofzuiger-helpt-koraalrif-curacao-herstellen",
+        "claim": "Duikers halen in een halfuur tien kilo algen weg bij een koraalrif",
+        "support": "Met een onderwaterstofzuiger haalden twee duikers bij een eerste proef op Curaçao in een halfuur ongeveer tien kilo algen weg. Het apparaat is ontwikkeld om koralen meer ruimte te geven om te groeien.",
+        "limitations": "Algenverwijdering is geen meting van langdurig herstel.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Eigen gegenereerde illustratie, visueel gecontroleerd in preview en als illustratie bijgeschreven."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met archief op bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Met een onderwaterstofzuiger haalden twee duikers bij een eerste proef op Curaçao in een halfuur ongeveer tien kilo algen weg. Het apparaat is ontwikkeld om koralen meer ruimte te geven om te groeien.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:madrid-toegankelijke-stadsbussen": {
+      "source_id": "europese-commissie",
+      "organization_id": "europese-commissie",
+      "article_url": "https://ec.europa.eu/newsroom/just/items/971687/en",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "checked_on": "2026-12-20",
+      "dates_checked": true,
+      "new_development": "Alle 2.200 stadsbussen van Madrid zijn toegankelijk, meldt de Europese Commissie. De Spaanse hoofdstad won de Access City Award 2027 voor maatregelen die ook woningen, straten en informatie toegankelijker maken.",
+      "older_exception_reason": "",
+      "topic_id": "madrid-toegankelijke-stadsbussen",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://ec.europa.eu/newsroom/just/items/971687/en",
+        "claim": "Madrid maakt al zijn 2.200 stadsbussen toegankelijk",
+        "support": "Alle 2.200 stadsbussen van Madrid zijn toegankelijk, meldt de Europese Commissie. De Spaanse hoofdstad won de Access City Award 2027 voor maatregelen die ook woningen, straten en informatie toegankelijker maken.",
+        "limitations": "De prijs betekent geen volledige toegankelijkheid van de stad.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Eigen gegenereerde illustratie, visueel gecontroleerd in preview en als illustratie bijgeschreven."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met archief op bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Alle 2.200 stadsbussen van Madrid zijn toegankelijk, meldt de Europese Commissie. De Spaanse hoofdstad won de Access City Award 2027 voor maatregelen die ook woningen, straten en informatie toegankelijker maken.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:vk-hernieuwbare-stroom-kwartaalrecord": {
+      "source_id": "bewijs-desnz",
+      "organization_id": "bewijs-desnz",
+      "article_url": "https://assets.publishing.service.gov.uk/media/6b225beafb80a545f4290ec9/Energy_Trends_December_2026.pdf#page=13",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-17",
+      "event_date": "2026-09-30",
+      "checked_on": "2026-12-20",
+      "dates_checked": true,
+      "new_development": "Het Verenigd Koninkrijk produceerde in het derde kwartaal van 2026 een recordaandeel hernieuwbare elektriciteit. Zonnepanelen en windmolens op land hielpen het aandeel oplopen tot 56,3 procent.",
+      "older_exception_reason": "",
+      "topic_id": "vk-hernieuwbare-stroom-kwartaalrecord",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://assets.publishing.service.gov.uk/media/6b225beafb80a545f4290ec9/Energy_Trends_December_2026.pdf#page=13",
+        "claim": "Hernieuwbaar levert 56,3 procent van Britse stroomproductie in derde kwartaal",
+        "support": "Het Verenigd Koninkrijk produceerde in het derde kwartaal van 2026 een recordaandeel hernieuwbare elektriciteit. Zonnepanelen en windmolens op land hielpen het aandeel oplopen tot 56,3 procent.",
+        "limitations": "Aandeel binnenlandse productie over één kwartaal.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Eigen gegenereerde illustratie, visueel gecontroleerd in preview en als illustratie bijgeschreven."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met archief op bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Het Verenigd Koninkrijk produceerde in het derde kwartaal van 2026 een recordaandeel hernieuwbare elektriciteit. Zonnepanelen en windmolens op land hielpen het aandeel oplopen tot 56,3 procent.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:wildopvang-hongkong-80000": {
+      "source_id": "bewijs-kadoorie-farm-and-botanic-garden",
+      "organization_id": "bewijs-kadoorie-farm-and-botanic-garden",
+      "article_url": "https://www.kfbg.org/en/press-release/article/Kadoorie-Farm-Botanic-Gardens-Wild-Animal-Rescue-Centre-Welcomes-Its-80-000th-Animal-Highlighting-the-Importance-of-Wildlife-Rescue-for-Biodiversity",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-17",
+      "event_date": "2026-12-15",
+      "checked_on": "2026-12-20",
+      "dates_checked": true,
+      "new_development": "De wildopvang van Kadoorie Farm and Botanic Garden ving op 15 december zijn 80.000e dier op sinds 1994. Het was een ringmus die in een lijmval was beland.",
+      "older_exception_reason": "",
+      "topic_id": "wildopvang-hongkong-80000",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.kfbg.org/en/press-release/article/Kadoorie-Farm-Botanic-Gardens-Wild-Animal-Rescue-Centre-Welcomes-Its-80-000th-Animal-Highlighting-the-Importance-of-Wildlife-Rescue-for-Biodiversity",
+        "claim": "Wildopvang in Hongkong helpt zijn 80.000e dier",
+        "support": "De wildopvang van Kadoorie Farm and Botanic Garden ving op 15 december zijn 80.000e dier op sinds 1994. Het was een ringmus die in een lijmval was beland.",
+        "limitations": "Opnames zijn geen uitzettingen.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Eigen gegenereerde illustratie, visueel gecontroleerd in preview en als illustratie bijgeschreven."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met archief op bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De wildopvang van Kadoorie Farm and Botanic Garden ving op 15 december zijn 80.000e dier op sinds 1994. Het was een ringmus die in een lijmval was beland.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:zeldzame-aandoeningen-diverse-patientdata": {
+      "source_id": "bewijs-universitair-ziekenhuis-bonn",
+      "organization_id": "bewijs-universitair-ziekenhuis-bonn",
+      "article_url": "https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-19",
+      "event_date": "2026-12-19",
+      "checked_on": "2026-12-20",
+      "dates_checked": true,
+      "new_development": "Een internationaal team laat zien dat een diagnostisch hulpmiddel voor zeldzame genetische aandoeningen beter kan presteren met patiëntgegevens uit meer bevolkingsgroepen. De onderzoekers testten hoe hoog het systeem mogelijke diagnoses rangschikt.",
+      "older_exception_reason": "",
+      "topic_id": "zeldzame-aandoeningen-diverse-patientdata",
+      "doi": "10.1038/s41588-026-02868-5",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://doi.org/10.1038/s41588-026-02868-5",
+        "claim": "Diversere patiëntgegevens helpen AI zeldzame aandoeningen beter herkennen",
+        "support": "Een internationaal team laat zien dat een diagnostisch hulpmiddel voor zeldzame genetische aandoeningen beter kan presteren met patiëntgegevens uit meer bevolkingsgroepen. De onderzoekers testten hoe hoog het systeem mogelijke diagnoses rangschikt.",
+        "limitations": "Onderzoeksprestatie, geen aangetoonde klinische tijdwinst.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Eigen gegenereerde illustratie, visueel gecontroleerd in preview en als illustratie bijgeschreven."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met archief op bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Een internationaal team laat zien dat een diagnostisch hulpmiddel voor zeldzame genetische aandoeningen beter kan presteren met patiëntgegevens uit meer bevolkingsgroepen. De onderzoekers testten hoe hoog het systeem mogelijke diagnoses rangschikt.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "headlines:0": {
+      "source_id": "bewijs-tweede-kamer",
+      "organization_id": "bewijs-tweede-kamer",
+      "article_url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-17",
+      "event_date": "2026-12-17",
+      "checked_on": "2026-12-20",
+      "dates_checked": true,
+      "new_development": "Het wetsvoorstel vervangt waarden voor stikstofneerslag door uitstootdoelen. De Eerste Kamer moet het voorstel nog behandelen.",
+      "older_exception_reason": "",
+      "topic_id": "stikstofspoedwet-stemming",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen",
+        "claim": "Tweede Kamer stemt in met stikstofspoedwet",
+        "support": "Het wetsvoorstel vervangt waarden voor stikstofneerslag door uitstootdoelen. De Eerste Kamer moet het voorstel nog behandelen.",
+        "limitations": "De Eerste Kamer moet het voorstel nog behandelen.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met archief op bron, onderwerp en ontwikkeling."
+      }
+    },
+    "headlines:1": {
+      "source_id": "bewijs-europese-raad",
+      "organization_id": "bewijs-europese-raad",
+      "article_url": "https://www.consilium.europa.eu/nl/meetings/european-council/2026/12/16/",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "checked_on": "2026-12-20",
+      "dates_checked": true,
+      "new_development": "De Europese Raad riep EU-landen en partners op om Oekraïne dringend verder te helpen, onder meer met luchtverdediging.",
+      "older_exception_reason": "",
+      "topic_id": "eu-raad-oekraine-december",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.consilium.europa.eu/nl/meetings/european-council/2026/12/16/",
+        "claim": "EU-leiders bespreken steun aan Oekraïne",
+        "support": "De Europese Raad riep EU-landen en partners op om Oekraïne dringend verder te helpen, onder meer met luchtverdediging.",
+        "limitations": "De conclusies beschrijven een oproep aan lidstaten en partners.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met archief op bron, onderwerp en ontwikkeling."
+      }
+    },
+    "headlines:2": {
+      "source_id": "bewijs-bank-of-japan",
+      "organization_id": "bewijs-bank-of-japan",
+      "article_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-18",
+      "event_date": "2026-12-18",
+      "checked_on": "2026-12-20",
+      "dates_checked": true,
+      "new_development": "Het besluit gaat op 21 december in. De beleidsraad nam het met zeven stemmen voor en twee tegen.",
+      "older_exception_reason": "",
+      "topic_id": "bank-of-japan-rentebesluit",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+        "claim": "Japanse centrale bank verhoogt rente naar 1,5 procent",
+        "support": "Het besluit gaat op 21 december in. De beleidsraad nam het met zeven stemmen voor en twee tegen.",
+        "limitations": "Het besluit gaat op 21 december in.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met archief op bron, onderwerp en ontwikkeling."
+      }
+    }
+  },
+  "early_release": {
+    "authorized_on": "2026-12-20",
+    "authorized_by": "Tom de Haas",
+    "news_sha256": "4e7ec821232c73dc188d4c432bc849256e49cc48585ba11c2da413cb98db3a98"
+  }
+}

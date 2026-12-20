@@ -25,3 +25,23 @@
 .pn-personal-note{background:#fff0e3;border-color:#ecd5bf}.pn-personal-note img{object-position:center 20%;background:#f5e2cf}
 
 .pn-personal-note.pn-personal-note-text-only{grid-template-columns:minmax(0,1fr)}.pn-personal-note-text-only>div{display:block}.pn-personal-note-text-only h2{margin-bottom:12px}.pn-personal-note-text-only p+p{margin-top:10px}
+
+.pn-edition-reader-tip {
+  margin: 24px 0 32px;
+  padding: clamp(18px, 3vw, 26px);
+  border: 1px solid #d5e5dc;
+  border-inline-start: 4px solid #176e5c;
+  border-radius: 12px;
+  background: #f0f7f2;
+  color: #172c33;
+}
+.pn-edition-reader-tip h3 { margin: 0 0 8px; font-size: clamp(1.25rem, 3vw, 1.6rem); line-height: 1.2; }
+.pn-edition-reader-tip p { margin: 0; max-width: 62ch; line-height: 1.6; }
+.pn-edition-reader-tip .pn-edition-reader-tip-label {
+  margin-bottom: 6px;
+  color: #175c4b;
+  font-size: .78rem;
+  font-weight: 750;
+}
+.pn-edition-reader-tip .pn-edition-reader-tip-link { margin-top: 10px; }
+.pn-edition-reader-tip a { color: #145b4a; font-weight: 650; text-decoration: underline; text-underline-offset: .17em; }

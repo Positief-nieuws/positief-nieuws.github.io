@@ -91,7 +91,19 @@ def check(news, dossier, policy=None, history=None, as_of=None, selection_review
         warnings.append("Eigenaaropdracht29oktober: exact de goedgekeurde previewselectie publiceren. Geselecteerde bronnen en beelden gecontroleerd; volledige kandidaatbeoordeling en bronkanaaldekking niet voltooid. Kit-trigger maakt een concept, verstuurt niet.")
     if owner_exception:
         warnings.append("Eenmalig eigenaarakkoord 25 oktober 2026: volledige kandidatentriage en brondekking zijn NIET afgerond; exacte goedgekeurde selectie wordt vervroegd uitgegeven. Drie gemotiveerde oudere bronnen zijn toegestaan. Nieuwsbrief uitsluitend als concept.")
-    if edition_day and edition_day>today and not (owner_exception and today.isoformat()=="2026-10-25"):
+    december_early_release = (
+        today.isoformat() == "2026-12-20" and edition == "2026-12-21"
+        and dossier.get("approved") is True and dossier.get("approved_by") == "Tom de Haas"
+        and news_digest(news) == "4e7ec821232c73dc188d4c432bc849256e49cc48585ba11c2da413cb98db3a98"
+        and dossier.get("news_sha256") == news_digest(news)
+        and dossier.get("early_release") == {
+            "authorized_on": "2026-12-20", "authorized_by": "Tom de Haas",
+            "news_sha256": news_digest(news),
+        }
+    )
+    if edition_day and edition_day > today and not (
+        december_early_release or (owner_exception and today.isoformat() == "2026-10-25")
+    ):
         errors.append('Editiedatum ligt in de toekomst; nog niet publicatieklaar.')
     if dossier.get('edition_date')!=edition:errors.append('Dossier hoort niet bij deze editie.')
     required_from=policy.get('selection_review_required_from')

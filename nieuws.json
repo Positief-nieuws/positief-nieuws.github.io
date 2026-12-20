@@ -1,309 +1,350 @@
 {
   "meta": {
-    "edition_date": "2026-12-17",
-    "email_intro": "In 1987 hadden vier op de tien vrouwen in Nederland betaald werk. Nu zijn het er bijna zeven op de tien. Deze editie begint met die verandering en neemt je daarna mee naar een groep 8 in Veenendaal, waar kinderen extra oefenen, en naar de Pantanal, waar twee nieuwe reservaten leefgebieden van jaguars verbinden."
+    "edition_date": "2026-12-21",
+    "email_intro": "In de Johan Cruijff ArenA leerden honderden kinderen salsa dansen. Vanuit het stadion gaan we naar Assen, waar de eerste bewoners terugkeren naar hun vernieuwde buurt, en naar Bhutan, waar na tientallen jaren werk de lokale verspreiding van malaria is gestopt.",
+    "edition_reader_tip": {
+      "attribution": "Lezerstip van David Gierveld",
+      "title": "Niemand alleen met kerst",
+      "text": "Ken je iemand die rond kerst graag wat gezelschap heeft? Nodig diegene uit voor koffie of een wandeling. Met de kerstactie van Mercykin kun je ook gratis een digitale uitnodiging sturen.",
+      "url": "https://centraalplus.nl/2026/12/17/niemand-alleen-met-kerst-mercykin-komt-in-actie/",
+      "link_label": "Luister naar David over de kerstactie bij Centraal+"
+    }
   },
   "nl": [
     {
-      "title": "Vrouwen werken veel vaker dan in 1987. Het verschil met mannen is kleiner dan ooit gemeten",
-      "teaser": "Steeds meer vrouwen in Nederland hebben betaald werk. Dat geeft meer vrouwen de mogelijkheid om een eigen inkomen te verdienen. Volgens het CBS daalde het verschil in arbeidsdeelname met mannen van 29,6 procentpunt in 1987 naar 7,9 in 2025.",
-      "source": "CBS",
-      "url": "https://www.cbs.nl/nl-nl/nieuws/2026/50/kleinste-verschil-in-arbeidsdeelname-tussen-mannen-en-vrouwen-ooit",
-      "article_slug": "arbeidsdeelname-vrouwen-mannen-cbs",
+      "title": "Honderden kinderen krijgen gratis salsa-les in de Johan Cruijff ArenA",
+      "teaser": "Op zaterdag 19 december kregen honderden kinderen dansles en andere workshops in de Johan Cruijff ArenA. Stichting Voor Het Kind en Salsa Madhouse organiseerden de middag ook voor gezinnen voor wie zo’n uitje niet vanzelfsprekend is.",
+      "source": "Jeugdjournaal",
+      "source_id": "bewijs-jeugdjournaal",
+      "primary_url": "https://jeugdjournaal.nl/artikel/2644682-kinderen-krijgen-gratis-salsa-les-veel-nieuwe-kinderen-ontmoeten",
+      "url": "https://jeugdjournaal.nl/artikel/2644682-kinderen-krijgen-gratis-salsa-les-veel-nieuwe-kinderen-ontmoeten",
+      "article_slug": "salsa4kids-arena",
+      "category": "Mens",
+      "article_body": [
+        "Op een plek die veel kinderen kennen van het voetbal, draaide het zaterdag om zelf meedoen. Het Jeugdjournaal filmde hoe kinderen salsa leerden en andere activiteiten uitprobeerden. Het programma bood ook sport, creatieve workshops en muziek. De keuze lag bij de kinderen. Wie niet op de dansvloer wilde staan, kon dus iets anders uitproberen.",
+        {
+          "h2": "Een uitje dat bereikbaar wordt"
+        },
+        "De organisatoren wilden ook kinderen bereiken die anders tijdens de kerstvakantie vooral thuis zouden zitten. Stichting Voor Het Kind koppelde het familiefeest aan een concreet idee. Bedrijven konden hun eigen medewerkers met gezinnen uitnodigen en tegelijkertijd bijdragen aan deelname van een ander gezin. Op die manier kon een middag die voor de ene familie binnen bereik lag ook toegankelijk worden voor een gezin met minder mogelijkheden.",
+        {
+          "h2": "Wat de middag opleverde"
+        },
+        "Het Jeugdjournaal sprak kinderen op locatie en meldde dat honderden kinderen workshops volgden. De gratis salsa-les was een van de activiteiten. De reportage geeft geen uitsplitsing naar toegang via sponsors of via de reguliere kaartverkoop. Wel laat ze zien dat kinderen op één middag nieuwe activiteiten konden proberen en andere kinderen ontmoetten."
+      ],
+      "image_query": "pexels:8813566",
+      "image_alt": "Zes lachende kinderen dansen samen in een park",
+      "published": "2026-12-19",
+      "event_date": "2026-12-19",
+      "reader_tip": true
+    },
+    {
+      "title": "Nederlandse lucht wordt schoner, ziet het RIVM",
+      "teaser": "Langs Nederlandse wegen bleven stikstofdioxide en fijnstof in 2025 onder de toen geldende normen. De lucht wordt over langere tijd schoner, blijkt uit de nieuwe RIVM-monitor. Bij intensieve veehouderijen waren er wel overschrijdingen.",
+      "source": "RIVM",
+      "source_id": "rivm",
+      "primary_url": "https://www.rivm.nl/publicaties/monitoringsrapportage-luchtkwaliteit-2026",
+      "url": "https://www.rivm.nl/nieuws/monitor-luchtkwaliteit-2026-lucht-wordt-schoner-maar-strengere-norm-in-2030-maakt-verdere",
+      "article_slug": "schonere-lucht-rivm",
+      "category": "Gezondheid",
+      "article_body": [
+        "Ieder jaar berekent het RIVM hoeveel stikstofdioxide en fijnstof er langs wegen in de lucht zit. Voor fijnstof kijkt het instituut ook naar locaties bij veehouderijen. Het gebruikt gegevens van overheden en vergelijkt de uitkomsten met de wettelijke grenswaarden. Zo is te volgen waar de luchtkwaliteit verbetert en op welke plekken nog maatregelen nodig zijn.",
+        {
+          "h2": "Dertien plekken bij veehouderijen"
+        },
+        "In 2025 berekende het RIVM op dertien locaties bij intensieve veehouderijen een fijnstofconcentratie boven de norm. Die liggen in zes gemeenten in de Gelderse Vallei, Noord-Brabant en Limburg. Het waren er meer dan in 2024. Het instituut noemt het drogere weer als belangrijke verklaring. Bij minder regen blijft fijnstof langer in de lucht.",
+        {
+          "h2": "Waarom 2030 een nieuwe meetlat brengt"
+        },
+        "Vanaf 2030 gelden strengere Europese grenswaarden. Op basis van voorlopige berekeningen verwacht het RIVM dat ongeveer zeshonderd locaties tegen de nieuwe norm voor stikstofdioxide aanlopen of erboven uitkomen. Voor fijnstof gaat het om minder locaties. Die verwachting gaat over een andere meetlat dan de cijfers over 2025. De verbetering over langere tijd is gunstig voor de volksgezondheid. Met scherpere normen blijft zichtbaar waar schonere lucht nog het hardst nodig is."
+      ],
+      "image_query": "redactioneel:schonere-lucht-rivm",
+      "image_alt": "Illustratie: Een bomenrijke stadsstraat met fietspad",
+      "published": "2026-12-18",
+      "event_date": "2025-12-31"
+    },
+    {
+      "title": "Nieuwe loopbrug brengt naasten dichter bij het Erasmus MC",
+      "teaser": "Naasten van mensen die in het Erasmus MC worden behandeld, kunnen vanuit het Familiehuis Daniel den Hoed via een nieuwe voetgangersbrug naar het ziekenhuis. De brug over de drukke ’s-Gravendijkwal is open.",
+      "source": "Gemeente Rotterdam",
+      "source_id": "bewijs-gemeente-rotterdam",
+      "primary_url": "https://www.rotterdam.nl/daniel-den-hoedbrug-is-open",
+      "url": "https://www.rotterdam.nl/daniel-den-hoedbrug-is-open",
+      "article_slug": "daniel-den-hoedbrug-rotterdam",
+      "category": "Gezondheid",
+      "article_body": [
+        "De brug is ongeveer honderd meter lang. Aan de ene kant ligt Little C, waar het familiehuis is gevestigd. Aan de andere kant ligt het Erasmus MC. Familieleden van mensen met kanker verblijven soms in het huis om tijdens een behandeling dicht bij het ziekenhuis te zijn. Ook sommige patiënten maken er gebruik van. De brug geeft hun een directe verbinding over de drukke verkeersroute.",
+        {
+          "h2": "Een kortere route op intensieve dagen"
+        },
+        "Voor mensen die een tijd in de buurt van het ziekenhuis wonen, is zo’n verbinding onderdeel van hun dagelijkse routine. Even terug naar het familiehuis kan nodig zijn om te rusten of spullen op te halen. Met de nieuwe route kan dat sneller en veiliger, aldus de gemeente. De brug is openbaar, waardoor ook andere voetgangers de verbinding kunnen gebruiken.",
+        {
+          "h2": "Marathonlopers betaalden mee"
+        },
+        "KWF Kankerbestrijding droeg bij aan de bouw met geld dat in 2023 tijdens de marathon van Rotterdam werd opgehaald. Op maandag 14 december openden burgemeester Carola Schouten en Susanne den Hoed van Stichting Daniel den Hoed de brug officieel. Daarmee kreeg de inzameling een zichtbaar resultaat dat ook buiten de marathondag van nut is."
+      ],
+      "image_query": "redactioneel:daniel-den-hoedbrug-rotterdam",
+      "image_alt": "Illustratie: Een glazen voetgangersbrug tussen twee gebouwen",
+      "published": "2026-12-15",
+      "event_date": "2026-12-14"
+    },
+    {
+      "title": "In Dronten gaan 500 kersttassen samen met een praatje aan de deur",
+      "teaser": "Vrijwilligers maken vijfhonderd kersttassen klaar voor ouderen in de gemeente Dronten die zich eenzaam voelen. De bezorgers hebben ook tijd ingepland voor een gesprek en kunnen doorvragen of iemand vaker bezoek zou willen.",
+      "source": "Omroep Flevoland",
+      "source_id": "omroep-flevoland",
+      "primary_url": "https://preview.omroepflevoland.nl/nieuws/535660/vrijwilligers-pakken-500-kersttassen-in-voor-eenzame-ouderen%3A-%27dat-ze-weten-dat-ze-niet-alleen-zijn%27",
+      "url": "https://preview.omroepflevoland.nl/nieuws/535660/vrijwilligers-pakken-500-kersttassen-in-voor-eenzame-ouderen%3A-%27dat-ze-weten-dat-ze-niet-alleen-zijn%27",
+      "article_slug": "kersttassen-dronten",
+      "category": "Mens",
+      "article_body": [
+        "In de Dorpswerf in Biddinghuizen vullen vrijwilligers tassen met onder meer thee, chocolade, jam en een wenskaart. Stichting Sociaal Domein Biddinghuizen organiseert de actie. Meer dan vijftig vrijwilligers helpen dit jaar met inpakken en bezorgen, meldt Omroep Flevoland. De tassen worden verdeeld vanuit Biddinghuizen, Dronten en Swifterbant, zodat vrijwilligers ze van daaruit persoonlijk kunnen langsbrengen.",
+        {
+          "h2": "Van kersttas naar kennismaking"
+        },
+        "De stichting wil het bezoek gebruiken om te vragen waar iemand behoefte aan heeft. Een bewoner kan bijvoorbeeld graag naar een ontmoetingsplek in de buurt willen, maar het lastig vinden om daar alleen voor het eerst binnen te lopen. Een vrijwilliger kan in zo’n geval mogelijk meegaan. Daarnaast kunnen bezorgers vragen of iemand vaker bezoek op prijs stelt. Het initiatief gebruikt een concreet moment aan de voordeur om dat gesprek op een laagdrempelige manier te beginnen.",
+        {
+          "h2": "Ook na de feestdagen"
+        },
+        "Onder meer thuiszorgorganisaties, bezoekers van inloophuizen en mensen uit de eigen omgeving konden ouderen aanmelden. De stichting ziet tegelijk dat ze met vijfhonderd tassen lang niet iedereen bereikt. Hoeveel contacten na kerst een vervolg krijgen, is nog onbekend. De inpakactie en het bezorgplan zijn wel concreet, met ruimte om per huishouden te horen wat iemand zelf wil."
+      ],
+      "image_query": "redactioneel:kersttassen-dronten",
+      "image_alt": "Illustratie: Handen pakken een kersttas in met een pot jam",
+      "published": "2026-12-17",
+      "event_date": "2026-12-17"
+    },
+    {
+      "title": "In Assen keren de eerste bewoners terug naar hun vernieuwde Schildersbuurt",
+      "teaser": "De eerste 33 nieuwe sociale huurwoningen in de Schildersbuurt zijn klaar. De eerste bewoners hebben hun sleutels gekregen. Door gefaseerd te bouwen, kunnen bewoners waar mogelijk terug naar hun eigen buurt.",
+      "source": "Actium",
+      "source_id": "bewijs-actium",
+      "primary_url": "https://www.actiumwonen.nl/nieuws/schildersbuurt-viert-oplevering-woningen-met-onthulling-6-gevelkunstwerken/",
+      "url": "https://www.actiumwonen.nl/nieuws/schildersbuurt-viert-oplevering-woningen-met-onthulling-6-gevelkunstwerken/",
+      "article_slug": "schildersbuurt-assen-terugkeer",
       "category": "Economie",
       "article_body": [
-        "De opvallendste beweging zit bij vrouwen. In 1987 had 40,3 procent van de vrouwen van 15 tot 75 jaar betaald werk. In 2025 was dat 69,3 procent. Bij mannen steeg het aandeel in dezelfde periode van 69,9 naar 77,2 procent. De afstand tussen beide groepen ging daarmee van 29,6 naar 7,9 procentpunt. Het CBS maakte die vergelijking mogelijk met een nieuwe tijdreeks die teruggaat tot 1987.",
+        "De eerste woningen staan aan de Rembrandtlaan en de Lonerstraat. Ze vervangen oudere huurwoningen die volgens woningcorporatie Actium niet meer voldeden aan de eisen van deze tijd. Sommige bewoners woonden tijdens de vernieuwing tijdelijk ergens anders. Voor hen kan de oplevering betekenen dat ze weer op loopafstand wonen van de plekken en mensen die ze al kennen.",
         {
-          "h2": "Wat een eigen inkomen mogelijk maakt"
+          "h2": "Vernieuwen zonder iedereen tegelijk te laten verhuizen"
         },
-        "Wie zelf verdient, kan makkelijker eigen keuzes maken. Denk aan sparen, een opleiding betalen of op eigen benen blijven staan als de thuissituatie verandert. Dat meer vrouwen betaald werk hebben, maakt die ruimte voor meer mensen bereikbaar. Ook kunnen meer vrouwen werkervaring opdoen en doorgroeien.",
-        "Een baan alleen garandeert geen inkomen waarvan je kunt leven. Het CBS kijkt in de Emancipatiemonitor daarom ook naar economische zelfstandigheid: of iemand uit werk minstens het bijstandsniveau verdient. Die maatstaf laat zien waar nog winst te behalen valt.",
+        "Actium pakt de buurt in fasen aan. Daardoor is het waar mogelijk ook haalbaar om vanuit een oude woning direct naar een nieuwe woning in de buurt te verhuizen. Bewoners dachten mee over het plan, onder meer in een klankbordgroep. In het totale programma zitten naast eengezinswoningen ook woningen met een slaapkamer en badkamer op de begane grond.",
         {
-          "h2": "Bijna even vaak werkloos"
+          "h2": "De oude wijk blijft herkenbaar"
         },
-        "Ook de werkloosheid veranderde. Aan het begin van de reeks waren vrouwen met 12 procent twee keer zo vaak werkloos als mannen. In 2025 waren de percentages vrijwel gelijk. Bij werkloosheid kijkt het CBS naar de beroepsbevolking. Bij de vergelijking van arbeidsdeelname telt juist de hele bevolking in de onderzochte leeftijdsgroep mee. Dat verschil in noemer helpt verklaren waarom de ene kloof bijna is verdwenen en de andere nog zichtbaar is.",
-        {
-          "h2": "Meer mensen werken in deeltijd"
-        },
-        "Ook de werkweek veranderde. In 1987 werkte 69 procent van alle werkenden voltijd, in 2025 was dat 52 procent. Het aantal mensen met een voltijdbaan nam wel toe. Het aantal deeltijdwerkenden groeide sterker. Het CBS rekent vanaf 35 uur per week met een voltijdbaan.",
-        "De verandering over bijna vier decennia is dat meer vrouwen deelnemen aan de arbeidsmarkt. De historische cijfers meten wie betaald werk heeft. De Emancipatiemonitor laat daarnaast zien wat dat werk financieel oplevert."
+        "Bij de viering op 16 december werden zes gevelkunstwerken onthuld. Ze verwijzen naar de geschiedenis van de Schildersbuurt als arbeiderswijk. Het bouwprogramma omvat uiteindelijk 105 vervangende huurwoningen, waarvan de eerste 33 nu klaar zijn. Het werk aan de straten en openbare ruimte gaat verder. Actium verwacht dat de vernieuwing eind 2028 is afgerond."
       ],
-      "image_query": "id:4904878",
-      "image_alt": "Een glimlachende vrouw werkt op een laptop in een kantoor",
-      "article_photos": [
-        {
-          "after_block": 1,
-          "src": "/images/artikelen/2026-12-17/arbeidsdeelname-vrouwen-mannen-cbs.jpg",
-          "alt": "Grafiek: arbeidsdeelname mannen en vrouwen in 1987 en 2025",
-          "caption": "Grafiek: Positief Nieuws. Bron: CBS."
-        }
-      ]
+      "image_query": "redactioneel:schildersbuurt-assen-terugkeer",
+      "image_alt": "Illustratie: Een straat met moderne bakstenen rijwoningen",
+      "published": "2026-12-17",
+      "event_date": "2026-12-16"
     },
     {
-      "title": "Een groep 8 in Veenendaal begint met extra oefenhulp voor taal en rekenen",
-      "teaser": "Een groep 8 met 28 leerlingen van WereldKidz Mozaïek is volgens initiatiefnemer Roger Louwers begonnen met extra oefening in taal en rekenen. Ouders krijgen uitleg in acht taalvarianten.",
-      "source": "Toetskompas",
-      "url": "https://toetskompas.nl/kompas-voor-kansen",
-      "article_slug": "kompas-voor-kansen-veenendaal",
-      "category": "Mens",
-      "article_body": [
-        "Bij WereldKidz Mozaïek in Veenendaal gebruikt een groep 8 van 28 leerlingen het oefenprogramma Kompas voor Kansen. Dat meldt initiatiefnemer Roger Louwers, mbo-docent en medeoprichter van Toetskompas. Leerlingen kunnen op school oefenen en thuis verdergaan. Het programma richt zich op extra oefening in taal en rekenen.",
-        {
-          "h2": "Een cirkeldiagram over huisdieren"
-        },
-        "Hoe ziet dat oefenen eruit? Op een rekenpagina krijgen leerlingen een cirkeldiagram te zien over huisdieren in een klas. Ze lezen de aantallen af en rekenen uit welk percentage van de klas een hond of kat heeft. Een andere opgave vraagt om de prijs van een jas na korting te berekenen. Het zijn voorbeelden uit het materiaal dat Louwers de redactie stuurde. Een deel van het materiaal is ook als oefenboekje beschikbaar.",
-        {
-          "h2": "Ouders kunnen thuis aansluiten"
-        },
-        "Een ouder kan volgens Louwers via een persoonlijke code aansluiten. De uitleg voor ouders is beschikbaar in acht taalvarianten, onder meer in eenvoudig Nederlands, Arabisch, Turks, Pools en Oekraïens. De opgaven blijven Nederlandstalig. Zo kan een ouder die thuis een andere taal spreekt toch lezen hoe het oefenen werkt en het kind helpen beginnen.",
-        "Louwers hoopt dit schooljaar honderd basisscholen te bereiken. Voorlopig is de klas in Veenendaal het concrete vertrekpunt. De redactie heeft nog geen eigen reactie van de deelnemende leerkracht of cijfers over leerresultaten. De eerste stap is dat de klas daadwerkelijk met het materiaal is begonnen."
-      ],
-      "reader_tip": true,
-      "image_query": "redactioneel:kompas-voor-kansen-veenendaal",
-      "image_alt": "Roger Louwers, mbo-docent en medeoprichter van Toetskompas"
-    },
-    {
-      "title": "In Zuid-Limburg is 150 meter beekbodem opgehoogd om natte natuur te behouden",
-      "teaser": "In Noorbeek is de bodem van de Noor over 150 meter met 90 centimeter verhoogd. Zo wil Natuurmonumenten verdere inslijting en verdroging van de omliggende hooilanden en bossen tegengaan.",
-      "source": "Natuurmonumenten",
-      "url": "https://www.natuurmonumenten.nl/natuurgebieden/noordal/nieuws/beekbodem-noor-verstevigd",
-      "article_slug": "beek-noor-noorbeek-verondieping",
-      "category": "Natuur & klimaat",
-      "article_body": [
-        "De Noor is een beek in de Noorbeemden bij het Zuid-Limburgse Noorbeek. Natuurmonumenten noemt de beek een belangrijke levensader van het gebied. De bedding sleet steeds dieper uit. Daarom is over 150 meter ongeveer 90 centimeter hoogte aan de beekbodem toegevoegd. De werkzaamheden duurden enkele weken en waren volgens Natuurmonumenten op 16 december afgerond.",
-        {
-          "h2": "Waarom de bodem omhoog moest"
-        },
-        "Een beek die steeds dieper in het landschap snijdt, kan de omliggende grond sterker ontwateren. Dat is hier ongewenst. De Noorbeemden bestaan onder meer uit natte hooilanden en natte bossen. Juist de vochtige omstandigheden maken die plekken geschikt voor soorten die op drogere grond minder ruimte vinden. Natuurmonumenten wil met de ingreep voorkomen dat de beek verder inslijt en op den duur ondergronds verdwijnt.",
-        {
-          "h2": "Wat er nu ligt"
-        },
-        "De verandering is lokaal en concreet. Het gaat om een deel van de bedding, op de plek waar verder uitslijten een probleem dreigde te worden. De Europese Unie droeg volgens de natuurorganisatie bij aan de maatregelen. Het uitgevoerde werk geeft de beheerder een middel om het water in dit deel van de Noorbeemden beter vast te houden.",
-        "Hoe de omliggende natuur reageert, moet blijken. De bron meldt de aanpassing van de beekbodem en het doel ervan, maar geeft nog geen metingen van de waterstand na de aanleg of van het herstel van afzonderlijke plantensoorten. De winst van dit moment is dat de fysieke ingreep klaar is."
-      ],
-      "image_query": "redactioneel:beek-noor-noorbeek-verondieping",
-      "image_alt": "Archiefbeeld van het landschap bij Noorbeek"
-    },
-    {
-      "title": "Nederland telt ongeveer 480 initiatieven voor energiehubs",
-      "teaser": "RVO telde er ongeveer 480 in maart 2026, tegenover 396 in september 2025. Ondernemers en andere lokale partijen werken in energiehubs samen aan slimmer gebruik van het stroomnet.",
-      "source": "RVO",
-      "url": "https://www.rvo.nl/nieuws/aantal-initiatieven-energiehubs-groeit",
-      "article_slug": "energiehubs-nederland-rvo",
+      "title": "Wooncompagnie plaatst zijn 2.500e warmtepomp in een huurwoning",
+      "teaser": "In Middenbeemster heeft Wooncompagnie zijn 2.500e warmtepomp laten plaatsen. De huurders kregen een hybride installatie die een deel van het verwarmen van hun woning overneemt van de cv-ketel.",
+      "source": "Wooncompagnie",
+      "source_id": "bewijs-wooncompagnie",
+      "primary_url": "https://wooncompagnie.nl/nieuws/2500e-warmtepomp-geplaatst-in-middenbeemster/",
+      "url": "https://wooncompagnie.nl/nieuws/2500e-warmtepomp-geplaatst-in-middenbeemster/",
+      "article_slug": "wooncompagnie-2500-warmtepompen",
       "category": "Energie & innovatie",
       "article_body": [
-        "Wie op een bedrijventerrein wil uitbreiden, kan lang moeten wachten op extra capaciteit op het elektriciteitsnet. Een energiehub biedt bedrijven een andere manier om hun vraag te organiseren. Ze kunnen bijvoorbeeld afspraken maken over wanneer ze stroom gebruiken of lokaal opgewekte stroom beter op elkaars verbruik afstemmen. Zo kunnen pieken op een aansluiting lager uitvallen.",
+        "De plaatsing in Middenbeemster laat zien wat er bij zo’n overstap komt kijken. Monteurs installeerden de warmtepomp, vervingen knoppen op de radiatoren en plaatsten een extra radiator. De bewoners vertelden aan de corporatie dat het werk ongeveer een dag duurde. De mijlpaal van 2.500 gaat over de installaties van Wooncompagnie en werd op 8 december in de woning gevierd.",
         {
-          "h2": "Meer organisaties zoeken elkaar op"
+          "h2": "Wat hybride betekent"
         },
-        "De Rijksdienst voor Ondernemend Nederland telde 396 initiatieven in september 2025 en ongeveer 480 in maart 2026. Dat is ongeveer 21 procent groei in een half jaar. De cijfers, die RVO in december publiceerde, laten zien dat steeds meer partijen samen naar een oplossing zoeken. Het gaat om initiatieven in verschillende stadia. Bijna de helft bevond zich nog in de verkenningsfase.",
+        "Een hybride warmtepomp haalt warmte uit de buitenlucht en gebruikt elektriciteit om die warmte bruikbaar te maken voor de woning. De cv-ketel blijft onderdeel van de installatie en kan bijspringen wanneer meer warmte nodig is. Daardoor kan het gasverbruik voor verwarming dalen. Hoeveel een huishouden bespaart, hangt onder meer af van de woning, het weer, de instellingen en de verhouding tussen de gas- en stroomprijs.",
         {
-          "h2": "Van een gesprek naar afspraken over stroom"
+          "h2": "Ook huurders kunnen meedoen"
         },
-        "Een hub begint vaak met inzicht in het verbruik. Een ondernemer met vooral overdag veel vraag kan op een andere manier samenwerken met buren dan een bedrijf dat juist 's avonds draait. Vervolgens komen er vragen bij over de onderlinge afspraken, beschikbare aansluitingen en wat de netbeheerder kan faciliteren. Die stap kost tijd en de uitkomst verschilt per locatie.",
-        "Het landelijke cijfer meet hoeveel plannen en samenwerkingen in beeld zijn. Het zegt nog niet hoeveel bedrijven daardoor al kunnen uitbreiden of hoeveel ruimte is vrijgemaakt op het net. De groei laat wel zien dat steeds meer bedrijven netcongestie als een gezamenlijke opgave benaderen."
+        "Een huurder kan de verwarmingsinstallatie meestal niet zelfstandig vervangen. De verhuurder bepaalt wanneer de maatregel aan de beurt is en organiseert het werk. Daardoor is een aanpak op het niveau van een woningcorporatie relevant voor bewoners die zo’n investering zelf niet kunnen doen. De 2.500 installaties geven de uitgevoerde schaal aan. Voor de woning in Middenbeemster zijn nog geen gemeten jaarcijfers bekend."
       ],
-      "image_query": "redactioneel:energiehubs-nederland-rvo",
-      "image_alt": "Illustratief beeld: zonnedak op een bedrijventerrein bij Venlo"
-    },
-    {
-      "title": "Vrijwilligers tellen 27 soorten bestuivers in Meierijstad",
-      "teaser": "Inwoners telden op vier locaties mee met onderzoekers. Ze registreerden 27 soorten bestuivers en 859 bezette nestgangen in bijenhotels.",
-      "source": "Gemeente Meierijstad",
-      "url": "https://www.meierijstad.nl/Nieuws/2026/December_2026/Meierijstad_scoort_goed_bij_eerste_meting_van_biodiversiteit",
-      "article_slug": "bestuivers-meierijstad-bijenhotels",
-      "category": "Wetenschap",
-      "article_body": [
-        "In Meierijstad zijn inwoners dit jaar samen met onderzoekers van BeeGrateful gaan tellen. Op vier locaties keken ze welke bestuivers aanwezig waren, welke planten bloeiden en hoeveel nestgangen in bijenhotels bezet waren. Ongeveer dertig inwoners deden mee. In totaal noteerden ze 27 soorten bestuivers, waaronder de zesvlekkige groefbij.",
-        {
-          "h2": "Wat vertellen de nestgangen?"
-        },
-        "De tellers vonden 859 bezette nestgangen. In zo'n gang kan een nest zich ontwikkelen. Het is een aanwijzing dat de voorzieningen gebruikt worden. De telling gaat over gangen en geeft daarom geen exact aantal volwassen bijen. De onderzoekers keken bovendien naar meer dan de hotels. Het aanbod aan bloeiende planten en de soorten die ze op een locatie aantroffen, geven andere informatie over die plek.",
-        {
-          "h2": "De eerste ronde geeft een vertrekpunt"
-        },
-        "De locaties in Meierijstad kwamen op twee van de drie gemeten onderdelen boven het gemiddelde uit van de Nederlandse locaties die BeeGrateful volgt. Het gaat om een vergelijking binnen dat meetprogramma. Ze vertelt nog niet hoe het in de hele gemeente met bestuivers gaat of waardoor de scores verschillen.",
-        "De gemeente wil in april volgend jaar opnieuw met vrijwilligers op pad. Daarmee kan ze de locaties door de tijd heen volgen. Dat is precies wat de eerste meting bruikbaar maakt. Bij keuzes over bijvoorbeeld maaien of beplanting kunnen de tellers later terug naar dezelfde plek en zien wat er is veranderd."
-      ],
-      "image_query": "redactioneel:bestuivers-meierijstad-bijenhotels",
-      "image_alt": "Archiefbeeld van de zesvlekkige groefbij"
-    },
-    {
-      "title": "Kerstboomzagers helpen de Brunssummerheide open te houden",
-      "teaser": "Bezoekers zagen op aangewezen plekken jonge dennen en nemen hun kerstboom mee. Zo helpt een kersttraditie mee om dichtgroeien van de heide tegen te gaan.",
-      "source": "Natuurmonumenten",
-      "url": "https://www.natuurmonumenten.nl/natuurgebieden/brunssummerheide/nieuws/kerstbomen-zagen-om-heide-te-helpen",
-      "article_slug": "kerstbomen-brunssummerheide",
-      "category": "Mens",
-      "article_body": [
-        "Op de Brunssummerheide gaan bezoekers in december met een zaag op zoek naar een jonge den. Natuurmonumenten wijst de plekken aan waar dat mag. Wie een boom heeft uitgezocht en omgezaagd, mag die mee naar huis nemen. De natuurorganisatie organiseert deze activiteit al enkele jaren en liet op 16 december zien hoe die dit jaar verliep.",
-        {
-          "h2": "Waarom dennen op de heide worden weggehaald"
-        },
-        "Dennen zaaien zichzelf uit op open terrein. Als jonge bomen blijven staan, nemen ze op den duur steeds meer licht en ruimte in. Op delen van de Brunssummerheide wil de beheerder het open landschap juist behouden. Daarom haalt Natuurmonumenten daar jonge dennen weg. Dat geeft de heide ruimte en helpt voorkomen dat het gebied geleidelijk dichtgroeit.",
-        "De actie is een praktische manier om bezoekers bij dat beheer te betrekken. Ze zien direct wat er in een gebied gebeurt als jonge bomen blijven staan. En een boom die voor natuurbeheer toch moet worden weggehaald, krijgt bij iemand thuis nog een bestemming.",
-        {
-          "h2": "Een afgebakende klus met veel handen"
-        },
-        "Het zagen gebeurt binnen de georganiseerde activiteit. De beheerder bepaalt waar dennen weg kunnen en welke begroeiing moet blijven. Dat maakt het voor gezinnen mogelijk mee te werken aan een specifieke klus, zonder zelf te hoeven beoordelen wat ecologisch wenselijk is. Samen helpen de deelnemers een deel van de heide open te houden."
-      ],
-      "image_query": "redactioneel:kerstbomen-brunssummerheide",
-      "image_alt": "Archiefbeeld van de Brunssummerheide"
+      "image_query": "redactioneel:wooncompagnie-2500-warmtepompen",
+      "image_alt": "Illustratie: Buitenunit van een warmtepomp bij een bakstenen woning",
+      "published": "2026-12-17",
+      "event_date": "2026-12-08"
     }
   ],
   "int": [
     {
-      "title": "Amerikaanse voedselbanken ontvangen samen 1 miljard dollar",
-      "teaser": "MacKenzie Scott doneert 1 miljard dollar aan deelnemende voedselbanken binnen het netwerk van Feeding America en 75 miljoen dollar extra aan de landelijke organisatie.",
-      "source": "Feeding America",
-      "url": "https://www.feedingamerica.org/about-us/press-room/a-historic-investment-in-feeding-americas-work-to-end-hunger",
-      "article_slug": "feeding-america-donatie-mackenzie-scott",
-      "category": "Mens",
-      "article_body": [
-        "Feeding America maakte op 15 december bekend dat het netwerk een miljard dollar van MacKenzie Scott heeft ontvangen voor aangesloten voedselbanken die voor de uitkering in aanmerking komen. Daarnaast gaat 75 miljoen dollar naar de landelijke organisatie. Het netwerk noemt de bijdrage de grootste gift van deze omvang in zijn eigen geschiedenis.",
-        {
-          "h2": "Lokale voedselbanken kiezen zelf"
-        },
-        "Het miljard dollar is volgens Feeding America vrij besteedbaar. Dat betekent dat de deelnemende voedselbanken zelf kunnen bepalen waar het geld in hun werkgebied het meeste verschil kan maken. Per regio kunnen de knelpunten uiteenlopen. Voor de ene voedselbank kan extra inkoop helpen, terwijl ergens anders bijvoorbeeld opslagcapaciteit of distributie meer aandacht vraagt. Het gaat om mogelijke bestemmingen. De bekendmaking geeft geen overzicht van de definitieve besteding per organisatie.",
-        {
-          "h2": "Geld voor een bestaand netwerk"
-        },
-        "De gift komt terecht bij organisaties die al samenwerken met lokale partners om voedsel bij huishoudens te krijgen. Feeding America beschrijft de vraag naar voedselhulp als langdurig verhoogd. De bijdrage geeft die organisaties meer ruimte om keuzes te maken die passen bij hun eigen regio en om verder te kijken dan een enkele uitdeelronde.",
-        "Het concrete resultaat is de toegezegde en door Feeding America bevestigde financiering. Hoeveel extra mensen er met het geld bereikt worden, hangt af van de keuzes van de ontvangers. Een landelijk bereikcijfer voor de gift is bij de bekendmaking niet gegeven."
-      ],
-      "image_query": "redactioneel:feeding-america-donatie-mackenzie-scott",
-      "image_alt": "Vrijwilligers pakken voedsel in bij de San Diego Food Bank, archiefbeeld"
-    },
-    {
-      "title": "Twee nieuwe jaguarreservaten verbinden leefgebieden in de Pantanal",
-      "teaser": "De Braziliaanse deelstaat Mato Grosso wijst twee gebieden aan voor bescherming. De gebieden dichten een gat tussen bestaande natuurgebieden in het leefgebied van de jaguar.",
-      "source": "Staatsblad Mato Grosso",
-      "url": "https://www.iomat.mt.gov.br/portal/edicoes/download/19480#page=3",
-      "article_slug": "jaguarreservaten-pantanal",
-      "category": "Natuur & klimaat",
-      "article_body": [
-        "In de noordelijke Braziliaanse Pantanal heeft de deelstaat Mato Grosso twee gebieden aangewezen als toevluchtsoord voor wilde dieren. De besluiten voor Onça-Pintada I en II zijn in het staatsblad gepubliceerd. De naam verwijst naar de jaguar. De gebieden liggen bij Poconé en moeten helpen een onderbreking in een groter netwerk van leefgebieden te dichten.",
-        {
-          "h2": "Waarom de verbinding telt"
-        },
-        "Een jaguar kan zich over grote afstanden verplaatsen. Als geschikt leefgebied alleen uit losse stukken bestaat, wordt het moeilijker om tussen die stukken te bewegen. Bescherming van de tussenliggende gebieden kan het geheel daarom sterker maken. Volgens Mongabay liggen de nieuwe reservaten op een belangrijke plek tussen bestaande beschermde gebieden in de Pantanal. De bredere verbinding loopt richting Bolivia.",
-        {
-          "h2": "Wat de besluiten veranderen"
-        },
-        "De beschermde status geeft de gebieden een formeel beheerdoel. Het staatsblad legt voorwaarden vast voor onder meer bezoek, onderzoek en andere activiteiten. Voor sommige bestaande vormen van landgebruik zijn er uitzonderingen zolang ze verenigbaar zijn met de doelen van het reservaat. De aanwijzing maakt dus vooral duidelijk welke bescherming en welk beheer hier voortaan gelden.",
-        "De winst is dat twee ontbrekende stukken leefgebied nu een beschermde status hebben. Hoe vaak jaguars de verbinding gebruiken, is een vraag voor monitoring. Ook het oppervlak van het totale netwerk is iets anders dan de oppervlakte van de twee nieuwe gebieden zelf."
-      ],
-      "image_query": "redactioneel:jaguarreservaten-pantanal",
-      "image_alt": "Jaguar in de Braziliaanse Pantanal, archiefbeeld"
-    },
-    {
-      "title": "Namibië bereikt ruim 545.000 kinderen met een prik tegen mazelen en rodehond",
-      "teaser": "De WHO meldt dat 545.789 kinderen tijdens de campagne deze prik kregen. Daarnaast kregen 79.067 kinderen een polioprik.",
-      "source": "WHO Afrika",
-      "url": "https://www.afro.who.int/countries/namibia/news/namibia-integration-protects-over-500000-children-measles-rubella-and-polio",
-      "article_slug": "namibie-mazelen-rodehond-vaccinatie",
+      "title": "Bhutan krijgt officieel de status malariavrij",
+      "teaser": "De Wereldgezondheidsorganisatie heeft Bhutan gecertificeerd als malariavrij. Het land registreerde het laatste lokaal opgelopen geval in november 2021. Snelle behandeling en samenwerking met India hielpen de overdracht te stoppen.",
+      "source": "WHO",
+      "source_id": "who",
+      "primary_url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+      "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+      "article_slug": "bhutan-malariavrij-who",
       "category": "Gezondheid",
       "article_body": [
-        "De Namibische gezondheidsdienst organiseerde in november een landelijke vaccinatiecampagne. Volgens de eerste cijfers die de Afrikaanse regio van de Wereldgezondheidsorganisatie op 10 december publiceerde, kregen 545.789 kinderen een vaccinatie tegen mazelen en rodehond. Daarnaast werden 79.067 kinderen tegen polio gevaccineerd. Voor de verschillende vaccins golden eigen voorwaarden, zodat de cijfers niet als één totaal kunnen worden gelezen.",
+        "Op het hoogtepunt van de malariaproblematiek, in 1994, telde Bhutan bijna veertigduizend gevallen. Het land bleef sindsdien investeren in opsporing en behandeling. Volgens de WHO is de overgang naar een situatie zonder lokale overdracht het resultaat van tientallen jaren inzet. De certificering bevestigt dat de verspreiding binnen het land duurzaam is onderbroken.",
         {
-          "h2": "Een prik dichtbij huis of school"
+          "h2": "Een snelle reactie op ieder geval"
         },
-        "De campagne liep van 9 tot en met 18 november. Teams vaccineerden in gezondheidscentra, op scholen en in voorzieningen voor jonge kinderen. Ook waren er mobiele locaties en deden geselecteerde particuliere zorgvoorzieningen mee. Voor vaccinatie werd gekeken welke kinderen volgens de campagnevoorwaarden in aanmerking kwamen. Door meer plekken te gebruiken hoefde het bereik minder af te hangen van een bezoek aan een vaste zorglocatie.",
+        "Wanneer malaria wordt vastgesteld, begint in Bhutan volgens de WHO op de dag van de diagnose een gratis behandeling. Gezondheidswerkers onderzoeken vervolgens de omgeving en proberen binnen één tot twee dagen mogelijke andere gevallen te vinden. Daarbij gaat het ook om de vraag waar iemand de ziekte heeft opgelopen en of er kans is op verdere verspreiding.",
         {
-          "h2": "Een gezamenlijke ronde"
+          "h2": "Samenwerking aan de grens"
         },
-        "Bij één georganiseerd contactmoment konden teams nagaan welke vaccinaties voor een kind aan de orde waren. Dat is vooral praktisch als een nieuwe reis naar een priklocatie lastig is. De campagne is daarmee ook een voorbeeld van hoe bestaande voorzieningen zoals scholen kunnen worden gebruikt om kinderen te bereiken.",
-        "De WHO geeft voorlopige aantallen per vaccin. Die laten zien hoeveel kinderen tijdens de campagne bereikt zijn. Ze zeggen nog niet dat ieder kind in de doelgroep een prik kreeg of dat uitbraken voortaan uitblijven. Daarvoor blijven opvolging en de gewone vaccinatievoorzieningen van belang."
+        "Sinds 2019 werkt Bhutan nauwer met India samen om het risico rond de gezamenlijke grens te verkleinen. Dat is belangrijk omdat mensen de infectie in een ander land kunnen oplopen en meenemen. Een geïmporteerd geval kan ook na certificering voorkomen. Het netwerk voor melding, onderzoek en behandeling blijft dus in gebruik. Voor inwoners is de winst dat malaria zich in Bhutan niet meer plaatselijk verspreidt."
       ],
-      "image_query": "redactioneel:namibie-mazelen-rodehond-vaccinatie",
-      "image_alt": "Kind krijgt orale poliovaccinatie in Namibië in 2011"
+      "image_query": "redactioneel:bhutan-malariavrij-who",
+      "image_alt": "Illustratie: Een bergdal met huizen in Bhutan",
+      "published": "2026-12-16",
+      "event_date": "2026-12-16"
     },
     {
-      "title": "Vijf Britse musea stellen Jurassic Coast-fossielen veilig",
-      "teaser": "De musea verwerven samen een collectie die daarmee beschikbaar blijft voor onderzoek en publiek. Mogelijk zitten er vondsten van de beroemde fossielenzoeker Mary Anning bij.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/science/2026/dec/16/rare-jurassic-fossils--dorset-saved-for-uk",
-      "article_slug": "dorset-jurafossielen-musea",
-      "category": "Cultuur",
-      "article_body": [
-        "Vijf Britse musea hebben samen een verzameling fossielen uit de Jurassic Coast veiliggesteld. De fossielen kwamen uit een particuliere collectie. Ze blijven met de gezamenlijke verwerving beschikbaar voor musea en onderzoekers. Het nieuws kreeg deze week aandacht toen een conservator van Lyme Regis Museum enkele stukken liet zien.",
-        {
-          "h2": "Een zeereptiel met een opvallende maaltijd"
-        },
-        "Een van de fossielen is afkomstig van een ichthyosauriër, een uitgestorven zeereptiel. In de buikstreek zijn volgens de betrokken conservator resten van een vliegend reptiel te zien. Precies zulke combinaties maken een fossiel waardevol: het vertelt niet alleen welk dier er leefde, maar kan ook een aanwijzing geven over voedsel en de omgeving waarin het dier terechtkwam.",
-        "De kust van Dorset is al eeuwen bekend om fossielvondsten. Een deel van het materiaal wordt in verband gebracht met Mary Anning, de negentiende-eeuwse verzamelaar uit Lyme Regis. Voor de stukken in deze collectie is die herkomst niet overal met zekerheid bekend.",
-        {
-          "h2": "Wat musea samen kunnen bewaren"
-        },
-        "De verwerving maakt het mogelijk de stukken te conserveren en gezamenlijk te bestuderen. Voor onderzoek zijn ook de vindplaats en de geschiedenis van een stuk van belang. De publieke musea bieden een plek waar die gegevens samen met de fossielen bewaard kunnen blijven.",
-        "De berichtgeving hanteert verschillende aantallen voor de verzameling. Het vaststaande nieuwsfeit is de gezamenlijke aankoop door vijf musea. Welke stukken wanneer te zien zijn, bepalen de musea."
-      ],
-      "image_query": "redactioneel:dorset-jurafossielen-musea",
-      "image_alt": "Archiefbeeld van een fossiele ichthyosauriërskaak uit Lyme Regis"
-    },
-    {
-      "title": "Brusselse stadscrèches doen ervaring op met wasbare luiers",
-      "teaser": "Een proef met wasbare luiers vormt de basis voor uitbreiding naar alle 40 gemeentelijke crèches. De luiers worden opgehaald, gewassen en teruggebracht.",
-      "source": "BBC World Service en Stad Brussel",
-      "url": "https://www.youtube.com/watch?v=Yw38zGTwQuI",
-      "article_slug": "brussel-wasbare-luiers-creches",
-      "category": "Energie & innovatie",
-      "article_body": [
-        "In gemeentelijke crèches van de stad Brussel zijn wasbare luiers in de praktijk beproefd. De stad wil het gebruik ervan uitbreiden naar haar veertig crèches. Het idee is dat elke luier na gebruik wordt opgehaald, professioneel gereinigd en weer afgeleverd. Ouders hoeven het waswerk daardoor niet thuis over te nemen.",
-        {
-          "h2": "Wat de opvang anders organiseert"
-        },
-        "De overstap verandert de dagelijkse logistiek. Waar een gebruikte wegwerpluier bij het afval gaat, komt een wasbare luier in een aparte stroom terecht. In de reportage van de BBC is te zien hoe de luiers naar een wasserij gaan en daarna terugkeren naar de crèche. Zo wordt de keuze onderdeel van de normale bedrijfsvoering. Dat is praktisch voor begeleiders die meerdere kinderen per dag verzorgen.",
-        {
-          "h2": "Afval voorkomen bij herhaald gebruik"
-        },
-        "De projectfiche beschrijft hoe Brussel met hergebruik de hoeveelheid wegwerpluiers wil verkleinen. De milieubalans hangt onder meer af van hoe vaak een luier gebruikt kan worden en hoe het wassen en vervoeren wordt georganiseerd. De bedragen voor vermeden afval of uitstoot in het projectstuk zijn ramingen. Het gerealiseerde resultaat op dit moment is de proef en het gebruik in deelnemende opvanglocaties.",
-        "De geplande uitbreiding naar alle gemeentelijke locaties maakt het interessant om te volgen. Een uitrol op stadsniveau kan laten zien wat een wasvoorziening nodig heeft om meerdere kinderdagverblijven betrouwbaar te bedienen."
-      ],
-      "image_query": "redactioneel:brussel-wasbare-luiers-creches",
-      "image_alt": "Illustratief beeld van wasbare luiers op een plank"
-    },
-    {
-      "title": "Oostenrijk voerde natuurmaatregelen uit op ruim 16.400 hectare",
-      "teaser": "Volgens de eerste balans van het biodiversiteitsfonds kregen 252 projecten steun in alle negen deelstaten. Het netwerk van beschermde gebieden groeide met 591 hectare.",
-      "source": "Oostenrijks ministerie van Klimaat en Milieu",
-      "url": "https://www.bmluk.gv.at/service/presse/klima-umwelt/2026/erfolge-fuer-den-artenschutz.html",
-      "article_slug": "oostenrijk-biodiversiteitsfonds-resultaten",
+      "title": "Duikers halen in een halfuur tien kilo algen weg bij een koraalrif",
+      "teaser": "Met een onderwaterstofzuiger haalden twee duikers bij een eerste proef op Curaçao in een halfuur ongeveer tien kilo algen weg. Het apparaat is ontwikkeld om koralen meer ruimte te geven om te groeien.",
+      "source": "WWF",
+      "source_id": "wwf-nl",
+      "primary_url": "https://www.wwf.nl/wat-we-doen/actueel/nieuws/algenstofzuiger-helpt-koraalrif-curacao-herstellen",
+      "url": "https://www.wwf.nl/wat-we-doen/actueel/nieuws/algenstofzuiger-helpt-koraalrif-curacao-herstellen",
+      "article_slug": "curacao-algenstofzuiger-koraal",
       "category": "Natuur & klimaat",
       "article_body": [
-        "Oostenrijk heeft voor het eerst de balans opgemaakt van het biodiversiteitsfonds over 2021 tot en met 2026. Volgens het verantwoordelijke ministerie kregen 252 projecten steun, verspreid over alle negen deelstaten. De afzonderlijke projecten voerden maatregelen uit op samen 16.408 hectare. Daarnaast is het netwerk van beschermde gebieden met 591 hectare uitgebreid.",
+        "Als algen op en rond koraal sterk toenemen, kan het koraal moeilijker groeien. De Curaçaose organisatie REACT en Auclair Mechanical Solutions ontwikkelden daarom een hulpmiddel dat de losse algen onder water kan opvangen. Het apparaat heet ALVIN, werkt op een accu en heeft geen ondersteunende installatie aan de oppervlakte nodig.",
         {
-          "h2": "Van veen tot soortenrijk grasland"
+          "h2": "Borstelen en afvoeren"
         },
-        "Opgeteld gaat het om verschillende vormen van natuurbeheer. Het ministerie beschrijft onder meer herstel van veengebieden en maatregelen voor graslanden. Een veengebied vraagt om andere ingrepen dan een weide die door begrazing of maaibeheer open moet blijven. Het fonds brengt zulke plaatselijke projecten samen. Onderzoekers, natuurorganisaties, gemeenten en boeren kunnen daarbij ieder een rol hebben.",
-        "Voor de programmaperiode was 80 miljoen euro beschikbaar, waarvan 50 miljoen uit Europese middelen en 30 miljoen uit Oostenrijk. Het geld was bedoeld om het beheer op meer plekken mogelijk te maken dan via afzonderlijke lokale initiatieven haalbaar zou zijn.",
+        "De twee duikers verdelen het werk. De een borstelt algen voorzichtig los. De ander zuigt de losgekomen algen op zonder met de zuigmond het rif te raken. De algen gaan daarna naar de oppervlakte, zodat ze niet opnieuw op het rif terechtkomen. Gecertificeerde vrijwilligers kunnen het hulpmiddel volgens WWF na een korte training bedienen. Die organisatie financierde de ontwikkeling mede.",
         {
-          "h2": "Twee oppervlaktes met een eigen betekenis"
+          "h2": "Wat de proef wel laat zien"
         },
-        "De 16.408 hectare omvat gebied waar maatregelen zijn uitgevoerd. De 591 hectare geeft weer hoeveel extra oppervlakte aan het netwerk van beschermde gebieden is toegevoegd. Het onderscheid maakt duidelijk wat er al is bereikt: activiteiten op een groot aantal locaties en op een kleiner oppervlak ook aanvullende formele bescherming. De eerste balans zegt nog niet hoe alle betrokken soorten op langere termijn op het beheer reageren."
+        "De eerste test geeft een maat voor hoeveel materiaal twee duikers in korte tijd konden verzamelen. Of behandelde koralen na langere tijd beter groeien, is nog niet vastgesteld. Voor herstel op grotere schaal blijven onder andere betere afvalwaterzuivering en bescherming van algeneters nodig. Het apparaat geeft lokale teams wel een manier om op specifieke plekken overtollige algen gericht te verwijderen."
       ],
-      "image_query": "redactioneel:oostenrijk-biodiversiteitsfonds-resultaten",
-      "image_alt": "Illustratief beeld van Oostenrijks hoogveen in Unken"
+      "image_query": "redactioneel:curacao-algenstofzuiger-koraal",
+      "image_alt": "Illustratie: Een duiker boven een koraalrif",
+      "published": "2026-12-18",
+      "event_date": "2026-12-14"
+    },
+    {
+      "title": "Madrid maakt al zijn 2.200 stadsbussen toegankelijk",
+      "teaser": "Alle 2.200 stadsbussen van Madrid zijn toegankelijk, meldt de Europese Commissie. De Spaanse hoofdstad won de Access City Award 2027 voor maatregelen die ook woningen, straten en informatie toegankelijker maken.",
+      "source": "Europese Commissie",
+      "source_id": "europese-commissie",
+      "primary_url": "https://ec.europa.eu/newsroom/just/items/971687/en",
+      "url": "https://ec.europa.eu/newsroom/just/items/971687/en",
+      "article_slug": "madrid-toegankelijke-stadsbussen",
+      "category": "Mens",
+      "article_body": [
+        "Een reis door de stad begint vaak met uitzoeken welke halte bruikbaar is en hoe de route verderloopt. Madrid heeft naast de bussen ook gewerkt aan toegankelijke informatie. Met NaviLens kunnen reizigers bijvoorbeeld digitale markeringen bij haltes gebruiken om zelfstandig informatie op te vragen. De Europese jury noemt ook begrijpelijker taalgebruik bij digitale diensten en herkenbare pictogrammen.",
+        {
+          "h2": "Ook thuis maakt toegankelijkheid verschil"
+        },
+        "Tussen 2020 en 2025 investeerde Madrid volgens de Commissie 982 miljoen euro in toegankelijkheid. In die periode zijn meer dan 25.000 woningen aangepast en ruim 1.300 liften geïnstalleerd. Het gaat om verschillende ingrepen. Een lift kan bijvoorbeeld helpen om zelfstandig een woning op een verdieping te bereiken, terwijl betere informatie bij bushaltes de volgende stap buiten de deur makkelijker maakt.",
+        {
+          "h2": "Wat de prijs zichtbaar maakt"
+        },
+        "De jury keek naar de combinatie van maatregelen in vervoer, bebouwing en informatie. Naast Madrid kregen andere steden erkenning voor specifieke oplossingen, zoals toegankelijk vervoer in Poznań. De cijfers uit Madrid beschrijven de verbeteringen die de Commissie voor de prijs noemt. Voor metrostations en routes naar haltes blijft de stad aan verdere toegankelijkheid werken."
+      ],
+      "image_query": "redactioneel:madrid-toegankelijke-stadsbussen",
+      "image_alt": "Illustratie: Een stadsbus met uitgeklapte oprijplaat",
+      "published": "2026-12-15",
+      "event_date": "2026-12-15"
+    },
+    {
+      "title": "Hernieuwbaar levert 56,3 procent van Britse stroomproductie in derde kwartaal",
+      "teaser": "Het Verenigd Koninkrijk produceerde in het derde kwartaal van 2026 een recordaandeel hernieuwbare elektriciteit. Zonnepanelen en windmolens op land hielpen het aandeel oplopen tot 56,3 procent.",
+      "source": "DESNZ",
+      "source_id": "bewijs-desnz",
+      "primary_url": "https://assets.publishing.service.gov.uk/media/6b225beafb80a545f4290ec9/Energy_Trends_December_2026.pdf#page=13",
+      "url": "https://assets.publishing.service.gov.uk/media/6b225beafb80a545f4290ec9/Energy_Trends_December_2026.pdf#page=13",
+      "article_slug": "vk-hernieuwbare-stroom-kwartaalrecord",
+      "category": "Energie & innovatie",
+      "article_body": [
+        "De Britse overheid rapporteert 38,2 terawattuur hernieuwbare elektriciteit tussen juli en september. Dat is zes procent meer dan in dezelfde periode een jaar eerder. Het vorige kwartaalrecord, in april tot en met juni 2026, was 56 procent. De vergelijking met hetzelfde kwartaal van vorig jaar maakt duidelijk dat ook de hoeveelheid opgewekte groene stroom is toegenomen.",
+        {
+          "h2": "Zon groeit sterk, wind blijft groter"
+        },
+        "Zonnepanelen leverden 8,3 terawattuur. Dat is twintig procent meer dan een jaar eerder. De Britse analyse schrijft de groei toe aan meer opgesteld vermogen en meer zonuren. Wind leverde met 18,5 terawattuur nog altijd aanzienlijk meer stroom dan zon. Vooral productie uit wind op land droeg bij aan de toename.",
+        {
+          "h2": "Een record binnen de Britse productie"
+        },
+        "In hetzelfde kwartaal daalde de fossiele elektriciteitsproductie met 6,2 procent ten opzichte van een jaar eerder, onder meer door minder stroom uit gas. Het aandeel van 56,3 procent gaat over elektriciteit die in het Verenigd Koninkrijk is opgewekt. Voor een vergelijking met wat huishoudens en bedrijven verbruiken, spelen ook invoer en uitvoer een rol. Bovendien blijft het een kwartaalcijfer. Seizoenen, wind en zon maken verschil voor de stroommix."
+      ],
+      "image_query": "redactioneel:vk-hernieuwbare-stroom-kwartaalrecord",
+      "image_alt": "Illustratie: Windturbines in een groen kustlandschap",
+      "published": "2026-12-17",
+      "event_date": "2026-09-30"
+    },
+    {
+      "title": "Wildopvang in Hongkong helpt zijn 80.000e dier",
+      "teaser": "De wildopvang van Kadoorie Farm and Botanic Garden ving op 15 december zijn 80.000e dier op sinds 1994. Het was een ringmus die in een lijmval was beland.",
+      "source": "Kadoorie Farm and Botanic Garden",
+      "source_id": "bewijs-kadoorie-farm-and-botanic-garden",
+      "primary_url": "https://www.kfbg.org/en/press-release/article/Kadoorie-Farm-Botanic-Gardens-Wild-Animal-Rescue-Centre-Welcomes-Its-80-000th-Animal-Highlighting-the-Importance-of-Wildlife-Rescue-for-Biodiversity",
+      "url": "https://www.kfbg.org/en/press-release/article/Kadoorie-Farm-Botanic-Gardens-Wild-Animal-Rescue-Centre-Welcomes-Its-80-000th-Animal-Highlighting-the-Importance-of-Wildlife-Rescue-for-Biodiversity",
+      "article_slug": "wildopvang-hongkong-80000",
+      "category": "Natuur & klimaat",
+      "article_body": [
+        "De medewerkers troffen een vogel aan die uitdrogingsverschijnselen had en enkele slagpennen kwijt was geraakt. De ringmus had volgens het opvangcentrum geen grote verwondingen. Een medewerker maakte hem voorzichtig los. Daarna kreeg het dier vocht en kon het rusten. Het centrum licht de mijlpaal toe aan de hand van dit ene dier, dat laat zien hoe een alledaags voorwerp ook andere dieren kan treffen dan waarvoor het wordt gebruikt.",
+        {
+          "h2": "De teller gaat over opnames"
+        },
+        "Het centrum vangt sinds 1994 wilde dieren op die onder andere gewond zijn geraakt of in de problemen zijn gekomen. Het getal van 80.000 telt de dieren die zijn binnengebracht. Hoeveel daarvan succesvol terugkeerden naar het wild, volgt niet uit dat getal. De organisatie kijkt per dier welke verzorging mogelijk is en of terugkeer verantwoord is.",
+        {
+          "h2": "Van opvang naar bescherming"
+        },
+        "Kadoorie Farm doet ook werk buiten de opvang. Het centrum helpt bijvoorbeeld wilde dieren te volgen om meer te leren over hun verspreiding. De ringmus brengt een andere kant van dat werk in beeld. Soms begint hulp met één dier dat snel moet worden bevrijd, verzorgd en geobserveerd voordat duidelijk wordt of het zelfstandig verder kan."
+      ],
+      "image_query": "redactioneel:wildopvang-hongkong-80000",
+      "image_alt": "Illustratie: Een ringmus op een tak",
+      "published": "2026-12-17",
+      "event_date": "2026-12-15"
+    },
+    {
+      "title": "Diversere patiëntgegevens helpen AI zeldzame aandoeningen beter herkennen",
+      "teaser": "Een internationaal team laat zien dat een diagnostisch hulpmiddel voor zeldzame genetische aandoeningen beter kan presteren met patiëntgegevens uit meer bevolkingsgroepen. De onderzoekers testten hoe hoog het systeem mogelijke diagnoses rangschikt.",
+      "source": "Universitair Ziekenhuis Bonn",
+      "source_id": "bewijs-universitair-ziekenhuis-bonn",
+      "primary_url": "https://doi.org/10.1038/s41588-026-02868-5",
+      "url": "https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html",
+      "article_slug": "zeldzame-aandoeningen-diverse-patientdata",
+      "category": "Wetenschap",
+      "article_body": [
+        "Bij zeldzame aandoeningen kan het lang duren voordat de oorzaak van klachten duidelijk wordt. Sommige syndromen delen uiterlijke kenmerken, terwijl artsen in hun eigen praktijk soms weinig vergelijkbare gevallen zien. Het geteste hulpmiddel gebruikt kenmerken uit patiëntgegevens om een overzicht van mogelijke verklaringen te maken. Dat kan een specialist helpen beslissen welke mogelijkheden verder onderzocht moeten worden.",
+        {
+          "h2": "Wie in de gegevens voorkomt, maakt uit"
+        },
+        "De onderzoekers bekeken de prestaties met gegevens uit de GestaltMatcher-database. Daarbij zagen ze verschillen tussen groepen met uiteenlopende herkomst. Een hulpmiddel dat vooral leert van één populatie kan kenmerken bij andere patiënten minder goed plaatsen. Toen de onderzoekers diversere trainingsgegevens gebruikten, verbeterde de prestatie bij het herkennen en rangschikken van mogelijke aandoeningen.",
+        {
+          "h2": "Een betere suggestie is een eerste stap"
+        },
+        "De studie gaat over de prestaties van het hulpmiddel in het onderzoek. Voor een diagnose wegen artsen ook medische voorgeschiedenis, symptomen en zo nodig genetisch onderzoek mee. Het team heeft nog niet aangetoond dat patiënten in de dagelijkse zorg sneller een diagnose krijgen. De bevinding geeft ontwikkelaars wel een concrete manier om zulke hulpmiddelen beter te laten werken voor patiënten die in eerdere datasets minder goed vertegenwoordigd waren."
+      ],
+      "image_query": "redactioneel:zeldzame-aandoeningen-diverse-patientdata",
+      "image_alt": "Illustratie: Een onderzoeker bekijkt genetische gegevens in een laboratorium",
+      "published": "2026-12-19",
+      "event_date": "2026-12-19"
     }
   ],
   "headlines": [
     {
-      "title": "Digitale Kijkwijzer voor sociale media aangekondigd",
-      "teaser": "Het NICAM gaat ouders informatie geven over kansen, risico’s en instellingen van grote platforms.",
-      "source": "Rijksoverheid",
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/14/digitale-kijkwijzer-helpt-ouders-bij-veilig-gebruik-van-online-media-door-kinderen"
+      "title": "Tweede Kamer stemt in met stikstofspoedwet",
+      "teaser": "Het wetsvoorstel vervangt waarden voor stikstofneerslag door uitstootdoelen. De Eerste Kamer moet het voorstel nog behandelen.",
+      "source": "Tweede Kamer",
+      "source_id": "bewijs-tweede-kamer",
+      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen",
+      "primary_url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen",
+      "published": "2026-12-17",
+      "event_date": "2026-12-17"
     },
     {
-      "title": "Frankrijk legt Meta een boete van €275 miljoen op",
-      "teaser": "De mededingingsautoriteit stelt dat Meta zijn dominante positie misbruikte tegenover onafhankelijke advertentiecontroleurs.",
-      "source": "Autorité de la concurrence",
-      "url": "https://www.autoritedelaconcurrence.fr/en/article/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against-independent"
-    },
-    {
-      "title": "EU-leiders bespreken steun aan Oekraïne en de interne markt",
-      "teaser": "De Europese Raad kwam op 16 december in Brussel bijeen. Naast steun aan Oekraïne stond de voortgang van de interne markt op de agenda.",
+      "title": "EU-leiders bespreken steun aan Oekraïne",
+      "teaser": "De Europese Raad riep EU-landen en partners op om Oekraïne dringend verder te helpen, onder meer met luchtverdediging.",
       "source": "Europese Raad",
-      "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/"
+      "source_id": "bewijs-europese-raad",
+      "url": "https://www.consilium.europa.eu/nl/meetings/european-council/2026/12/16/",
+      "primary_url": "https://www.consilium.europa.eu/nl/meetings/european-council/2026/12/16/",
+      "published": "2026-12-16",
+      "event_date": "2026-12-16"
+    },
+    {
+      "title": "Japanse centrale bank verhoogt rente naar 1,5 procent",
+      "teaser": "Het besluit gaat op 21 december in. De beleidsraad nam het met zeven stemmen voor en twee tegen.",
+      "source": "Bank of Japan",
+      "source_id": "bewijs-bank-of-japan",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "primary_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "published": "2026-12-18",
+      "event_date": "2026-12-18"
     }
   ]
 }

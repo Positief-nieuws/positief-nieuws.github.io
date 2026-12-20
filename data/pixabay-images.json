@@ -2642,5 +2642,104 @@
     "page_url": "https://commons.wikimedia.org/wiki/File:M%C3%A4ander_Hochmoor_im_Heutal%2C_Unken_02.JPG",
     "source": "Wikimedia Commons",
     "photographer": "Wald1siedel"
+  },
+  "2026-12-21/salsa4kids-arena": {
+    "query": "pexels:8813566",
+    "image_path": "/images/artikelen/2026-12-21/kinderen-dansen-pexels-8813566.jpg",
+    "caption": "Illustratieve foto van dansende kinderen in een park in Portugal · Kampus Production / Pexels.",
+    "page_url": "https://www.pexels.com/photo/children-dancing-at-a-park-8813566/",
+    "license_url": "https://www.pexels.com/license/",
+    "license_name": "Pexels-licentie",
+    "source": "Wikimedia Commons",
+    "width": 900,
+    "height": 607
+  },
+  "2026-12-21/schonere-lucht-rivm": {
+    "query": "redactioneel:schonere-lucht-rivm",
+    "image_path": "/images/artikelen/2026-12-21/schonere-lucht-rivm.jpg",
+    "caption": "Illustratief beeld · AI-illustratie van Positief Nieuws.",
+    "source": "Positief Nieuws",
+    "width": 619,
+    "height": 410
+  },
+  "2026-12-21/daniel-den-hoedbrug-rotterdam": {
+    "query": "redactioneel:daniel-den-hoedbrug-rotterdam",
+    "image_path": "/images/artikelen/2026-12-21/daniel-den-hoedbrug-rotterdam.jpg",
+    "caption": "Illustratief beeld · AI-illustratie van Positief Nieuws.",
+    "source": "Positief Nieuws",
+    "width": 619,
+    "height": 410
+  },
+  "2026-12-21/kersttassen-dronten": {
+    "query": "redactioneel:kersttassen-dronten",
+    "image_path": "/images/artikelen/2026-12-21/kersttassen-dronten.jpg",
+    "caption": "Illustratief beeld · AI-illustratie van Positief Nieuws.",
+    "source": "Positief Nieuws",
+    "width": 619,
+    "height": 410
+  },
+  "2026-12-21/schildersbuurt-assen-terugkeer": {
+    "query": "redactioneel:schildersbuurt-assen-terugkeer",
+    "image_path": "/images/artikelen/2026-12-21/schildersbuurt-assen-terugkeer.jpg",
+    "caption": "Illustratief beeld · AI-illustratie van Positief Nieuws.",
+    "source": "Positief Nieuws",
+    "width": 619,
+    "height": 410
+  },
+  "2026-12-21/wooncompagnie-2500-warmtepompen": {
+    "query": "redactioneel:wooncompagnie-2500-warmtepompen",
+    "image_path": "/images/artikelen/2026-12-21/wooncompagnie-2500-warmtepompen.jpg",
+    "caption": "Illustratief beeld · AI-illustratie van Positief Nieuws.",
+    "source": "Positief Nieuws",
+    "width": 619,
+    "height": 410
+  },
+  "2026-12-21/bhutan-malariavrij-who": {
+    "query": "redactioneel:bhutan-malariavrij-who",
+    "image_path": "/images/artikelen/2026-12-21/bhutan-malariavrij-who.jpg",
+    "caption": "Illustratief beeld · AI-illustratie van Positief Nieuws.",
+    "source": "Positief Nieuws",
+    "width": 619,
+    "height": 410
+  },
+  "2026-12-21/curacao-algenstofzuiger-koraal": {
+    "query": "redactioneel:curacao-algenstofzuiger-koraal",
+    "image_path": "/images/artikelen/2026-12-21/curacao-algenstofzuiger-koraal.jpg",
+    "caption": "Illustratief beeld · AI-illustratie van Positief Nieuws.",
+    "source": "Positief Nieuws",
+    "width": 619,
+    "height": 410
+  },
+  "2026-12-21/madrid-toegankelijke-stadsbussen": {
+    "query": "redactioneel:madrid-toegankelijke-stadsbussen",
+    "image_path": "/images/artikelen/2026-12-21/madrid-toegankelijke-stadsbussen.jpg",
+    "caption": "Illustratief beeld · AI-illustratie van Positief Nieuws.",
+    "source": "Positief Nieuws",
+    "width": 619,
+    "height": 410
+  },
+  "2026-12-21/vk-hernieuwbare-stroom-kwartaalrecord": {
+    "query": "redactioneel:vk-hernieuwbare-stroom-kwartaalrecord",
+    "image_path": "/images/artikelen/2026-12-21/vk-hernieuwbare-stroom-kwartaalrecord.jpg",
+    "caption": "Illustratief beeld · AI-illustratie van Positief Nieuws.",
+    "source": "Positief Nieuws",
+    "width": 619,
+    "height": 410
+  },
+  "2026-12-21/wildopvang-hongkong-80000": {
+    "query": "redactioneel:wildopvang-hongkong-80000",
+    "image_path": "/images/artikelen/2026-12-21/wildopvang-hongkong-80000.jpg",
+    "caption": "Illustratief beeld · AI-illustratie van Positief Nieuws.",
+    "source": "Positief Nieuws",
+    "width": 619,
+    "height": 410
+  },
+  "2026-12-21/zeldzame-aandoeningen-diverse-patientdata": {
+    "query": "redactioneel:zeldzame-aandoeningen-diverse-patientdata",
+    "image_path": "/images/artikelen/2026-12-21/zeldzame-aandoeningen-diverse-patientdata.jpg",
+    "caption": "Illustratief beeld · AI-illustratie van Positief Nieuws.",
+    "source": "Positief Nieuws",
+    "width": 619,
+    "height": 410
   }
 }

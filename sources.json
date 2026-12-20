@@ -5603,6 +5603,186 @@
       "limitations": "Feiten en belangen per editie beoordelen.",
       "channels": [],
       "enabled": true
+    },
+    {
+      "source_id": "bewijs-jeugdjournaal",
+      "organization_id": "bewijs-jeugdjournaal",
+      "name": "Jeugdjournaal",
+      "website": "https://jeugdjournaal.nl/",
+      "category": "B",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "journalism",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "weekly",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-gemeente-rotterdam",
+      "organization_id": "bewijs-gemeente-rotterdam",
+      "name": "Gemeente Rotterdam",
+      "website": "https://www.rotterdam.nl/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "official",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "weekly",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-actium",
+      "organization_id": "bewijs-actium",
+      "name": "Actium",
+      "website": "https://www.actiumwonen.nl/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "official",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "weekly",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-wooncompagnie",
+      "organization_id": "bewijs-wooncompagnie",
+      "name": "Wooncompagnie",
+      "website": "https://wooncompagnie.nl/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "official",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "weekly",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-desnz",
+      "organization_id": "bewijs-desnz",
+      "name": "DESNZ",
+      "website": "https://assets.publishing.service.gov.uk/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "int",
+      "source_type": "official",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "weekly",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-kadoorie-farm-and-botanic-garden",
+      "organization_id": "bewijs-kadoorie-farm-and-botanic-garden",
+      "name": "Kadoorie Farm and Botanic Garden",
+      "website": "https://www.kfbg.org/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "int",
+      "source_type": "official",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "weekly",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-universitair-ziekenhuis-bonn",
+      "organization_id": "bewijs-universitair-ziekenhuis-bonn",
+      "name": "Universitair Ziekenhuis Bonn",
+      "website": "https://www.ukbonn.de/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "int",
+      "source_type": "official",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "weekly",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-tweede-kamer",
+      "organization_id": "bewijs-tweede-kamer",
+      "name": "Tweede Kamer",
+      "website": "https://www.tweedekamer.nl/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "official",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "weekly",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-europese-raad",
+      "organization_id": "bewijs-europese-raad",
+      "name": "Europese Raad",
+      "website": "https://www.consilium.europa.eu/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "int",
+      "source_type": "official",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "weekly",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-bank-of-japan",
+      "organization_id": "bewijs-bank-of-japan",
+      "name": "Bank of Japan",
+      "website": "https://www.boj.or.jp/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "int",
+      "source_type": "official",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "weekly",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
     }
   ]
 }
