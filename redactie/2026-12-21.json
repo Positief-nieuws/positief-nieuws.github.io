@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "edition_date": "2026-12-21",
-  "news_sha256": "4e7ec821232c73dc188d4c432bc849256e49cc48585ba11c2da413cb98db3a98",
+  "news_sha256": "3626279eb70a753783b12ece56337c2d1d92564fd06751da04611fc14a1ef101",
   "approved": true,
   "approved_by": "Tom de Haas",
   "variation_exception_reason": "",
@@ -14,7 +14,7 @@
       "region_checked": true,
       "publication_date": "2026-12-19",
       "event_date": "2026-12-19",
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-21",
       "dates_checked": true,
       "new_development": "Op zaterdag 19 december kregen honderden kinderen dansles en andere workshops in de Johan Cruijff ArenA. Stichting Voor Het Kind en Salsa Madhouse organiseerden de middag ook voor gezinnen voor wie zo’n uitje niet vanzelfsprekend is.",
       "older_exception_reason": "",
@@ -23,9 +23,9 @@
       "report_id": "",
       "evidence": {
         "primary_url": "https://jeugdjournaal.nl/artikel/2644682-kinderen-krijgen-gratis-salsa-les-veel-nieuwe-kinderen-ontmoeten",
-        "claim": "Honderden kinderen krijgen gratis salsa-les in de Johan Cruijff ArenA",
-        "support": "Op zaterdag 19 december kregen honderden kinderen dansles en andere workshops in de Johan Cruijff ArenA. Stichting Voor Het Kind en Salsa Madhouse organiseerden de middag ook voor gezinnen voor wie zo’n uitje niet vanzelfsprekend is.",
-        "limitations": "Geen exact bezoekersaantal of uitsplitsing naar toegang.",
+        "claim": "Duizend bezoekers kregen gratis toegang tot Salsa 4 Kids in de ArenA",
+        "support": "Lennox Lampkin bevestigde namens Team Salsa 4 Kids op 21 december 2026 per e-mail 1.200 bezoekers, 1.000 gratis toegangen en het ARTIS-aanbod voor 250 kinderen. NOS Jeugdjournaal bevestigt de workshops ter plaatse.",
+        "limitations": "Bezoekersaantallen en ARTIS-aanbod komen van de organisatie. De vier stadions zijn een ambitie zonder bevestigde edities.",
         "verified": true
       },
       "rights": {
@@ -38,7 +38,7 @@
         "reason": "Vergelijking met archief op bron, onderwerp en ontwikkeling."
       },
       "positive_result": true,
-      "positive_result_explanation": "Op zaterdag 19 december kregen honderden kinderen dansles en andere workshops in de Johan Cruijff ArenA. Stichting Voor Het Kind en Salsa Madhouse organiseerden de middag ook voor gezinnen voor wie zo’n uitje niet vanzelfsprekend is.",
+      "positive_result_explanation": "Op 19 december konden kinderen in de Johan Cruijff ArenA salsa dansen, golfen en drummen. De eerste editie van Salsa 4 Kids trok volgens de organisatie 1.200 bezoekers. Duizend van hen kregen gratis toegang dankzij partners en maatschappelijke organisaties.",
       "scores": {
         "positive_value": 2,
         "evidence": 1,
