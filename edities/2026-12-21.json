@@ -35,8 +35,16 @@
         },
         "De organisatoren willen Salsa 4 Kids in 2027 op meer plekken organiseren. Ze denken aan de Johan Cruijff ArenA in Amsterdam, De Kuip in Rotterdam, het Philips Stadion in Eindhoven en Stadion Galgenwaard in Utrecht. Voor die locaties zijn nog geen edities bevestigd."
       ],
-      "image_query": "pexels:8813566",
-      "image_alt": "Zes lachende kinderen dansen samen in een park",
+      "image_query": "salsa4kids-arena-5830",
+      "article_photos": [
+        {
+          "after_block": 3,
+          "src": "/images/artikelen/2026-12-21/salsa4kids-arena-groep.webp",
+          "alt": "Kinderen en gasten staan samen op het podium voor het publiek",
+          "caption": "De kinderen op het podium in de ArenA. Beeld van Team Salsa 4 Kids."
+        }
+      ],
+      "image_alt": "Kinderen op het podium van Salsa 4 Kids naast een grote roze flamingo",
       "published": "2026-12-19",
       "event_date": "2026-12-19",
       "reader_tip": true

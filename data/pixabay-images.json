@@ -2644,15 +2644,12 @@
     "photographer": "Wald1siedel"
   },
   "2026-12-21/salsa4kids-arena": {
-    "query": "pexels:8813566",
-    "image_path": "/images/artikelen/2026-12-21/kinderen-dansen-pexels-8813566.jpg",
-    "caption": "Illustratieve foto van dansende kinderen in een park in Portugal · Kampus Production / Pexels.",
-    "page_url": "https://www.pexels.com/photo/children-dancing-at-a-park-8813566/",
-    "license_url": "https://www.pexels.com/license/",
-    "license_name": "Pexels-licentie",
-    "source": "Wikimedia Commons",
-    "width": 900,
-    "height": 607
+    "query": "salsa4kids-arena-5830",
+    "image_path": "/images/artikelen/2026-12-21/salsa4kids-arena.webp",
+    "caption": "Salsa 4 Kids in de Johan Cruijff ArenA. Beeld van Team Salsa 4 Kids.",
+    "source": "Team Salsa 4 Kids",
+    "width": 2047,
+    "height": 1365
   },
   "2026-12-21/schonere-lucht-rivm": {
     "query": "redactioneel:schonere-lucht-rivm",
