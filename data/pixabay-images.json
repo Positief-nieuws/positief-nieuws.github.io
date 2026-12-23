@@ -2738,5 +2738,109 @@
     "source": "Positief Nieuws",
     "width": 619,
     "height": 410
+  },
+  "2026-12-24/wereldtools-nieuwe-start": {
+    "query": "redactioneel:wereldtools-nieuwe-start",
+    "image_path": "/images/artikelen/2026-12-24/wereldtools-nieuwe-start.jpg",
+    "caption": "AI-illustratie van Positief Nieuws. Het beeld toont geen deelnemer of werkplaats van WereldTools.",
+    "width": 1440,
+    "height": 960
+  },
+  "2026-12-24/natuurherstel-dwingelderveld": {
+    "query": "redactioneel:natuurherstel-dwingelderveld",
+    "image_path": "/images/artikelen/2026-12-24/natuurherstel-dwingelderveld.jpg",
+    "caption": "Archiefbeeld van een gentiaanblauwtje. Foto: Rob Zweers / Wikimedia Commons (CC BY 2.0, verkleind). Licentie: https://creativecommons.org/licenses/by/2.0/",
+    "width": 1440,
+    "height": 960,
+    "page_url": "https://commons.wikimedia.org/wiki/File:Gentiaanblauwtje_-_Phengaris_alcon_(14848903723).jpg"
+  },
+  "2026-12-24/dnb-groeiraming-2026": {
+    "query": "redactioneel:dnb-groeiraming-2026",
+    "image_path": "/images/artikelen/2026-12-24/dnb-groeiraming-2026.jpg",
+    "caption": "Illustratief beeld van industrie. AI-illustratie van Positief Nieuws.",
+    "source": "Positief Nieuws",
+    "width": 1774,
+    "height": 887
+  },
+  "2026-12-24/muziek-aan-bed-kinderziekenhuis": {
+    "query": "redactioneel:muziek-aan-bed-kinderziekenhuis",
+    "image_path": "/images/artikelen/2026-12-24/muziek-aan-bed-kinderziekenhuis.jpg",
+    "caption": "Persfoto Muziek aan Bed. Foto: Foppe Schut. Voor redactioneel gebruik bij dit onderwerp vrijgegeven.",
+    "width": 1440,
+    "height": 961,
+    "page_url": "https://muziekaanbed.nl/media/"
+  },
+  "2026-12-24/rouwpost-kerstlichtjes": {
+    "query": "redactioneel:rouwpost-kerstlichtjes",
+    "image_path": "/images/artikelen/2026-12-24/rouwpost-kerstlichtjes.jpg",
+    "caption": "Het digitale kerstdorp. Beeld: Rouwpost, per e-mail vrijgegeven voor dit artikel.",
+    "width": 1440,
+    "height": 753,
+    "page_url": "https://rouwpost.com/lichtje"
+  },
+  "2026-12-24/amsterdam-minder-zwerfafval": {
+    "query": "redactioneel:amsterdam-minder-zwerfafval",
+    "pixabay_id": 9936659,
+    "image_path": "/images/artikelen/2026-12-24/amsterdam-minder-zwerfafval.jpg",
+    "page_url": "https://pixabay.com/photos/amsterdam-channels-houses-9936659/",
+    "photographer": "Rianne_SchillerMclean",
+    "tags": "Illustratief beeld; Historische Amsterdamse grachtenpanden, illustratief beeld; niet het pand uit het bericht.",
+    "width": 1280,
+    "height": 853,
+    "caption": "Illustratief Amsterdams straatbeeld. Foto: Rianne_SchillerMclean / Pixabay."
+  },
+  "2026-12-24/great-koala-national-park-open": {
+    "query": "redactioneel:great-koala-national-park-open",
+    "pixabay_id": 9960,
+    "image_path": "/images/artikelen/2026-12-24/great-koala-national-park-open.jpg",
+    "page_url": "https://pixabay.com/photos/koala-animal-sleeping-asleep-9960/",
+    "photographer": "PixelAnarchy",
+    "tags": "koala, animal, sleeping, asleep, koala bear, mammal, marsupial, wildlife, fauna, wilderness, forest, nature, koala, koala, koala, koala, koala, sleeping",
+    "width": 1280,
+    "height": 960,
+    "caption": "Illustratieve soortfoto. Foto: PixelAnarchy / Pixabay."
+  },
+  "2026-12-24/portugal-hernieuwbare-stroom-november": {
+    "query": "redactioneel:portugal-hernieuwbare-stroom-november",
+    "image_path": "/images/artikelen/2026-12-24/portugal-hernieuwbare-stroom-november.jpg",
+    "caption": "Archiefbeeld van de Serra do Alvão. Foto: Portuguese_eyes / Wikimedia Commons (CC BY-SA 2.0, verkleind). Licentie: https://creativecommons.org/licenses/by-sa/2.0/",
+    "width": 1440,
+    "height": 960,
+    "page_url": "https://commons.wikimedia.org/wiki/File:Serra_do_Alv%C3%A3o_-_Portugal_(51771002627).jpg"
+  },
+  "2026-12-24/eerste-sterren-pristine-gas": {
+    "query": "redactioneel:eerste-sterren-pristine-gas",
+    "image_path": "/images/artikelen/2026-12-24/eerste-sterren-pristine-gas.jpg",
+    "caption": "Illustratief beeld van cluster MACS0329-0211. NASA, ESA, M. Postman (STScI). Beeldbewerking: G. Kober (NASA/Catholic University of America). CC0 via NASA Hubble.",
+    "width": 1440,
+    "height": 1296,
+    "page_url": "https://commons.wikimedia.org/wiki/File:Hubble_Sees_Swarm_of_Galaxies_(55329818407).jpg"
+  },
+  "2026-12-24/borneo-bosvogels-natuurlijk-herstel": {
+    "query": "redactioneel:borneo-bosvogels-natuurlijk-herstel",
+    "image_path": "/images/artikelen/2026-12-24/borneo-bosvogels-natuurlijk-herstel.jpg",
+    "caption": "Archiefbeeld uit de Danumvallei. Foto: Mike Prince / Wikimedia Commons (CC BY 2.0, verkleind). Licentie: https://creativecommons.org/licenses/by/2.0/",
+    "width": 1440,
+    "height": 1080,
+    "page_url": "https://commons.wikimedia.org/wiki/File:Dipterocarp_Forest_at_Danum_Valley_(14181741692).jpg"
+  },
+  "2026-12-24/albanie-vn-steun-ondernemers": {
+    "query": "redactioneel:albanie-vn-steun-ondernemers",
+    "image_path": "/images/artikelen/2026-12-24/albanie-vn-steun-ondernemers.jpg",
+    "caption": "Illustratief beeld. Foto: Prahlad balaji / Wikimedia Commons (CC BY-SA 4.0, verkleind). Licentie: https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 1440,
+    "height": 1007,
+    "page_url": "https://commons.wikimedia.org/wiki/File:Olive_leaves_and_fruit.jpg"
+  },
+  "2026-12-24/vs-levensverwachting-record": {
+    "query": "redactioneel:vs-levensverwachting-record",
+    "pixabay_id": 7788342,
+    "image_path": "/images/artikelen/2026-12-24/vs-levensverwachting-record.jpg",
+    "page_url": "https://pixabay.com/photos/old-man-sea-seagulls-man-pier-7788342/",
+    "photographer": "Sara32_jabar",
+    "tags": "old man, nature, sea, seagulls, man, pier, boardwalk",
+    "width": 1280,
+    "height": 838,
+    "caption": "Illustratief beeld. Foto: Sara32_jabar / Pixabay."
   }
 }

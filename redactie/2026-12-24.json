@@ -1,0 +1,576 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-24",
+  "approved": true,
+  "approved_by": "Tom de Haas",
+  "articles": {
+    "nl:wereldtools-nieuwe-start": {
+      "source_id": "bewijs-wereldwijd",
+      "organization_id": "bewijs-wereldwijd",
+      "article_url": "https://stichtingwereldwijd.nl/wereldtools/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-23",
+      "event_date": "2026-12-23",
+      "checked_on": "2026-12-23",
+      "dates_checked": true,
+      "new_development": "WereldTools hielp dit jaar volgens projectleider Arjan Poelen 65 mensen die moeten terugkeren naar hun land van herkomst. Vrijwilligers uit Eckelrade zoeken samen met de deelnemers uit welk gereedschap ze nodig hebben om daar weer aan het werk te kunnen.",
+      "older_exception_reason": "",
+      "topic_id": "wereldtools-nieuwe-start",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://www.dienstterugkeerenvertrek.nl/ondersteuning-bij-terugkeer/herintegratieondersteuning/wereldwijd",
+        "claim": "Een kist vol gereedschap voor asielzoekers die in hun land opnieuw moeten beginnen",
+        "support": "Projectleider bevestigt op 23 december per mail 65 deelnemers, 805 totaal en 42 vrijwilligers. DTenV beschrijft de individuele voorbereiding en de maatwerkkist. De projectpagina van WereldWijd bevestigt de las- en zonnestroomtraining; DTenV noemt voorbeelden van opgestarte ondernemingen.",
+        "limitations": "Programmacijfers van de projectleider. Geen uitkomstmeting van bedrijven; deelnemer geanonimiseerd.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "AI-illustratie van Positief Nieuws. Het beeld toont geen deelnemer of werkplaats van WereldTools."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op bron-URL, onderwerp, titel en kernfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "WereldTools hielp dit jaar volgens projectleider Arjan Poelen 65 mensen die moeten terugkeren naar hun land van herkomst. Vrijwilligers uit Eckelrade zoeken samen met de deelnemers uit welk gereedschap ze nodig hebben om daar weer aan het werk te kunnen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:natuurherstel-dwingelderveld": {
+      "source_id": "nos",
+      "organization_id": "nos",
+      "article_url": "https://nos.nl/artikel/2644993-dankzij-natuurherstel-komen-vlinders-terug-naar-drenthe-tranen-in-ogen",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "dates_checked": true,
+      "new_development": "Op de natte heide van het Dwingelderveld vond een beheerder van Natuurmonumenten dit jaar 59.000 eitjes van het gentiaanblauwtje. Bij een eerdere recordtelling waren het er 29.000. Jaren werk aan de waterhuishouding heeft de zeldzame vlinder meer geschikte plekken gegeven om eitjes af te zetten.",
+      "older_exception_reason": "",
+      "topic_id": "natuurherstel-dwingelderveld",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://nos.nl/artikel/2644993-dankzij-natuurherstel-komen-vlinders-terug-naar-drenthe-tranen-in-ogen",
+        "claim": "Natuurherstel op het Dwingelderveld levert 59.000 eitjes van een zeldzame vlinder op",
+        "support": "NOS en RTV Drenthe rapporteren de telling en citeren de betrokken beheerder/ecoloog; de Vlinderstichting bevestigt de ecologie van de soort.",
+        "limitations": "Lokale eitjestelling, geen schatting van landelijke populatie of volwassen vlinders.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Archiefbeeld van een gentiaanblauwtje. Foto: Rob Zweers / Wikimedia Commons (CC BY 2.0, verkleind). Licentie: https://creativecommons.org/licenses/by/2.0/ https://commons.wikimedia.org/wiki/File:Gentiaanblauwtje_-_Phengaris_alcon_(14848903723).jpg"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op bron-URL, onderwerp, titel en kernfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Op de natte heide van het Dwingelderveld vond een beheerder van Natuurmonumenten dit jaar 59.000 eitjes van het gentiaanblauwtje. Bij een eerdere recordtelling waren het er 29.000. Jaren werk aan de waterhuishouding heeft de zeldzame vlinder meer geschikte plekken gegeven om eitjes af te zetten.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:dnb-groeiraming-2026": {
+      "source_id": "bewijs-dnb",
+      "organization_id": "bewijs-dnb",
+      "article_url": "https://www.dnb.nl/publicaties/publicaties-dnb/eov/najaarsraming-2026/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-18",
+      "event_date": "2026-12-18",
+      "checked_on": "2026-12-23",
+      "dates_checked": true,
+      "new_development": "De Nederlandsche Bank verwacht dat de Nederlandse economie in 2026 met 1,8 procent groeit. In juni ging de centrale bank nog uit van 0,8 procent. Vooral de uitvoer viel mee, terwijl huishoudens ook meer uitgaven dan eerder gedacht.",
+      "older_exception_reason": "",
+      "topic_id": "dnb-groeiraming-2026",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://www.dnb.nl/publicaties/publicaties-dnb/eov/najaarsraming-2026/",
+        "claim": "DNB verwacht ruim twee keer zoveel economische groei als in juni",
+        "support": "DNB noemt 1,8% bbp-groei, 1,0 procentpunt boven juni. Uitvoer verklaart circa driekwart van de meevaller.",
+        "limitations": "Najaarsraming op basis van informatie tot 27 november. Koopkracht valt niet rechtstreeks uit bbp af te leiden.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "Illustratief beeld van industrie. AI-illustratie van Positief Nieuws."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op bron-URL, onderwerp, titel en kernfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De Nederlandsche Bank verwacht dat de Nederlandse economie in 2026 met 1,8 procent groeit. In juni ging de centrale bank nog uit van 0,8 procent. Vooral de uitvoer viel mee, terwijl huishoudens ook meer uitgaven dan eerder gedacht.",
+      "scores": {
+        "positive_value": 1,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:muziek-aan-bed-kinderziekenhuis": {
+      "source_id": "bewijs-muziek-aan-bed",
+      "organization_id": "bewijs-muziek-aan-bed",
+      "article_url": "https://muziekaanbed.nl/media/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "dates_checked": true,
+      "new_development": "Musici van Muziek aan Bed brengen livemuziek naar mensen die zelf moeilijk naar een concert kunnen, onder meer naar kinderen in het ziekenhuis. De stichting komt voor 2026 uit op 146 muzikale dagdelen als alle bezoeken tot en met 31 december doorgaan.",
+      "older_exception_reason": "",
+      "topic_id": "muziek-aan-bed-kinderziekenhuis",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://muziekaanbed.nl/media/",
+        "claim": "Muzikanten geven kinderen in het ziekenhuis een concert aan bed",
+        "support": "Femke de Caluwé bevestigt per e-mail dat de 146 dagdelen kinderziekenhuizen betreffen en geplande dagen tot eind december omvatten. Bijna 6.000 is een schatting met mogelijke herhaalbezoeken. De FAQ bevestigt de speelwijze, opleiding, tijdsduur en bekostiging. De cijfers per dagdeel komen uit de mail van 22 december.",
+        "limitations": "Inschatting door de stichting. Geen telling van unieke kinderen of medisch effect.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Persfoto Muziek aan Bed. Foto: Foppe Schut. Voor redactioneel gebruik bij dit onderwerp vrijgegeven. https://muziekaanbed.nl/media/ Aanvullend beeld: Foto: Foppe Schut / Muziek aan Bed. Persfoto."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op bron-URL, onderwerp, titel en kernfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Musici van Muziek aan Bed brengen livemuziek naar mensen die zelf moeilijk naar een concert kunnen, onder meer naar kinderen in het ziekenhuis. De stichting komt voor 2026 uit op 146 muzikale dagdelen als alle bezoeken tot en met 31 december doorgaan.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:rouwpost-kerstlichtjes": {
+      "source_id": "bewijs-rouwpost",
+      "organization_id": "bewijs-rouwpost",
+      "article_url": "https://rouwpost.com/lichtje",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-23",
+      "event_date": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "dates_checked": true,
+      "new_development": "Wie rond kerst iemand mist, kan in het digitale kerstdorp van Rouwpost gratis een lichtje aansteken. Volgens de initiatiefnemer brandden er na één dag al meer dan honderd.",
+      "older_exception_reason": "",
+      "topic_id": "rouwpost-kerstlichtjes",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://rouwpost.com/lichtje",
+        "claim": "Meer dan honderd kerstlichtjes branden online voor mensen die worden gemist",
+        "support": "Nordy van Donk bevestigt lancering op 22 december en meer dan honderd kaarsjes op 23 december. De actiepagina is de directe lezersroute.",
+        "limitations": "Aantal volgens de initiatiefnemer. Het aantal lichtjes is geen bereik- of effectmeting.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Het digitale kerstdorp. Beeld: Rouwpost, per e-mail vrijgegeven voor dit artikel. https://rouwpost.com/lichtje Aanvullend beeld: Beeld: Rouwpost. Vrijgegeven voor dit artikel."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op bron-URL, onderwerp, titel en kernfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Wie rond kerst iemand mist, kan in het digitale kerstdorp van Rouwpost gratis een lichtje aansteken. Volgens de initiatiefnemer brandden er na één dag al meer dan honderd.",
+      "scores": {
+        "positive_value": 1,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:amsterdam-minder-zwerfafval": {
+      "source_id": "bewijs-gemeente-amsterdam",
+      "organization_id": "bewijs-gemeente-amsterdam",
+      "article_url": "https://www.amsterdam.nl/minder-prullenbakken-voor-een-schonere-stad",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "dates_checked": true,
+      "new_development": "Amsterdam zag op geselecteerde plekken minder rommel op straat nadat het daar prullenbakken weghaalde. De gemeente verwijderde tussen september 2025 en september 2026 ongeveer 1.550 straatbakken en wil sinds december op meer plekken bekijken waar een bak weg kan.",
+      "older_exception_reason": "",
+      "topic_id": "amsterdam-minder-zwerfafval",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://www.amsterdam.nl/minder-prullenbakken-voor-een-schonere-stad",
+        "claim": "Minder zwerfafval op Amsterdamse plekken waar prullenbakken verdwenen",
+        "support": "De gemeente bevestigt verwijdering per locatie en noemt voorbeelden van locaties die schoner bleven. In het Noorderpark zijn ook bakken teruggezet.",
+        "limitations": "Plaatselijke waarneming. Geen experimenteel bewijs of stadsbrede daling.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "Illustratief Amsterdams straatbeeld. Foto: Rianne_SchillerMclean / Pixabay. https://pixabay.com/photos/amsterdam-channels-houses-9936659/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op bron-URL, onderwerp, titel en kernfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Amsterdam zag op geselecteerde plekken minder rommel op straat nadat het daar prullenbakken weghaalde. De gemeente verwijderde tussen september 2025 en september 2026 ongeveer 1.550 straatbakken en wil sinds december op meer plekken bekijken waar een bak weg kan.",
+      "scores": {
+        "positive_value": 1,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:great-koala-national-park-open": {
+      "source_id": "bewijs-destination-nsw",
+      "organization_id": "bewijs-destination-nsw",
+      "article_url": "https://www.destinationnsw.com.au/newsroom/great-koala-national-park-opens-to-protect-wildlife-and-welcome-visitors?lid=8n9fvwii6nfb",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-05",
+      "event_date": "2026-12-05",
+      "checked_on": "2026-12-23",
+      "dates_checked": true,
+      "new_development": "Het Great Koala National Park is officieel open aan de oostkust van Australië. New South Wales voegt ruim 178.000 hectare nieuw beschermd land toe aan een netwerk van bestaande reservaten. In dat landschap leven naar schatting zo’n 12.000 koala’s.",
+      "older_exception_reason": "De officiële opening is een nieuw feit tegenover de berichtgeving in november over het besluit. De schaal en betekenis voor leefgebied rechtvaardigen opname.",
+      "topic_id": "australie-nationaal-koalapark",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://www.nsw.gov.au/ministerial-releases/great-koala-national-park-created",
+        "claim": "Australië opent nationaal park voor het leefgebied van zo’n 12.000 koala’s",
+        "support": "Destination NSW en ABC bevestigen de officiële opening op 5 december. NSW-wetgever geeft 178.000 hectare nieuw beschermd gebied en circa 12.000 koala’s.",
+        "limitations": "Openingsbericht is ouder; aantallen zijn leefgebiedschattingen, geen populatiegroei.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "Illustratieve soortfoto. Foto: PixelAnarchy / Pixabay. https://pixabay.com/photos/koala-animal-sleeping-asleep-9960/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "2 november behandelde de stap richting het park.",
+        "new_fact": "Het park is op 5 december daadwerkelijk geopend voor bezoekers."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Het Great Koala National Park is officieel open aan de oostkust van Australië. New South Wales voegt ruim 178.000 hectare nieuw beschermd land toe aan een netwerk van bestaande reservaten. In dat landschap leven naar schatting zo’n 12.000 koala’s.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 0,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:portugal-hernieuwbare-stroom-november": {
+      "source_id": "euronews",
+      "organization_id": "euronews",
+      "article_url": "https://www.euronews.com/2026/12/14/portugal-generates-over-75-of-november-electricity-from-renewable-sources",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-14",
+      "event_date": "2026-11-30",
+      "checked_on": "2026-12-23",
+      "dates_checked": true,
+      "new_development": "In november kwam ruim driekwart van de binnenlandse elektriciteitsproductie in Portugal uit hernieuwbare bronnen. Vooral wind leverde veel stroom. Volgens netbeheerder REN dekte hernieuwbare opwek ongeveer twee derde van het Portugese stroomverbruik in dezelfde maand.",
+      "older_exception_reason": "De redactie koos dit maandresultaat voor de kersteditie. Het productieaandeel toont op concrete schaal de bijdrage van wind en andere bronnen.",
+      "topic_id": "portugal-hernieuwbare-stroom-november",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://datahub.ren.pt/pt/eletricidade/balanco-mensal",
+        "claim": "Portugal wekte in november ruim driekwart van zijn stroom op uit hernieuwbare bronnen",
+        "support": "Euronews meldt ruim 75% van de productie. REN rapporteert 66% van het verbruik: 33 wind, 21 waterkracht, 7 zon en 5 biomassa, en een netto-importsaldo van 22%.",
+        "limitations": "Productie en verbruik hebben verschillende noemers. Het betreft één maand.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Archiefbeeld van de Serra do Alvão. Foto: Portuguese_eyes / Wikimedia Commons (CC BY-SA 2.0, verkleind). Licentie: https://creativecommons.org/licenses/by-sa/2.0/ https://commons.wikimedia.org/wiki/File:Serra_do_Alv%C3%A3o_-_Portugal_(51771002627).jpg"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op bron-URL, onderwerp, titel en kernfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "In november kwam ruim driekwart van de binnenlandse elektriciteitsproductie in Portugal uit hernieuwbare bronnen. Vooral wind leverde veel stroom. Volgens netbeheerder REN dekte hernieuwbare opwek ongeveer twee derde van het Portugese stroomverbruik in dezelfde maand.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 0,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:eerste-sterren-pristine-gas": {
+      "source_id": "bewijs-nsf",
+      "organization_id": "bewijs-nsf",
+      "article_url": "https://www.nsf.gov/mps/updates/galaxy-filled-chemical-stuff-early-universe-found",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-18",
+      "event_date": "2026-12-16",
+      "checked_on": "2026-12-23",
+      "dates_checked": true,
+      "new_development": "Sterrenkundigen vonden in een klein, ver sterrenstelsel gas met uitzonderlijk weinig koolstof en zuurstof. Daarmee kunnen ze toetsen onder welke omstandigheden de eerste sterren ontstonden. Ze kijken terug naar een tijd waarin het heelal nog maar ongeveer een miljard jaar oud was.",
+      "older_exception_reason": "",
+      "topic_id": "eerste-sterren-pristine-gas",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://arxiv.org/abs/2610.16509",
+        "claim": "Een klein sterrenstelsel helpt verklaren hoe de eerste sterren ontstonden",
+        "support": "NSF beschrijft de Gemini-metingen van lage koolstof- en zuurstofgehalten; auteurs beschrijven in de studie hoe dit stervorming beïnvloedt.",
+        "limitations": "Geen waarneming van de eerste sterren zelf. De chemische samenstelling biedt een toets voor modellen.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld van cluster MACS0329-0211. NASA, ESA, M. Postman (STScI). Beeldbewerking: G. Kober (NASA/Catholic University of America). CC0 via NASA Hubble. https://commons.wikimedia.org/wiki/File:Hubble_Sees_Swarm_of_Galaxies_(55329818407).jpg"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op bron-URL, onderwerp, titel en kernfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Sterrenkundigen vonden in een klein, ver sterrenstelsel gas met uitzonderlijk weinig koolstof en zuurstof. Daarmee kunnen ze toetsen onder welke omstandigheden de eerste sterren ontstonden. Ze kijken terug naar een tijd waarin het heelal nog maar ongeveer een miljard jaar oud was.",
+      "scores": {
+        "positive_value": 1,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 2
+      }
+    },
+    "int:borneo-bosvogels-natuurlijk-herstel": {
+      "source_id": "mongabay",
+      "organization_id": "mongabay",
+      "article_url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.70607",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-17",
+      "event_date": "2026-12-17",
+      "checked_on": "2026-12-23",
+      "dates_checked": true,
+      "new_development": "In delen van Maleisisch Borneo herstelden bosvogels beter in gekapt bos dat vanzelf mocht aangroeien dan in bos waar beheerders bomen plantten en klimplanten wegsneden. Onderzoekers vergeleken meer dan twintig jaar aan vogeltellingen voor 171 soorten.",
+      "older_exception_reason": "",
+      "topic_id": "borneo-bosvogels-natuurlijk-herstel",
+      "doi": "10.1111/1365-2664.70607",
+      "evidence": {
+        "primary_url": "https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2664.70607",
+        "claim": "Op Borneo vinden bosvogels hun weg terug waar het bos vanzelf aangroeit",
+        "support": "Studie vergelijkt aanwezigheid van 171 vogelsoorten in oud bos, spontaan hersteld bos en actief hersteld bos; Mongabay sprak de hoofdauteur en duidt de publicatie.",
+        "limitations": "Dit geldt voor de onderzochte percelen en soorten. Actief herstel kan andere doelen dienen.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Archiefbeeld uit de Danumvallei. Foto: Mike Prince / Wikimedia Commons (CC BY 2.0, verkleind). Licentie: https://creativecommons.org/licenses/by/2.0/ https://commons.wikimedia.org/wiki/File:Dipterocarp_Forest_at_Danum_Valley_(14181741692).jpg"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op bron-URL, onderwerp, titel en kernfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "In delen van Maleisisch Borneo herstelden bosvogels beter in gekapt bos dat vanzelf mocht aangroeien dan in bos waar beheerders bomen plantten en klimplanten wegsneden. Onderzoekers vergeleken meer dan twintig jaar aan vogeltellingen voor 171 soorten.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 1,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:albanie-vn-steun-ondernemers": {
+      "source_id": "undp",
+      "organization_id": "undp",
+      "article_url": "https://www.undp.org/albania/stories/belsh-global-markets-how-undp-helps-local-businesses-grow",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-23",
+      "event_date": "2026-12-23",
+      "checked_on": "2026-12-23",
+      "dates_checked": true,
+      "new_development": "Het VN-ontwikkelingsprogramma heeft 24 bedrijven in twee Albanese gemeenten geholpen hun productie of verkoop aan te pakken. Volgens UNDP brachten ondernemers samen circa 470.000 euro aan private investeringen in. Een olijfoliebedrijf in Belsh laat zien wat ondernemers met die ondersteuning kunnen doen.",
+      "older_exception_reason": "",
+      "topic_id": "albanie-vn-steun-ondernemers",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://www.undp.org/albania/stories/belsh-global-markets-how-undp-helps-local-businesses-grow",
+        "claim": "Met VN-steun investeren 24 Albanese bedrijven in vernieuwing",
+        "support": "UNDP meldt 24 bedrijven in Belsh en Lushnjë, circa €470.000 private co-investering en meer dan 700 telers rond Jolla Olive Oil.",
+        "limitations": "De uitvoerder rapporteert zelf. Co-investeringen zijn geen causale effectmeting.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld. Foto: Prahlad balaji / Wikimedia Commons (CC BY-SA 4.0, verkleind). Licentie: https://creativecommons.org/licenses/by-sa/4.0/ https://commons.wikimedia.org/wiki/File:Olive_leaves_and_fruit.jpg"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op bron-URL, onderwerp, titel en kernfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Het VN-ontwikkelingsprogramma heeft 24 bedrijven in twee Albanese gemeenten geholpen hun productie of verkoop aan te pakken. Volgens UNDP brachten ondernemers samen circa 470.000 euro aan private investeringen in. Een olijfoliebedrijf in Belsh laat zien wat ondernemers met die ondersteuning kunnen doen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 1
+      }
+    },
+    "int:vs-levensverwachting-record": {
+      "source_id": "bewijs-cdc",
+      "organization_id": "bewijs-cdc",
+      "article_url": "https://www.cdc.gov/nchs/pressroom/releases/20261217.html",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-17",
+      "event_date": "2025-12-31",
+      "checked_on": "2026-12-23",
+      "dates_checked": true,
+      "new_development": "De levensverwachting bij geboorte in de Verenigde Staten bereikte in 2025 een record van 79,3 jaar. Dat blijkt uit definitieve Amerikaanse sterftecijfers. Het totale sterftecijfer daalde en er stierven ook minder mensen aan een overdosis.",
+      "older_exception_reason": "",
+      "topic_id": "vs-levensverwachting-record",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://www.cdc.gov/nchs/pressroom/releases/20261217.html",
+        "claim": "Amerikanen leven langer dan ooit en minder mensen overlijden door een overdosis",
+        "support": "CDC publiceerde definitieve sterftecijfers voor 2025: 79,3 jaar, tegenover 79,0 in 2024. De leeftijdsgecorrigeerde sterfte daalde 4,5% en sterfte door overdosis daalde.",
+        "limitations": "Periodelevensverwachting is een bevolkingsmaat en zegt niets over individuele levensduur.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "Illustratief beeld. Foto: Sara32_jabar / Pixabay. https://pixabay.com/photos/old-man-sea-seagulls-man-pier-7788342/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Archief gecontroleerd op bron-URL, onderwerp, titel en kernfeit."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De levensverwachting bij geboorte in de Verenigde Staten bereikte in 2025 een record van 79,3 jaar. Dat blijkt uit definitieve Amerikaanse sterftecijfers. Het totale sterftecijfer daalde en er stierven ook minder mensen aan een overdosis.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 1,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "headlines:0": {
+      "source_id": "nos",
+      "organization_id": "nos",
+      "article_url": "https://nos.nl/artikel/2645135-eerst-zien-dan-geloven-in-kyiv-overheerst-wantrouwen-rond-kerstbestand",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-23",
+      "event_date": "2026-12-23",
+      "checked_on": "2026-12-23",
+      "dates_checked": true,
+      "topic_id": "kyiv-kerstbestand",
+      "evidence": {
+        "primary_url": "https://nos.nl/artikel/2645135-eerst-zien-dan-geloven-in-kyiv-overheerst-wantrouwen-rond-kerstbestand",
+        "claim": "In Kyiv overheerst scepsis rond berichten over een kerstbestand",
+        "support": "Inwoners van Kyiv reageren terughoudend op berichten over een mogelijke gevechtspauze. NOS sprak met hen over hun verwachtingen rond kerst.",
+        "limitations": "Er is geen bevestigd kerstbestand.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Geen eerder opgenomen bericht met dit nieuwsfeit in het editiearchief."
+      }
+    },
+    "headlines:1": {
+      "source_id": "bewijs-consumentenbond",
+      "organization_id": "bewijs-consumentenbond",
+      "article_url": "https://www.consumentenbond.nl/nieuws/2026/jaarafrekening-energie-te-ingewikkeld-en-onvolledig",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "dates_checked": true,
+      "topic_id": "energie-jaarafrekening",
+      "evidence": {
+        "primary_url": "https://www.consumentenbond.nl/nieuws/2026/jaarafrekening-energie-te-ingewikkeld-en-onvolledig",
+        "claim": "Consumentenbond vindt energienota’s onvolledig en lastig te lezen",
+        "support": "Bij geen van de dertien onderzochte leveranciers stond alle verplichte informatie op de eerste pagina. Negen leveranciers zeggen volgens de bond dat ze verbeteringen voorbereiden.",
+        "limitations": "Onderzoek betreft dertien leveranciers en een panelenquête.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Geen eerder opgenomen bericht met dit nieuwsfeit in het editiearchief."
+      }
+    },
+    "headlines:2": {
+      "source_id": "bewijs-anp-wnl",
+      "organization_id": "bewijs-anp-wnl",
+      "article_url": "https://wnl.tv/2026/12/23/hof-verplicht-staat-om-ghaith-te-helpen-naar-nederland-te-komen",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-23",
+      "event_date": "2026-12-23",
+      "checked_on": "2026-12-23",
+      "dates_checked": true,
+      "topic_id": "hof-ghaith-gaza",
+      "evidence": {
+        "primary_url": "https://wnl.tv/2026/12/23/hof-verplicht-staat-om-ghaith-te-helpen-naar-nederland-te-komen",
+        "claim": "Hof verplicht Staat om Ghaith uit Gaza te helpen voor hartoperatie",
+        "support": "De Nederlandse Staat moet de zesjarige Ghaith en zijn gezin helpen naar Nederland te komen. Het gerechtshof in Den Haag deed een deeluitspraak. Over de andere appellanten volgt later een uitspraak.",
+        "limitations": "Deze deeluitspraak geldt voor dit gezin.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Geen eerder opgenomen bericht met dit nieuwsfeit in het editiearchief."
+      }
+    }
+  },
+  "news_sha256": "6a6522f9d36fc2e4e3357ad1f11c1a3e5b4fb6bd4f42a827dfc25d036a2e2527",
+  "early_release": {
+    "authorized_on": "2026-12-23",
+    "authorized_by": "Tom de Haas",
+    "news_sha256": "6a6522f9d36fc2e4e3357ad1f11c1a3e5b4fb6bd4f42a827dfc25d036a2e2527"
+  }
+}

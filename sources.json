@@ -5783,6 +5783,186 @@
       "limitations": "Zie bewijsdossier per artikel.",
       "register_ids": [],
       "channels": []
+    },
+    {
+      "source_id": "bewijs-wereldwijd",
+      "organization_id": "bewijs-wereldwijd",
+      "name": "WereldWijd",
+      "website": "https://stichtingwereldwijd.nl/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "institution",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-dnb",
+      "organization_id": "bewijs-dnb",
+      "name": "De Nederlandsche Bank",
+      "website": "https://www.dnb.nl/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "institution",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-muziek-aan-bed",
+      "organization_id": "bewijs-muziek-aan-bed",
+      "name": "Muziek aan Bed",
+      "website": "https://muziekaanbed.nl/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "institution",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-rouwpost",
+      "organization_id": "bewijs-rouwpost",
+      "name": "Rouwpost",
+      "website": "https://rouwpost.com/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "institution",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-gemeente-amsterdam",
+      "organization_id": "bewijs-gemeente-amsterdam",
+      "name": "Gemeente Amsterdam",
+      "website": "https://www.amsterdam.nl/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "institution",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-destination-nsw",
+      "organization_id": "bewijs-destination-nsw",
+      "name": "Destination NSW",
+      "website": "https://www.destinationnsw.com.au/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "int",
+      "source_type": "institution",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-nsf",
+      "organization_id": "bewijs-nsf",
+      "name": "National Science Foundation",
+      "website": "https://www.nsf.gov/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "int",
+      "source_type": "institution",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-cdc",
+      "organization_id": "bewijs-cdc",
+      "name": "CDC",
+      "website": "https://www.cdc.gov/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "int",
+      "source_type": "institution",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-consumentenbond",
+      "organization_id": "bewijs-consumentenbond",
+      "name": "Consumentenbond",
+      "website": "https://www.consumentenbond.nl/",
+      "category": "B",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "journalism",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-anp-wnl",
+      "organization_id": "bewijs-anp-wnl",
+      "name": "ANP via WNL",
+      "website": "https://wnl.tv/",
+      "category": "B",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "journalism",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
     }
   ]
 }
