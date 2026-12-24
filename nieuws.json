@@ -22,9 +22,11 @@
         "Een timmerman heeft weinig aan een standaardpakket met spullen voor een fietsenmaker. Daarom begint WereldTools met een gesprek over het vak van de deelnemer en wat diegene in het land van herkomst wil opbouwen. Samen bekijken ze welke materialen daar al te vinden zijn en wat ze vanuit Nederland kunnen meegeven. De Dienst Terugkeer en Vertrek noemt onder meer een garage, een naaiatelier en een timmerwerkplaats als voorbeelden van bedrijven die deelnemers zijn begonnen.",
         "In de werkplaats in Eckelrade maken vrijwilligers veel van de ingezamelde spullen weer bruikbaar. De kist kan naast handgereedschap ook kleine machines en andere benodigdheden bevatten. Waar tweedehands materiaal ontbreekt, kan de stichting nieuwe spullen aanvullen. WereldTools biedt terugkeerders ook twee korte trainingen aan: lassen en het installeren van systemen voor zonnestroom. Welke hulp iemand krijgt, hangt af van het plan voor na terugkeer.",
         {
-          "h2": "In Ghana ging een kistenmaker verder met zijn vak"
+          "h2": "Kwabena maakt in Ghana weer doodskisten"
         },
-        "Projectleider Arjan Poelen vertelt over een deelnemer die na zijn terugkeer in Ghana met zijn zoon verderging als kistenmaker. Dat voorbeeld laat zien wat de hulp oplevert in het dagelijks leven: wie zijn vak al kent, kan met passend gereedschap weer producten maken en proberen er inkomsten mee te verdienen. Een kist kan zo een eerste praktische drempel wegnemen op een moment waarop iemand veel opnieuw moet regelen.",
+        "Begin juni kwam Kwabena via de Internationale Organisatie voor Migratie in contact met WereldTools, vertelt projectleider Arjan Poelen. Hij overwoog terug te keren naar Ghana, waar hij eerder als doodskistenmaker had gewerkt. Hij wilde zijn oude vak weer oppakken, een eigen bedrijf beginnen en zijn zoon het vak leren.",
+        "In Eckelrade koos Kwabena samen met de medewerkers gereedschappen en materialen voor houtbewerking uit, van grote zagen tot kleine vijlen. Hij nam ook een naaimachine mee om de binnenbekleding van de kisten zelf te kunnen maken.",
+        "Op 15 juni keerde Kwabena terug naar Ghana. Acht weken later arriveerden zijn gereedschappen en materialen. Begin oktober ontving de stichting foto's van de eerste doodskisten die hij inmiddels samen met zijn zoon had gemaakt. Daarmee kreeg zijn plan een concreet vervolg.",
         {
           "h2": "Wat 42 vrijwilligers mogelijk maken"
         },
@@ -40,7 +42,21 @@
       "event_date": "2026-12-23",
       "reader_tip": true,
       "image_query": "redactioneel:wereldtools-nieuwe-start",
-      "image_alt": "Een houten kist met handgereedschap in een werkplaats"
+      "image_alt": "Een houten kist met handgereedschap in een werkplaats",
+      "article_photos": [
+        {
+          "src": "/images/artikelen/2026-12-24/wereldtools-kwabena.jpg",
+          "alt": "Kwabena naast de krat met zijn gereedschappen",
+          "caption": "Kwabena bij de aangekomen gereedschapskist. Foto: Stichting WereldWijd.",
+          "after_block": 6
+        },
+        {
+          "src": "/images/artikelen/2026-12-24/wereldtools-doodskisten.jpg",
+          "alt": "Houten doodskist gemaakt in Ghana",
+          "caption": "Een van de doodskisten die Kwabena en zijn zoon maakten. Foto: Stichting WereldWijd.",
+          "after_block": 7
+        }
+      ]
     },
     {
       "title": "Natuurherstel op het Dwingelderveld levert 59.000 eitjes van een zeldzame vlinder op",
