@@ -22,4 +22,12 @@ html body.pn-home #today-view .signup, html body:not(.pn-home) .support-card, ht
 }
 @keyframes pn-winter-drift { from { background-position: 0 0,0 0; } to { background-position: 0 193px,0 277px; } }
 @media (prefers-reduced-motion: reduce) { html body::before,html body::after { animation: none; } }
+
+/* Christmas hat on the sun mark; no changes to the logo asset or header layout. */
+html .site-header .brand { position: relative; }
+html .site-header .brand::before {
+  content: ""; position: absolute; width: 30px; height: 24px; left: 0; top: -10px;
+  background: url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2036%2028%22%3E%3Cpath%20d%3D%22M5%2019C7%208%2015%201%2024%203c6%201%209%206%208%2013l-5-3-1%208Z%22%20fill%3D%22%23c92f39%22%20stroke%3D%22%23a7242d%22%20stroke-width%3D%22.8%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M23%204c4%202%206%205%205%209l-3%205-2-2c2-5%202-9%200-12Z%22%20fill%3D%22%23a7242d%22%20opacity%3D%22.6%22%2F%3E%3Cpath%20d%3D%22M5%2017c7-1%2014%200%2022%203%202%201%202%205-1%205L4%2022c-3-1-2-5%201-5Z%22%20fill%3D%22%23fffdf8%22%20stroke%3D%22%23d8ddd8%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2215%22%20r%3D%223.5%22%20fill%3D%22%23fffdf8%22%20stroke%3D%22%23d8ddd8%22%20stroke-width%3D%22.9%22%2F%3E%3C%2Fsvg%3E") center / contain no-repeat;
+  pointer-events: none; z-index: 1;
+}
 /* End PN winter season. */
