@@ -393,6 +393,11 @@ body :is(.article-thumb, .article-figure-media, .hero-photo, .side-card img,
   margin-bottom: 0;
 }
 
+/* Give the main homepage headline a slightly lighter weight than other article titles. */
+#today-view .homepage-top .hero-card .article-title {
+  font-weight: 750;
+}
+
 /* Match the reader-discovery frame to other editorial sections. */
 body .pn-reader-discoveries {
   border-radius: var(--pn-frame-radius) !important;
