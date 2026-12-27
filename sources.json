@@ -5963,6 +5963,114 @@
       "limitations": "Zie bewijsdossier per artikel.",
       "register_ids": [],
       "channels": []
+    },
+    {
+      "source_id": "bewijs-npo-roos",
+      "organization_id": "bewijs-npo-roos",
+      "name": "NPO Radio 1 en De Gelderlander",
+      "website": "https://www.nporadio1.nl/",
+      "category": "B",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "journalism",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-wec",
+      "organization_id": "bewijs-wec",
+      "name": "Werelderfgoedcentrum Waddenzee en ANP",
+      "website": "https://ontdekwec.nl/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "institution",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-rijnmond-kelderleague",
+      "organization_id": "bewijs-rijnmond-kelderleague",
+      "name": "Rijnmond en SCO ’63",
+      "website": "https://rotterdam.headliner.nl/",
+      "category": "B",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "journalism",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-gds-anre",
+      "organization_id": "bewijs-gds-anre",
+      "name": "Gazeta de Sud op basis van ANRE",
+      "website": "https://www.gds.ro/",
+      "category": "B",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "int",
+      "source_type": "journalism",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-seattle-childrens",
+      "organization_id": "bewijs-seattle-childrens",
+      "name": "Seattle Children’s Research Institute",
+      "website": "https://www.seattlechildrens.org/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "int",
+      "source_type": "institution",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-prorail",
+      "organization_id": "bewijs-prorail",
+      "name": "ProRail",
+      "website": "https://www.prorail.nl/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "institution",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
     }
   ]
 }

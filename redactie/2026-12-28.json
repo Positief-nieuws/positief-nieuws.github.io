@@ -1,0 +1,580 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-28",
+  "approved": true,
+  "approved_by": "Tom de Haas",
+  "articles": {
+    "nl:roos-vertrouwen-gastvrijheid": {
+      "source_id": "bewijs-npo-roos",
+      "organization_id": "bewijs-npo-roos",
+      "article_url": "https://www.nporadio1.nl/podcasts/de-nacht-van/149502/mag-ik-bij-jou-slapen-roos-van-de-plassche-liep-door-alle-342-gemeenten-op-zoek-naar-de-ander",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-25",
+      "event_date": "2026-12-25",
+      "checked_on": "2026-12-27",
+      "dates_checked": true,
+      "new_development": "Wat gebeurt er als je voor een slaapplaats bij een onbekende aanbelt? Roos van de Plassche wilde weten hoeveel mensen daarvoor hun deur openen. Ze legde ruim 5.000 kilometer af, bezocht alle 342 Nederlandse gemeenten en liep haar laatste kilometers met onder anderen mensen die haar onderweg hadden ontvangen.",
+      "older_exception_reason": "",
+      "topic_id": "roos-vertrouwen-gastvrijheid",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://www.nporadio1.nl/podcasts/de-nacht-van/149502/mag-ik-bij-jou-slapen-roos-van-de-plassche-liep-door-alle-342-gemeenten-op-zoek-naar-de-ander",
+        "claim": "Roos ging op zoek naar vertrouwen en vond gastvrijheid achter Nederlandse voordeuren",
+        "support": "NPO Radio 1 interviewde Roos over de route en haar aanpak. Haar reisverslag beschrijft het doel. De Gelderlander bevestigt de afloop en meer dan 5.000 km.",
+        "limitations": "Persoonlijk project. De uitkomst is geen landelijke meting; beeldrechten op deelnemersfoto niet bevestigd.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "AI-illustratie van Positief Nieuws. Het beeld toont geen adres van de wandeltocht."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met het PN-archief naar bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Wat gebeurt er als je voor een slaapplaats bij een onbekende aanbelt? Roos van de Plassche wilde weten hoeveel mensen daarvoor hun deur openen. Ze legde ruim 5.000 kilometer af, bezocht alle 342 Nederlandse gemeenten en liep haar laatste kilometers met onder anderen mensen die haar onderweg hadden ontvangen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:serious-request-kinderbrandwondenzorg": {
+      "source_id": "nos",
+      "organization_id": "nos",
+      "article_url": "https://nos.nl/artikel/2645270-3fm-serious-request-breekt-opnieuw-record-18-6-miljoen-voor-brandwonden-stichting",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "checked_on": "2026-12-27",
+      "dates_checked": true,
+      "new_development": "3FM Serious Request maakte op kerstavond een recordstand van ruim 18,6 miljoen euro bekend voor de Nederlandse Brandwonden Stichting. Met de opbrengst wil de stichting onder meer een kinderbrandwondencentrum in Beverwijk helpen realiseren.",
+      "older_exception_reason": "",
+      "topic_id": "serious-request-kinderbrandwondenzorg",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://brandwondenstichting.nl/nieuws/wijnand-barend-en-nellie-gaan-het-glazen-huis-in-voor-3fm-serious-request-2026/",
+        "claim": "Recordopbrengst van € 18,6 miljoen geeft kinderbrandwondenzorg een impuls",
+        "support": "NOS rapporteert de recordstand van kerstavond. De stichting beschrijft bestemming en centrumplannen.",
+        "limitations": "Opbrengst bekendgemaakt. Een nieuw centrum en zorguitkomsten volgen nog.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "Illustratief beeld van een ziekenhuis. Foto: fernandozhiminaicela / Pixabay. https://pixabay.com/photos/treatment-hospital-clinic-medicine-4099432/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met het PN-archief naar bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "3FM Serious Request maakte op kerstavond een recordstand van ruim 18,6 miljoen euro bekend voor de Nederlandse Brandwonden Stichting. Met de opbrengst wil de stichting onder meer een kinderbrandwondencentrum in Beverwijk helpen realiseren.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:buddy-to-buddy-integratie": {
+      "source_id": "nos",
+      "organization_id": "nos",
+      "article_url": "https://nos.nl/artikel/2645433-meer-nederlanders-worden-buddy-van-vluchtelingen-integratie-begint-bij-contact",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-26",
+      "event_date": "2026-12-26",
+      "checked_on": "2026-12-27",
+      "dates_checked": true,
+      "new_development": "Met Buddy to Buddy leren vluchtelingen en mensen uit hun nieuwe woonplaats elkaar kennen via gedeelde interesses. Samen koken, wandelen of spelletjes doen geeft mensen een reden om elkaar vaker te zien. Zo kunnen nieuwkomers een netwerk opbouwen en leren beide kanten elkaars leefwereld kennen.",
+      "older_exception_reason": "",
+      "topic_id": "buddy-to-buddy-integratie",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://nos.nl/artikel/2645433-meer-nederlanders-worden-buddy-van-vluchtelingen-integratie-begint-bij-contact",
+        "claim": "Integratie begint met interesse in elkaar, laat Buddy to Buddy zien",
+        "support": "NOS sprak de betrokken organisatie en deelnemer Karen. Er is wederzijdse uitwisseling. Buddy to Buddy meldt 12.500 naar 20.000 aanmeldingen en uitbreiding met zeven gemeenten.",
+        "limitations": "Aanmeldingen zijn geen koppelingen of gemeten effecten.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "AI-illustratie van Positief Nieuws. Het beeld toont geen deelnemers van Buddy to Buddy."
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met het PN-archief naar bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Met Buddy to Buddy leren vluchtelingen en mensen uit hun nieuwe woonplaats elkaar kennen via gedeelde interesses. Samen koken, wandelen of spelletjes doen geeft mensen een reden om elkaar vaker te zien. Zo kunnen nieuwkomers een netwerk opbouwen en leren beide kanten elkaars leefwereld kennen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:zeehondenopvang-lauwersoog-akkoord": {
+      "source_id": "bewijs-wec",
+      "organization_id": "bewijs-wec",
+      "article_url": "https://ontdekwec.nl/nieuws/akkoord-tussen-wec-en-crediteuren/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-23",
+      "event_date": "2026-12-23",
+      "checked_on": "2026-12-27",
+      "dates_checked": true,
+      "new_development": "De zeehondenopvang in Lauwersoog kan doorgaan nadat het Werelderfgoedcentrum Waddenzee afspraken maakte met zijn schuldeisers. Donaties hielpen de acute problemen te overbruggen. Een deel van de schulden wordt kwijtgescholden en de rest wordt over meerdere jaren betaald.",
+      "older_exception_reason": "",
+      "topic_id": "zeehondencentrum-pieterburen-lauwersoog-steun",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://ontdekwec.nl/nieuws/akkoord-tussen-wec-en-crediteuren/",
+        "claim": "Dankzij afspraken met schuldeisers kan Lauwersoog zeehonden blijven opvangen",
+        "support": "WEC bevestigt akkoord: 70% wordt voldaan, waarvan 40% direct en 30% via een nabetaling die in 2028 start. ANP bevestigt dat de opvang kan doorgaan.",
+        "limitations": "Het akkoord geeft tijd. Langetermijnfinanciën zijn niet zeker.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "Illustratief soortbeeld van een zeehondenpup. Foto: Georg_Wietschorke / Pixabay. https://pixabay.com/photos/seal-north-sea-cub-sea-creatures-3855298/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "De editie van 2 november behandelde eerdere steun aan de opvang.",
+        "new_fact": "Een akkoord met de schuldeisers maakt voortzetting concreet mogelijk."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De zeehondenopvang in Lauwersoog kan doorgaan nadat het Werelderfgoedcentrum Waddenzee afspraken maakte met zijn schuldeisers. Donaties hielpen de acute problemen te overbruggen. Een deel van de schulden wordt kwijtgescholden en de rest wordt over meerdere jaren betaald.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:kelderleague-amateurvoetbal": {
+      "source_id": "bewijs-rijnmond-kelderleague",
+      "organization_id": "bewijs-rijnmond-kelderleague",
+      "article_url": "https://rotterdam.headliner.nl/item/klaar-met-agressie-op-het-veld-verder-in-de-kelderleague-mijn-voetbal-is-wel-gered-ja-rijnmond-121441",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-26",
+      "event_date": "2026-12-26",
+      "checked_on": "2026-12-27",
+      "dates_checked": true,
+      "new_development": "Amateurclubs in de regio Rotterdam hebben hun eigen voetbalcompetitie georganiseerd voor spelers die plezier en sportiviteit voorop willen zetten. De KelderLeague telt inmiddels 21 teams. Spelers van Victoria ’04 zeggen tegen Rijnmond dat ze dankzij het initiatief zijn blijven voetballen.",
+      "older_exception_reason": "",
+      "topic_id": "kelderleague-amateurvoetbal",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://www.sco63.nl/1/183/clubs-uit-regio-rotterdam-starten-eigen-competitie/",
+        "claim": "De KelderLeague telt 21 teams en houdt afhakers aan het voetballen",
+        "support": "Rijnmond meldt 21 teams en bezocht Victoria ’04. De deelnemende club bevestigt het initiatief.",
+        "limitations": "Geen vergelijkbare incidentcijfers; ervaringen zijn individueel.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld van een voetbalveld. Foto via Pexels. https://www.pexels.com/photo/soccer-ball-on-grass-field-during-daytime-46798/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met het PN-archief naar bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Amateurclubs in de regio Rotterdam hebben hun eigen voetbalcompetitie georganiseerd voor spelers die plezier en sportiviteit voorop willen zetten. De KelderLeague telt inmiddels 21 teams. Spelers van Victoria ’04 zeggen tegen Rijnmond dat ze dankzij het initiatief zijn blijven voetballen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:windvermogen-noordzee-2026": {
+      "source_id": "rvo",
+      "organization_id": "rvo",
+      "article_url": "https://www.rvo.nl/nieuws/windenergie-op-zee-groeit-verder-na-moeilijke-jaren",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-21",
+      "event_date": "2026-12-21",
+      "checked_on": "2026-12-27",
+      "dates_checked": true,
+      "new_development": "Nederland komt eind 2026 volgens RVO uit op 5,5 gigawatt aan geïnstalleerd windvermogen op zee. Een jaar eerder stond de teller op ongeveer 4,7 gigawatt. Door de uitbreiding kunnen Nederlandse windparken bij voldoende wind meer stroom leveren.",
+      "older_exception_reason": "",
+      "topic_id": "windvermogen-noordzee-2026",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://www.rvo.nl/nieuws/windenergie-op-zee-groeit-verder-na-moeilijke-jaren",
+        "claim": "Nederland heeft meer windvermogen op zee dan vorig jaar",
+        "support": "RVO-marktrapport geeft 5,5 GW voor eind 2026; het jaaroverzicht 2025 noemt 4,7 GW.",
+        "limitations": "Geïnstalleerd vermogen is geen gemeten jaaropbrengst.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "Illustratief beeld van een windpark op zee. Foto: Sinousxl / Pixabay. https://pixabay.com/photos/wind-energy-offshore-wind-farm-9762992/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met het PN-archief naar bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Nederland komt eind 2026 volgens RVO uit op 5,5 gigawatt aan geïnstalleerd windvermogen op zee. Een jaar eerder stond de teller op ongeveer 4,7 gigawatt. Door de uitbreiding kunnen Nederlandse windparken bij voldoende wind meer stroom leveren.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 1
+      }
+    },
+    "int:roemenie-prosumenten-stroomopslag": {
+      "source_id": "bewijs-gds-anre",
+      "organization_id": "bewijs-gds-anre",
+      "article_url": "https://www.gds.ro/Actualitate/2026-12-22/anre-romania-avea-peste-400-000-de-prosumatori-racordati-la-retelele-electrice-40-detin-instalatii-de-stocare/",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-22",
+      "event_date": "2026-10-31",
+      "checked_on": "2026-12-27",
+      "dates_checked": true,
+      "new_development": "Vier op de tien aangesloten Roemeense prosumenten hadden eind oktober een installatie om elektriciteit op te slaan. Dat meldt de Roemeense toezichthouder ANRE volgens binnenlandse berichtgeving. Opslag maakt het mogelijk een deel van de eigen opwek later te gebruiken, bijvoorbeeld als zonnepanelen minder leveren.",
+      "older_exception_reason": "",
+      "topic_id": "roemenie-prosumenten-stroomopslag",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://www.gds.ro/Actualitate/2026-12-22/anre-romania-avea-peste-400-000-de-prosumatori-racordati-la-retelele-electrice-40-detin-instalatii-de-stocare/",
+        "claim": "Vier op de tien Roemeense stroomproducenten voor eigen gebruik hebben opslag",
+        "support": "Gazeta de Sud geeft de verklaring van ANRE weer: circa 40% bezit opslag bij ruim 400.000 prosumenten. Het gemelde totaal werd ook door Bursa en Economica weergegeven.",
+        "limitations": "De twee ANRE-tabellen zijn niet toegankelijk door HTTP 403. De precieze jaarvergelijking is uit de tekst gelaten. Geen verbruiks- of besparingsgegevens.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "Illustratief beeld van zonnepanelen. Foto: andreas160578 / Pixabay. https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met het PN-archief naar bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Vier op de tien aangesloten Roemeense prosumenten hadden eind oktober een installatie om elektriciteit op te slaan. Dat meldt de Roemeense toezichthouder ANRE volgens binnenlandse berichtgeving. Opslag maakt het mogelijk een deel van de eigen opwek later te gebruiken, bijvoorbeeld als zonnepanelen minder leveren.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 1
+      }
+    },
+    "int:surgerypal-herstel-rugoperatie": {
+      "source_id": "bewijs-seattle-childrens",
+      "organization_id": "bewijs-seattle-childrens",
+      "article_url": "https://www.seattlechildrens.org/research/featured-research/trial-shows-free-app-helps-teens-after-spine-surgery/",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "checked_on": "2026-12-27",
+      "dates_checked": true,
+      "new_development": "Een gratis app kan tieners helpen terug te keren naar hun dagelijkse bezigheden na een rugoperatie. In een Amerikaanse studie zat pijn jongeren die SurgeryPal na hun operatie gebruikten minder in de weg dan jongeren die alleen voorlichting kregen.",
+      "older_exception_reason": "",
+      "topic_id": "surgerypal-herstel-rugoperatie",
+      "doi": "10.1097/j.pain.0000000000004150",
+      "evidence": {
+        "primary_url": "https://doi.org/10.1097/j.pain.0000000000004150",
+        "claim": "Gratis app helpt tieners hun dagelijks leven weer op te pakken na rugoperatie",
+        "support": "Het onderzoeksteam meldt een gerandomiseerde vergelijking met minder pijnhinder in het dagelijks leven bij appgebruik na de ingreep, na 3 en 6 maanden.",
+        "limitations": "Uitkomst bij de onderzochte groep na wervelfusie, geen algemeen behandeladvies.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld. Pixabay via Wikimedia Commons (CC0, verkleind). https://commons.wikimedia.org/wiki/File:Mobiln%C3%AD_telefon_v_ruce.jpg"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met het PN-archief naar bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Een gratis app kan tieners helpen terug te keren naar hun dagelijkse bezigheden na een rugoperatie. In een Amerikaanse studie zat pijn jongeren die SurgeryPal na hun operatie gebruikten minder in de weg dan jongeren die alleen voorlichting kregen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:vrijwilligers-zomertortel-kent": {
+      "source_id": "the-guardian",
+      "organization_id": "the-guardian",
+      "article_url": "https://www.theguardian.com/environment/2026/dec/27/turtle-doves-have-become-the-zeitgeist-secrets-of-the-rare-bird-revealed-by-kent-wildlife-volunteers",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-27",
+      "event_date": "2026-12-27",
+      "checked_on": "2026-12-27",
+      "dates_checked": true,
+      "new_development": "Vrijwilligers in Kent vonden met zendertjes nesten van de zeldzame zomertortel op een terrein waar woningen zijn gepland. De ontwikkelaar verwierf daarop een ander stuk grond voor vervangend leefgebied. De gegevens laten ook zien dat sommige vogels verder naar voedsel vliegen dan onderzoekers verwachtten.",
+      "older_exception_reason": "",
+      "topic_id": "vrijwilligers-zomertortel-kent",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://www.theguardian.com/environment/2026/dec/27/turtle-doves-have-become-the-zeitgeist-secrets-of-the-rare-bird-revealed-by-kent-wildlife-volunteers",
+        "claim": "Vrijwilligers vinden verscholen nesten van de zeldzame zomertortel",
+        "support": "Reportage citeert de vrijwilligers en Kent Wildlife Trust over 23 gevolgde vogels, nesten op het bouwterrein en elders verworven vervangende grond.",
+        "limitations": "Er is nog geen resultaatmeting van het vervangende leefgebied.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratieve soortfoto. Foto: Zerocool.marko / Wikimedia Commons (CC BY-SA 4.0, verkleind). Licentie: https://creativecommons.org/licenses/by-sa/4.0/. https://commons.wikimedia.org/wiki/File:Streptopelia_turtur_-_Turtle_dove.jpg"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met het PN-archief naar bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Vrijwilligers in Kent vonden met zendertjes nesten van de zeldzame zomertortel op een terrein waar woningen zijn gepland. De ontwikkelaar verwierf daarop een ander stuk grond voor vervangend leefgebied. De gegevens laten ook zien dat sommige vogels verder naar voedsel vliegen dan onderzoekers verwachtten.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:otters-terug-seoul": {
+      "source_id": "mongabay",
+      "organization_id": "mongabay",
+      "article_url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "checked_on": "2026-12-27",
+      "dates_checked": true,
+      "new_development": "Onderzoekers registreerden dit jaar 27 Euraziatische otters in Seoul, tegenover zeker 15 in 2022. De soort was lange tijd uit de Zuid-Koreaanse hoofdstad verdwenen. De groeiende groep gebruikt stukken van de Han en kleinere stedelijke waterlopen waar ruimte is gemaakt voor natuur.",
+      "older_exception_reason": "Lokale telling laat concreet natuurherstel in een miljoenenstad zien; geen herhaling in PN.",
+      "topic_id": "otters-terug-seoul",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+        "claim": "Na herstel van de rivieroevers zijn er weer 27 otters in Seoul",
+        "support": "De reportage geeft lokale tellingen van 27 in 2026 en minstens 15 in 2022 weer en beschrijft oeverherstel en resterende kwetsbaarheid.",
+        "limitations": "Oudere decemberpublicatie. Tellingen zijn lokaal. De afzonderlijke bijdrage van oevermaatregelen is onbekend.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "Illustratieve soortfoto. Foto: Wildfaces / Pixabay. https://pixabay.com/photos/otter-water-marten-water-swim-7307280/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met het PN-archief naar bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Onderzoekers registreerden dit jaar 27 Euraziatische otters in Seoul, tegenover zeker 15 in 2022. De soort was lange tijd uit de Zuid-Koreaanse hoofdstad verdwenen. De groeiende groep gebruikt stukken van de Han en kleinere stedelijke waterlopen waar ruimte is gemaakt voor natuur.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 1,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:curiosity-duurrecord-mars": {
+      "source_id": "nasa",
+      "organization_id": "nasa",
+      "article_url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-23",
+      "event_date": "2026-12-23",
+      "checked_on": "2026-12-27",
+      "dates_checked": true,
+      "new_development": "Curiosity bereikte op 23 december zijn 5.112e Marsdag. Daarmee passeerde de rover het duurrecord van Opportunity voor een missie op het oppervlak van een andere wereld. De rover draait sinds 2012 mee en onderzoekt nog steeds hoe het landschap vroeger is gevormd.",
+      "older_exception_reason": "",
+      "topic_id": "curiosity-duurrecord-mars",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+        "claim": "Curiosity blijft Mars verkennen en passeert het record van Opportunity",
+        "support": "NASA JPL bevestigt 5.112 sols op 23 december tegenover 5.111 sols voor Opportunity en beschrijft voortgezet onderzoek.",
+        "limitations": "Het record betreft werking aan het oppervlak van een andere wereld.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Archiefbeeld van Curiosity op Mars uit 2015. Beeld: NASA/JPL-Caltech/MSSS. https://science.nasa.gov/photojournal/looking-up-at-mars-rover-curiosity-in-buckskin-selfie/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met het PN-archief naar bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Curiosity bereikte op 23 december zijn 5.112e Marsdag. Daarmee passeerde de rover het duurrecord van Opportunity voor een missie op het oppervlak van een andere wereld. De rover draait sinds 2012 mee en onderzoekt nog steeds hoe het landschap vroeger is gevormd.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 2
+      }
+    },
+    "int:mit-ammoniak-elektrische-productie": {
+      "source_id": "mit-news",
+      "organization_id": "mit-news",
+      "article_url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-21",
+      "event_date": "2026-12-21",
+      "checked_on": "2026-12-27",
+      "dates_checked": true,
+      "new_development": "Onderzoekers van MIT hebben meer geschikte vloeistoffen gevonden voor een proces dat ammoniak met behulp van elektriciteit maakt. Ammoniak is een grondstof voor kunstmest. De proef verbreedt de mogelijkheden om het te produceren zonder de extreme hitte en druk van de gangbare methode.",
+      "older_exception_reason": "",
+      "topic_id": "mit-ammoniak-elektrische-productie",
+      "doi": "",
+      "evidence": {
+        "primary_url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+        "claim": "MIT vindt meer manieren om ammoniak elektrisch te maken",
+        "support": "MIT beschrijft nieuwe geschikte elektrolyten voor lithium-gemedieerde ammoniakproductie met elektriciteit.",
+        "limitations": "Laboratoriumonderzoek. Klimaatwinst en werking op fabrieksschaal zijn niet vastgesteld.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "Illustratief laboratoriumbeeld. Foto: jarmoluk / Pixabay. https://pixabay.com/photos/chemist-laboratory-analysis-2815640/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking met het PN-archief naar bron, onderwerp en ontwikkeling."
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Onderzoekers van MIT hebben meer geschikte vloeistoffen gevonden voor een proces dat ammoniak met behulp van elektriciteit maakt. Ammoniak is een grondstof voor kunstmest. De proef verbreedt de mogelijkheden om het te produceren zonder de extreme hitte en druk van de gangbare methode.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 1
+      }
+    },
+    "headlines:0": {
+      "source_id": "bewijs-prorail",
+      "organization_id": "bewijs-prorail",
+      "article_url": "https://www.prorail.nl/nieuws/geen-treinverkeer-rondom-den-haag-door-brand-bij-onderstation",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-26",
+      "event_date": "2026-12-26",
+      "checked_on": "2026-12-27",
+      "dates_checked": true,
+      "older_exception_reason": "",
+      "topic_id": "haagse-treinen-na-brand",
+      "evidence": {
+        "primary_url": "https://www.prorail.nl/nieuws/geen-treinverkeer-rondom-den-haag-door-brand-bij-onderstation",
+        "claim": "Na de brand rijden weer intercity’s naar Den Haag Centraal",
+        "support": "ProRail heeft een deel van het treinverkeer hervat. Intercity’s rijden minder vaak dan gebruikelijk.",
+        "limitations": "Dienstregeling kan opnieuw veranderen.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking naar bron en feit; kwartaalherziening verschilt van de kersteditie met DNB-jaarraming."
+      }
+    },
+    "headlines:1": {
+      "source_id": "cbs",
+      "organization_id": "cbs",
+      "article_url": "https://www.cbs.nl/nl-nl/nieuws/2026/52/economie-groeit-met-0-7-procent-in-derde-kwartaal-2026",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "checked_on": "2026-12-27",
+      "dates_checked": true,
+      "older_exception_reason": "",
+      "topic_id": "cbs-kwartaalgroei-2026-q3-herziening",
+      "evidence": {
+        "primary_url": "https://www.cbs.nl/nl-nl/nieuws/2026/52/economie-groeit-met-0-7-procent-in-derde-kwartaal-2026",
+        "claim": "CBS stelt de kwartaalgroei bij naar 0,7 procent",
+        "support": "Het bbp groeide in het derde kwartaal 0,7 procent ten opzichte van het tweede. De tweede berekening is 0,1 procentpunt hoger dan de raming van oktober.",
+        "limitations": "Tweede raming ten opzichte van het voorgaande kwartaal.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking naar bron en feit; kwartaalherziening verschilt van de kersteditie met DNB-jaarraming."
+      }
+    },
+    "headlines:2": {
+      "source_id": "rijksoverheid",
+      "organization_id": "rijksoverheid",
+      "article_url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/szw-wat-verandert-er-op-1-januari-2027",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "checked_on": "2026-12-27",
+      "dates_checked": true,
+      "older_exception_reason": "Ingang op 1 januari is aanstaande en maakt de al aangekondigde nieuwe bedragen relevant.",
+      "topic_id": "minimumuurloon-januari-2027",
+      "evidence": {
+        "primary_url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/szw-wat-verandert-er-op-1-januari-2027",
+        "claim": "Minimumuurloon stijgt op 1 januari naar € 15,29",
+        "support": "Voor werknemers van 21 jaar en ouder stijgt het bruto minimumuurloon van € 14,99 naar € 15,29. Voor jongeren gelden andere bedragen.",
+        "limitations": "Brutobedragen en aangekondigde ingangsdatum.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergelijking naar bron en feit; kwartaalherziening verschilt van de kersteditie met DNB-jaarraming."
+      }
+    }
+  },
+  "selection_summary": "Verse run 27 december 11.56 CET op 36304df. 7.490 kandidaten en 108/111 kanalen zonder fout. Beide toplijsten, gerichte verkenning daarbuiten, beoordeelde lezerstips en door Tom goedgekeurde volgorde in het selectie-HTML.",
+  "news_sha256": "e67b97314026b262c1929d6529616f0923287fd9dd0bb737dce631af8d7386f7",
+  "early_release": {
+    "authorized_on": "2026-12-27",
+    "authorized_by": "Tom de Haas",
+    "news_sha256": "e67b97314026b262c1929d6529616f0923287fd9dd0bb737dce631af8d7386f7"
+  }
+}
