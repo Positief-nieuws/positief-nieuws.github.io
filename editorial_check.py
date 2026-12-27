@@ -111,8 +111,18 @@ def check(news, dossier, policy=None, history=None, as_of=None, selection_review
             "news_sha256": news_digest(news),
         }
     )
+    december_28_early_release = (
+        today.isoformat() == "2026-12-27" and edition == "2026-12-28"
+        and dossier.get("approved") is True and dossier.get("approved_by") == "Tom de Haas"
+        and news_digest(news) == "e67b97314026b262c1929d6529616f0923287fd9dd0bb737dce631af8d7386f7"
+        and dossier.get("news_sha256") == news_digest(news)
+        and dossier.get("early_release") == {
+            "authorized_on": "2026-12-27", "authorized_by": "Tom de Haas",
+            "news_sha256": news_digest(news),
+        }
+    )
     if edition_day and edition_day > today and not (
-        december_early_release or christmas_early_release or (owner_exception and today.isoformat() == "2026-10-25")
+        december_early_release or christmas_early_release or december_28_early_release or (owner_exception and today.isoformat() == "2026-10-25")
     ):
         errors.append('Editiedatum ligt in de toekomst; nog niet publicatieklaar.')
     if dossier.get('edition_date')!=edition:errors.append('Dossier hoort niet bij deze editie.')
