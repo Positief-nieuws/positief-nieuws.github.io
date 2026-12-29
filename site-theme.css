@@ -1,17 +1,17 @@
 @import url("/winter-season.css?v=20261228-sun");
 :root{--paper:#fffcf7;--ink:#182e35;--green:#176e5c;--green-dark:#0e5947;--accent:#f57900;--muted:#657570;--line: #dfe8e2;--line2:#e4ebe6;--header:1120px}
-body{background:#fffcf7;color:#182e35;font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
-body.topics-index h1,body.topics-index h2,body.topics-index h3,body h1,body h2,body h3,body h4,body .archive-title,body .topic-title{font-family:inherit!important;font-weight:800;letter-spacing:-.035em}
+body{background:#fffcf7;color:#182e35;font-family:Arial,Helvetica,sans-serif}
+body.topics-index h1,body.topics-index h2,body.topics-index h3,body h1,body h2,body h3,body h4,body .archive-title,body .topic-title{font-family:inherit!important;font-weight:700;letter-spacing:-.012em}
 .site-header{background:#fff!important;border-bottom:1px solid #e1e9e5;position:sticky;top:0;z-index:50;padding:0!important}
 .site-header .header-shell{width:min(calc(100% - 56px),1120px);padding:0;margin:auto;max-width:1120px}
 .site-header .header-row{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px;min-height:76px;padding:0}
-.site-header .brand{display:inline-flex;align-items:center;gap:12px;font:800 25px/1.1 Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:-1px;text-decoration:none;color:#182e35}
+.site-header .brand{display:inline-flex;align-items:center;gap:12px;font:700 25px/1.1 Arial,Helvetica,sans-serif;letter-spacing:-.02em;text-decoration:none;color:#182e35}
 .site-header .brand-sun{width:32px;height:32px;flex:0 0 32px;background:#fff;filter:brightness(1.09);mix-blend-mode:multiply}
-.site-header .app-nav-inner{display:flex;align-items:center;gap:30px}.site-header .app-nav a{font-size:13px;font-weight:800;text-decoration:none;color:#182e35}
+.site-header .app-nav-inner{display:flex;align-items:center;gap:30px}.site-header .app-nav a{font-size:13px;font-weight:700;text-decoration:none;color:#182e35}
 .site-header .app-nav a[href="/onderwerpen/"]{order:1}.site-header .app-nav a[href="/edities/"]{order:2}.site-header .app-nav a[href="/over/"]{order:3}.site-header .app-nav a[href="/contact/"]{order:4}.site-header .header-cta{order:5;background:#176e5c;color:#fff!important;border:0;border-radius:999px;display:inline-flex;gap:8px;align-items:center;justify-content:center;min-height:40px;padding:0 18px;box-shadow:none}.header-cta-icon{width:16px;height:16px}
 .site-header .header-search-link{display:inline-flex;align-items:center;justify-content:center;gap:7px;order:4;font-weight:800;color:#176e5c!important;white-space:nowrap}.site-header .header-search-link svg{flex:none}
 .site-header .app-nav a.is-active{color:#0e5947}.site-header .mobile-menu-toggle{display:none}
-.pn-topicbar{background:#fff;border-bottom:1px solid #e1e9e5}.pn-topics{max-width:1120px;margin:auto;padding:13px 0;display:flex;flex-wrap:wrap;gap:9px;align-items:center}.pn-topics a{font-size:12px;font-weight:750;text-decoration:none;border:1px solid #e1e9e5;background:#f4f8f4;padding:7px 12px;border-radius:999px;color:#35574b}.pn-topics a:hover,.pn-topics a[aria-current="page"]{background:#176e5c;border-color:#176e5c;color:#fff}
+.pn-topicbar{background:#fff;border-bottom:1px solid #e1e9e5}.pn-topics{max-width:1120px;margin:auto;padding:13px 0;display:flex;flex-wrap:wrap;gap:9px;align-items:center}.pn-topics a{font-size:12px;font-weight:700;text-decoration:none;border:1px solid #e1e9e5;background:#f4f8f4;padding:7px 12px;border-radius:999px;color:#35574b}.pn-topics a:hover,.pn-topics a[aria-current="page"]{background:#176e5c;border-color:#176e5c;color:#fff}
 body:not(.pn-home) .hero{padding:45px 0 30px}body:not(.pn-home) .hero:after{display:none}body:not(.pn-home) h1{font-size:clamp(34px,4vw,52px);line-height:1.1}body:not(.pn-home) .lead,body:not(.pn-home) .subtitle{font-size:17px;line-height:1.65;color:#52645d}body:not(.pn-home) .kicker,body:not(.pn-home) .eyebrow{color:#176e5c;letter-spacing:.08em;font-size:11px;font-weight:800}
 body:not(.pn-home) .section{padding:30px 0 40px}body:not(.pn-home) .section.alt{background:#f0f5ee}body:not(.pn-home) .heading,body:not(.pn-home) .topic-archive-heading{border-bottom:2px solid #dfe8e2;padding-bottom:14px}body:not(.pn-home) .heading h2,body:not(.pn-home) .topic-archive-heading h2{font-size:26px;line-height:1.2}
 body:not(.pn-home) .article:not(main.article){background:#fff;border:1px solid #e1e9e5;border-radius:16px;padding:20px;margin:12px 0}body:not(.pn-home) .article h3{font-size:21px;line-height:1.25}body:not(.pn-home) .article .arrow{right:14px;top:14px}.article-thumb{border-radius:12px}
@@ -395,10 +395,26 @@ body :is(.article-thumb, .article-figure-media, .hero-photo, .side-card img,
 
 /* Give the main homepage headline a slightly lighter weight than other article titles. */
 #today-view .homepage-top .hero-card .article-title {
-  font-weight: 750;
+  font-weight: 700;
 }
 
 /* Match the reader-discovery frame to other editorial sections. */
 body .pn-reader-discoveries {
   border-radius: var(--pn-frame-radius) !important;
+}
+
+/* Cross-platform PN type: Arial Bold (700) is available on Windows and macOS.
+   Avoid synthetic extra-black headings and tight tracking in small cards. */
+.pn-edition-bar { font-family: Arial, Helvetica, sans-serif; }
+.pn-edition-name strong { font-weight: 700; }
+body.pn-home #today-view .article-title {
+  font-weight: 700;
+  letter-spacing: -.012em;
+}
+body.pn-home #today-view .homepage-top .hero-card .article-title {
+  font-weight: 700;
+}
+body .pn-reader-discoveries .pn-reader-card h3 {
+  font-weight: 700;
+  letter-spacing: -.012em;
 }
