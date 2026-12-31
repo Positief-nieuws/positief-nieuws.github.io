@@ -6071,6 +6071,204 @@
       "limitations": "Zie bewijsdossier per artikel.",
       "register_ids": [],
       "channels": []
+    },
+    {
+      "source_id": "bewijs-ijsselmeer-visstand-herstel",
+      "organization_id": "bewijs-ijsselmeer-visstand-herstel",
+      "name": "Vogelbescherming Nederland",
+      "website": "https://www.vogelbescherming.nl/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "ngo",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-boezemfibrilleren-leefstijl-ablatie",
+      "organization_id": "bewijs-boezemfibrilleren-leefstijl-ablatie",
+      "name": "Catharina Ziekenhuis",
+      "website": "https://www.catharinaziekenhuis.nl/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "institution",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-leeuwarden-nieuwkomers-werk-taal",
+      "organization_id": "bewijs-leeuwarden-nieuwkomers-werk-taal",
+      "name": "Omrop Fryslân",
+      "website": "https://www.omropfryslan.nl/",
+      "category": "B",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "media",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-veenendaal-groen-schoolplein",
+      "organization_id": "bewijs-veenendaal-groen-schoolplein",
+      "name": "Provincie Utrecht",
+      "website": "https://www.provincie-utrecht.nl/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "government",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-lelystad-buurtkastje-130-gezinnen",
+      "organization_id": "bewijs-lelystad-buurtkastje-130-gezinnen",
+      "name": "Omroep Flevoland",
+      "website": "https://www.omroepflevoland.nl/",
+      "category": "B",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "nl",
+      "source_type": "media",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-jordanie-water-sanitaire-voorzieningen-kampen",
+      "organization_id": "bewijs-jordanie-water-sanitaire-voorzieningen-kampen",
+      "name": "UNICEF Jordanië",
+      "website": "https://www.unicef.org/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "int",
+      "source_type": "ngo",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-seoul-cafe-werk-na-dakloosheid",
+      "organization_id": "bewijs-seoul-cafe-werk-na-dakloosheid",
+      "name": "The Korea Times",
+      "website": "https://www.koreatimes.co.kr/",
+      "category": "B",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "int",
+      "source_type": "media",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-alzheimer-bloedtest-diagnose",
+      "organization_id": "bewijs-alzheimer-bloedtest-diagnose",
+      "name": "WashU Medicine",
+      "website": "https://medicine.washu.edu/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "int",
+      "source_type": "institution",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-who-trachoom-acht-landen",
+      "organization_id": "bewijs-who-trachoom-acht-landen",
+      "name": "Wereldgezondheidsorganisatie",
+      "website": "https://www.who.int/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "int",
+      "source_type": "institution",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-mozambique-duinherstel-ponta-do-ouro",
+      "organization_id": "bewijs-mozambique-duinherstel-ponta-do-ouro",
+      "name": "Peace Parks Foundation",
+      "website": "https://www.peaceparks.org/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "int",
+      "source_type": "ngo",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
+    },
+    {
+      "source_id": "bewijs-puerto-rico-zonnepark-batterij-salinas",
+      "organization_id": "bewijs-puerto-rico-zonnepark-batterij-salinas",
+      "name": "LUMA Energy",
+      "website": "https://lumapr.com/",
+      "category": "A",
+      "topics": [
+        "Redactioneel bewijs"
+      ],
+      "geography": "int",
+      "source_type": "company",
+      "reliability_notes": "Oorspronkelijke publicatie of verslaggeving ter plaatse.",
+      "priority": "P2",
+      "check_frequency": "manual",
+      "limitations": "Zie bewijsdossier per artikel.",
+      "register_ids": [],
+      "channels": []
     }
   ]
 }

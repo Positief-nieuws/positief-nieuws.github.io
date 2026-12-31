@@ -1,0 +1,624 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-31",
+  "news_sha256": "8fab004f3416622927571f0441dc0d91d63a7fbf57f1c08f994e7bce5f26dd1d",
+  "approved": true,
+  "approved_by": "Tom de Haas",
+  "variation_exception_reason": "",
+  "articles": {
+    "nl:ijsselmeer-visstand-herstel": {
+      "source_id": "bewijs-ijsselmeer-visstand-herstel",
+      "organization_id": "bewijs-ijsselmeer-visstand-herstel",
+      "article_url": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36232",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-29",
+      "event_date": "2026-12-22",
+      "checked_on": "2026-12-31",
+      "dates_checked": true,
+      "new_development": "Samenwerkingsafspraken en waarnemingen uit de visserij. Nature Today bracht het stuk op 29 december opnieuw onder de aandacht.",
+      "older_exception_reason": "",
+      "topic_id": "ijsselmeer-visstand-herstel",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.vogelbescherming.nl/actueel/bericht/samenwerken-voor-meer-vis-in-het-ijsselmeergebied",
+        "claim": "Vissers en natuurbeschermers sloegen de handen ineen. Nu zit er weer meer vis in het IJsselmeer",
+        "support": "Samenwerkingsafspraken en waarnemingen uit de visserij. Nature Today bracht het stuk op 29 december opnieuw onder de aandacht.",
+        "limitations": "Herstel is een indicatie uit de terugblik. Bijdragen per maatregel zijn niet apart gemeten.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Archieffoto · Pa3ems via Wikimedia Commons · CC BY-SA 3.0 · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:14-Haven_urk_15042012-037.JPG · https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het PN-archief naar bron, onderwerp en ontwikkeling.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Samenwerkingsafspraken en waarnemingen uit de visserij. Nature Today bracht het stuk op 29 december opnieuw onder de aandacht.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:boezemfibrilleren-leefstijl-ablatie": {
+      "source_id": "bewijs-boezemfibrilleren-leefstijl-ablatie",
+      "organization_id": "bewijs-boezemfibrilleren-leefstijl-ablatie",
+      "article_url": "https://www.catharinaziekenhuis.nl/leefstijlbegeleiding-voor-behandeling-boezemfibrilleren-helpt-patienten-sneller-herstellen/",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-18",
+      "event_date": "2026-12-17",
+      "checked_on": "2026-12-31",
+      "dates_checked": true,
+      "new_development": "Onderzoek onder ongeveer 150 mensen naar persoonlijke begeleiding bij boezemfibrilleren.",
+      "older_exception_reason": "Praktische behandelinnovatie in de terugblik van de oudejaarseditie.",
+      "topic_id": "boezemfibrilleren-leefstijl-ablatie",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.catharinaziekenhuis.nl/leefstijlbegeleiding-voor-behandeling-boezemfibrilleren-helpt-patienten-sneller-herstellen/",
+        "claim": "Leefstijlbegeleiding helpt patiënten na een ingreep aan boezemfibrilleren sneller opknappen",
+        "support": "Onderzoek onder ongeveer 150 mensen naar persoonlijke begeleiding bij boezemfibrilleren.",
+        "limitations": "Het vroege verschil betreft kwaliteit van leven. De groepen naderen elkaar later.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "AI-illustratie · Positief Nieuws · Bestaande PN AI-illustratie"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het PN-archief naar bron, onderwerp en ontwikkeling.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Onderzoek onder ongeveer 150 mensen naar persoonlijke begeleiding bij boezemfibrilleren.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 1,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "nl:leeuwarden-nieuwkomers-werk-taal": {
+      "source_id": "bewijs-leeuwarden-nieuwkomers-werk-taal",
+      "organization_id": "bewijs-leeuwarden-nieuwkomers-werk-taal",
+      "article_url": "https://www.omropfryslan.nl/nl/nieuws/19070844/het-werk-is-leuk-en-ik-leer-de-nederlandse-taal-gemeente-leeuwarden-helpt-vluchtelingen-aan-een-baan",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-29",
+      "event_date": "2026-12-29",
+      "checked_on": "2026-12-31",
+      "dates_checked": true,
+      "new_development": "Verslag ter plaatse over werken en Nederlands oefenen door nieuwkomers.",
+      "older_exception_reason": "",
+      "topic_id": "leeuwarden-nieuwkomers-werk-taal",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.omropfryslan.nl/nl/nieuws/19070844/het-werk-is-leuk-en-ik-leer-de-nederlandse-taal-gemeente-leeuwarden-helpt-vluchtelingen-aan-een-baan",
+        "claim": "Een baan geeft nieuwkomers in Leeuwarden ook een plek om Nederlands te oefenen",
+        "support": "Verslag ter plaatse over werken en Nederlands oefenen door nieuwkomers.",
+        "limitations": "Ervaringen van deelnemers tonen geen effect voor alle nieuwkomers.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld · MamaShaw via Pixabay · Pixabay Content License · https://pixabay.com/photos/training-volunteers-learning-2247391/ · https://pixabay.com/service/license-summary/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het PN-archief naar bron, onderwerp en ontwikkeling.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Verslag ter plaatse over werken en Nederlands oefenen door nieuwkomers.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:veenendaal-groen-schoolplein": {
+      "source_id": "bewijs-veenendaal-groen-schoolplein",
+      "organization_id": "bewijs-veenendaal-groen-schoolplein",
+      "article_url": "https://www.naturetoday.com/intl/nl/nature-reports/message/?msg=36192",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-29",
+      "event_date": "2026-12-01",
+      "checked_on": "2026-12-31",
+      "dates_checked": true,
+      "new_development": "Provincie beschrijft het vernieuwde plein van basisschool ’t Speel-kwartier. Nature Today publiceerde er op 29 december over.",
+      "older_exception_reason": "",
+      "topic_id": "veenendaal-groen-schoolplein",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.provincie-utrecht.nl/actueel/verhalen-uit-de-provincie/klimmen-klauteren-en-verstoppertje-spelen-op-het-groene-schoolplein",
+        "claim": "Een betegeld schoolplein in Veenendaal maakt plaats voor klimmen en verstoppen",
+        "support": "Provincie beschrijft het vernieuwde plein van basisschool ’t Speel-kwartier. Nature Today publiceerde er op 29 december over.",
+        "limitations": "De school beschrijft speelervaringen. Geen effectenstudie.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld · Pexels · Pexels License · Pexels License · https://www.pexels.com/photo/kid-playing-in-the-playground-8535644/ · https://www.pexels.com/license/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het PN-archief naar bron, onderwerp en ontwikkeling.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Provincie beschrijft het vernieuwde plein van basisschool ’t Speel-kwartier. Nature Today publiceerde er op 29 december over.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:lelystad-buurtkastje-130-gezinnen": {
+      "source_id": "bewijs-lelystad-buurtkastje-130-gezinnen",
+      "organization_id": "bewijs-lelystad-buurtkastje-130-gezinnen",
+      "article_url": "https://www.omroepflevoland.nl/nieuws/537045/lara-helpt-130-gezinnen-iedere-week-aan-tas-vol-levensmiddelen",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-29",
+      "event_date": "2026-12-29",
+      "checked_on": "2026-12-31",
+      "dates_checked": true,
+      "new_development": "Lokaal verslag met initiatiefnemer Lara over de wekelijkse boodschappentassen.",
+      "older_exception_reason": "",
+      "topic_id": "lelystad-buurtkastje-130-gezinnen",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.omroepflevoland.nl/nieuws/537045/lara-helpt-130-gezinnen-iedere-week-aan-tas-vol-levensmiddelen",
+        "claim": "Van een buurtkastje naar 130 boodschappentassen per week in Lelystad",
+        "support": "Lokaal verslag met initiatiefnemer Lara over de wekelijkse boodschappentassen.",
+        "limitations": "Het gerapporteerde aantal betreft deze lokale actie.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "existing_licensed",
+        "image_evidence": "AI-illustratie · Positief Nieuws · Bestaande PN AI-illustratie"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het PN-archief naar bron, onderwerp en ontwikkeling.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Lokaal verslag met initiatiefnemer Lara over de wekelijkse boodschappentassen.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "nl:groningse-studenten-ai-singapore": {
+      "source_id": "rijksuniversiteit-groningen",
+      "organization_id": "rijksuniversiteit-groningen",
+      "article_url": "https://www.rug.nl/fse/news/awards-and-grants/icaic2026",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-22",
+      "event_date": "2026-12-12",
+      "checked_on": "2026-12-31",
+      "dates_checked": true,
+      "new_development": "De RUG bevestigt individueel goud en teambrons bij ICAIC in Singapore.",
+      "older_exception_reason": "Door de opdrachtgever gekozen resultaat van Nederlandse studenten in de oudejaarseditie.",
+      "topic_id": "groningse-studenten-ai-singapore",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.rug.nl/fse/news/awards-and-grants/icaic2026",
+        "claim": "Groningse studenten winnen individueel goud en als team brons op AI-wedstrijd in Singapore",
+        "support": "De RUG bevestigt individueel goud en teambrons bij ICAIC in Singapore.",
+        "limitations": "De medailles gelden voor deze specifieke wedstrijd.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld · Pexels · Pexels License · Pexels License · https://www.pexels.com/photo/positive-multiethnic-students-working-together-5965540/ · https://www.pexels.com/license/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het PN-archief naar bron, onderwerp en ontwikkeling.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De RUG bevestigt individueel goud en teambrons bij ICAIC in Singapore.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 1,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:jordanie-water-sanitaire-voorzieningen-kampen": {
+      "source_id": "bewijs-jordanie-water-sanitaire-voorzieningen-kampen",
+      "organization_id": "bewijs-jordanie-water-sanitaire-voorzieningen-kampen",
+      "article_url": "https://www.unicef.org/jordan/stories/2026-pictures",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-29",
+      "event_date": "2026-12-29",
+      "checked_on": "2026-12-31",
+      "dates_checked": true,
+      "new_development": "UNICEF meldt cumulatief ruim 100.000 bereikte mensen sinds de start van het programma in 2024.",
+      "older_exception_reason": "",
+      "topic_id": "jordanie-water-sanitaire-voorzieningen-kampen",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.unicef.org/jordan/stories/2026-pictures",
+        "claim": "Betere waterleidingen en sanitair bereiken meer dan 100.000 mensen in Jordaanse vluchtelingenkampen",
+        "support": "UNICEF meldt cumulatief ruim 100.000 bereikte mensen sinds de start van het programma in 2024.",
+        "limitations": "Cumulatief bereik. Geen extra aantal voor alleen 2026.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld · Pexels · Pexels License · Pexels License · https://www.pexels.com/photo/a-person-washing-hands-on-pouring-water-from-pipe-11612598/ · https://www.pexels.com/license/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het PN-archief naar bron, onderwerp en ontwikkeling.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "UNICEF meldt cumulatief ruim 100.000 bereikte mensen sinds de start van het programma in 2024.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:seoul-cafe-werk-na-dakloosheid": {
+      "source_id": "bewijs-seoul-cafe-werk-na-dakloosheid",
+      "organization_id": "bewijs-seoul-cafe-werk-na-dakloosheid",
+      "article_url": "https://www.koreatimes.co.kr/southkorea/20261229/from-homelessness-to-chef-we-put-hope-into-every-dish",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-29",
+      "event_date": "2026-12-14",
+      "checked_on": "2026-12-31",
+      "dates_checked": true,
+      "new_development": "Reportage en gesprekken met betrokkenen over betaald werk in het café.",
+      "older_exception_reason": "",
+      "topic_id": "seoul-cafe-werk-na-dakloosheid",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.koreatimes.co.kr/southkorea/20261229/from-homelessness-to-chef-we-put-hope-into-every-dish",
+        "claim": "Een café in Seoul geeft mensen die dakloos waren een betaalde werkplek",
+        "support": "Reportage en gesprekken met betrokkenen over betaald werk in het café.",
+        "limitations": "Lokaal initiatief. Geen effectmeting op dakloosheid in Seoul.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld · Pexels · Pexels License · Pexels License · https://www.pexels.com/photo/barista-preparing-coffee-using-coffee-machine-4353572/ · https://www.pexels.com/license/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het PN-archief naar bron, onderwerp en ontwikkeling.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "Reportage en gesprekken met betrokkenen over betaald werk in het café.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 2
+      }
+    },
+    "int:alzheimer-bloedtest-diagnose": {
+      "source_id": "bewijs-alzheimer-bloedtest-diagnose",
+      "organization_id": "bewijs-alzheimer-bloedtest-diagnose",
+      "article_url": "https://medicine.washu.edu/news/fda-cleared-blood-test-helped-improve-accuracy-of-alzheimers-diagnosis/",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-28",
+      "event_date": "2026-12-28",
+      "checked_on": "2026-12-31",
+      "dates_checked": true,
+      "new_development": "WashU beschrijft een onderzoek onder ruim drieduizend mensen naar de diagnostische waarde van de bloedtest.",
+      "older_exception_reason": "",
+      "topic_id": "alzheimer-bloedtest-diagnose",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://medicine.washu.edu/news/fda-cleared-blood-test-helped-improve-accuracy-of-alzheimers-diagnosis/",
+        "claim": "Een bloedtest helpt specialisten beter bepalen of alzheimer een rol speelt",
+        "support": "WashU beschrijft een onderzoek onder ruim drieduizend mensen naar de diagnostische waarde van de bloedtest.",
+        "limitations": "Bij patiënten die al klachten hebben. Geen algemene screening of behandeling.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld · fernandozhiminaicela via Pixabay · Pixabay Content License · https://pixabay.com/photos/lab-experiment-test-chemistry-3498584/ · https://pixabay.com/service/license-summary/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het PN-archief naar bron, onderwerp en ontwikkeling.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "WashU beschrijft een onderzoek onder ruim drieduizend mensen naar de diagnostische waarde van de bloedtest.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "int:who-trachoom-acht-landen": {
+      "source_id": "bewijs-who-trachoom-acht-landen",
+      "organization_id": "bewijs-who-trachoom-acht-landen",
+      "article_url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-acanu-media-briefing---16-december-2026",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "checked_on": "2026-12-31",
+      "dates_checked": true,
+      "new_development": "De WHO somt acht landen op bij haar jaaroverzicht van 16 december.",
+      "older_exception_reason": "Het WHO-jaaroverzicht levert de onderbouwde balans voor deze oudejaarseditie.",
+      "topic_id": "who-trachoom-acht-landen",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-acanu-media-briefing---16-december-2026",
+        "claim": "Acht landen elimineren trachoom als volksgezondheidsprobleem",
+        "support": "De WHO somt acht landen op bij haar jaaroverzicht van 16 december.",
+        "limitations": "Eliminatie als volksgezondheidsprobleem heeft een WHO-drempel. Surveillance blijft nodig.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld · Pexels · Pexels License · Pexels License · https://www.pexels.com/photo/optometrist-examining-patient-with-slit-lamp-32209715/ · https://www.pexels.com/license/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het PN-archief naar bron, onderwerp en ontwikkeling.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De WHO somt acht landen op bij haar jaaroverzicht van 16 december.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 1,
+        "relevance": 2,
+        "originality": 2
+      }
+    },
+    "int:mozambique-duinherstel-ponta-do-ouro": {
+      "source_id": "bewijs-mozambique-duinherstel-ponta-do-ouro",
+      "organization_id": "bewijs-mozambique-duinherstel-ponta-do-ouro",
+      "article_url": "https://360mozambique.com/development/conservation/maputo-national-park-invests-e200000-in-coastal-dune-restoration/",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-29",
+      "event_date": "2026-12-28",
+      "checked_on": "2026-12-31",
+      "dates_checked": true,
+      "new_development": "De uitvoerende stichting beschrijft het herstelwerk. De nieuwe berichtgeving van 29 december onderbouwt de investering.",
+      "older_exception_reason": "",
+      "topic_id": "mozambique-duinherstel-ponta-do-ouro",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.peaceparks.org/news/restoring-coastal-resilience-along-the-maputo-bay-coastline/",
+        "claim": "In Mozambique maken uitheemse bomen plaats voor duinplanten die het zand vasthouden",
+        "support": "De uitvoerende stichting beschrijft het herstelwerk. De nieuwe berichtgeving van 29 december onderbouwt de investering.",
+        "limitations": "De ingreep is aantoonbaar. Langetermijneffecten zijn nog onbekend.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld · Pexels · Pexels License · Pexels License · https://www.pexels.com/photo/serene-coastal-sand-dunes-under-overcast-sky-39982416/ · https://www.pexels.com/license/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het PN-archief naar bron, onderwerp en ontwikkeling.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "De uitvoerende stichting beschrijft het herstelwerk. De nieuwe berichtgeving van 29 december onderbouwt de investering.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 2,
+        "relevance": 1,
+        "originality": 1
+      }
+    },
+    "int:puerto-rico-zonnepark-batterij-salinas": {
+      "source_id": "bewijs-puerto-rico-zonnepark-batterij-salinas",
+      "organization_id": "bewijs-puerto-rico-zonnepark-batterij-salinas",
+      "article_url": "https://apnews.com/article/e9ac60e043f5fc6bb2a13cf95ddc2f7b",
+      "region": "int",
+      "region_checked": true,
+      "publication_date": "2026-12-17",
+      "event_date": "2026-12-17",
+      "checked_on": "2026-12-31",
+      "dates_checked": true,
+      "new_development": "LUMA bevestigt aansluiting van Salinas Solar & BESS op 17 december. AP bevestigt de stand van het project.",
+      "older_exception_reason": "De aansluiting zelf is aantoonbaar. Dit is een terugblik, met onderscheid tussen aansluiting en ingebruikname.",
+      "topic_id": "puerto-rico-zonnepark-batterij-salinas",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://lumapr.com/news/luma-connects-puerto-ricos-largest-solar-energy-and-battery-storage-project-to-the-electric-grid/?lang=en",
+        "claim": "Puerto Rico sluit zijn grootste zonnepark met batterijopslag aan op het stroomnet",
+        "support": "LUMA bevestigt aansluiting van Salinas Solar & BESS op 17 december. AP bevestigt de stand van het project.",
+        "limitations": "Aansluiting is een mijlpaal. Ingebruikname en effect op uitval volgen later.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "licensed",
+        "image_evidence": "Illustratief beeld · andreas160578 via Pixabay · Pixabay Content License · https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/ · https://pixabay.com/service/license-summary/"
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het PN-archief naar bron, onderwerp en ontwikkeling.",
+        "new_fact": ""
+      },
+      "positive_result": true,
+      "positive_result_explanation": "LUMA bevestigt aansluiting van Salinas Solar & BESS op 17 december. AP bevestigt de stand van het project.",
+      "scores": {
+        "positive_value": 2,
+        "evidence": 2,
+        "recency": 1,
+        "relevance": 2,
+        "originality": 1
+      }
+    },
+    "headlines:0": {
+      "source_id": "knmi",
+      "organization_id": "knmi",
+      "article_url": "https://www.knmi.nl/over-het-knmi/nieuws/weeroverzicht-2026",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-30",
+      "event_date": "2026-12-30",
+      "checked_on": "2026-12-31",
+      "dates_checked": true,
+      "new_development": "Het officiële meteorologische jaaroverzicht beschrijft de seizoensuitersten.",
+      "older_exception_reason": "",
+      "topic_id": "actualiteit-2026-12-31-1",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.knmi.nl/over-het-knmi/nieuws/weeroverzicht-2026",
+        "claim": "KNMI blikt terug op een jaar van sneeuw, droogte en extreme hitte",
+        "support": "Het officiële meteorologische jaaroverzicht beschrijft de seizoensuitersten.",
+        "limitations": "Landelijk overzicht met regionale verschillen.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het PN-archief naar bron, onderwerp en ontwikkeling.",
+        "new_fact": ""
+      }
+    },
+    "headlines:1": {
+      "source_id": "cbs",
+      "organization_id": "cbs",
+      "article_url": "https://www.cbs.nl/nl-nl/nieuws/2026/53/25-jaar-euro-bbp-per-inwoner-143-duizend-gulden-in-2025",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-28",
+      "event_date": "2026-12-28",
+      "checked_on": "2026-12-31",
+      "dates_checked": true,
+      "new_development": "Het CBS plaatst het jubileum van de euro in economische context.",
+      "older_exception_reason": "",
+      "topic_id": "actualiteit-2026-12-31-2",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.cbs.nl/nl-nl/nieuws/2026/53/25-jaar-euro-bbp-per-inwoner-143-duizend-gulden-in-2025",
+        "claim": "Een kwart eeuw betalen met euromunten en -biljetten",
+        "support": "Het CBS plaatst het jubileum van de euro in economische context.",
+        "limitations": "Rekenbedragen in gulden zijn een omrekening.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het PN-archief naar bron, onderwerp en ontwikkeling.",
+        "new_fact": ""
+      }
+    },
+    "headlines:2": {
+      "source_id": "rijksoverheid",
+      "organization_id": "rijksoverheid",
+      "article_url": "https://www.rijksoverheid.nl/themas/overheid-en-democratie/veranderingen-per-1-januari/veranderingen-vanaf-1-januari",
+      "region": "nl",
+      "region_checked": true,
+      "publication_date": "2026-12-30",
+      "event_date": "2026-12-30",
+      "checked_on": "2026-12-31",
+      "dates_checked": true,
+      "new_development": "De Rijksoverheid geeft een overzicht van wijzigingen per 1 januari 2027.",
+      "older_exception_reason": "",
+      "topic_id": "actualiteit-2026-12-31-3",
+      "doi": "",
+      "report_id": "",
+      "evidence": {
+        "primary_url": "https://www.rijksoverheid.nl/themas/overheid-en-democratie/veranderingen-per-1-januari/veranderingen-vanaf-1-januari",
+        "claim": "Wat verandert er per 1 januari 2027?",
+        "support": "De Rijksoverheid geeft een overzicht van wijzigingen per 1 januari 2027.",
+        "limitations": "Ingang per maatregel en afhankelijk van de persoonlijke situatie.",
+        "verified": true
+      },
+      "rights": {
+        "text": "original_summary",
+        "image": "not_used",
+        "image_evidence": ""
+      },
+      "duplicate_review": {
+        "checked": true,
+        "reason": "Vergeleken met het PN-archief naar bron, onderwerp en ontwikkeling.",
+        "new_fact": ""
+      }
+    }
+  },
+  "recency_exception": {
+    "authorized_on": "2026-12-31",
+    "authorized_by": "Tom de Haas",
+    "article_slugs": [
+      "boezemfibrilleren-leefstijl-ablatie",
+      "groningse-studenten-ai-singapore",
+      "puerto-rico-zonnepark-batterij-salinas",
+      "who-trachoom-acht-landen"
+    ]
+  },
+  "preparation_note": "Goedgekeurde preview met oorspronkelijke bronpagina’s en beeldcredits gecontroleerd. De volledige historische kandidaatbeoordeling wordt niet geclaimd."
+}
