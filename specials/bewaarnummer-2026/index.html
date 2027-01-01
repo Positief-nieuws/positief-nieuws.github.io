@@ -106,6 +106,39 @@ html{scroll-padding-top:var(--head-height)}
 @media(max-width:640px){.article-newsletter{padding:25px 22px}.article-share{padding:23px 22px}.growth-form-row{flex-direction:column}.growth-form-row button{width:100%}.article-share-buttons{gap:8px}.article-share-buttons a,.article-share-buttons button{padding:9px 12px}}
 
 /* special-growth:end */
+
+/* Keep the shared closing actions in the magazine's layout and palette. */
+.article-growth {
+  --line: #56635e;
+  --green-dark: var(--cover-ink);
+  --green: #69766d;
+  --ink: var(--cover-ink);
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  width: min(1050px, calc(100% - 2 * clamp(16px, 4vw, 48px)));
+  max-width: none;
+  margin: clamp(24px, 5vw, 64px) auto;
+  background: var(--cover-ink);
+  color: var(--cover-paper);
+}
+.article-growth > .article-share,
+.article-growth > .article-newsletter { padding: clamp(22px, 4vw, 40px); }
+.article-growth > .article-newsletter { background: var(--cover-ink); }
+.article-growth > .article-newsletter .growth-kicker { color: var(--cover-orange); }
+.article-growth > .article-newsletter .growth-form-row button {
+  background: var(--cover-orange);
+  border-color: var(--cover-orange);
+  color: var(--cover-ink);
+  white-space: normal;
+}
+@media (max-width: 860px) {
+  .article-growth { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .article-growth .growth-form-row { flex-direction: column; }
+  .article-growth .growth-form-row button { width: 100%; }
+}
+
 </style><meta http-equiv="Content-Security-Policy" content="form-action https://app.kit.com"><meta property="og:url" content="https://positief-nieuws.nl/specials/bewaarnummer-2026/"><meta property="og:type" content="website"><meta property="og:title" content="Dit gebeurde óók. | Bewaarnummer 2026"><meta property="og:description" content="Zeventien verhalen over wat er óók gebeurde. Gratis te lezen en te downloaden."><style>.foreword-signature{display:flex;align-items:center;gap:14px;margin:22px 0 24px}.foreword-signature img{display:block;width:56px;height:56px;flex:none;border-radius:50%;object-fit:cover}.foreword-signature strong,.foreword-signature span{display:block}.foreword-signature strong{font-size:18px}.foreword-signature span{font-size:14px;margin-top:3px}</style><script src="/analytics-loader.js?v=1"></script><script src="/bewaarnummer-analytics.js" defer></script><link rel="canonical" href="https://positief-nieuws.nl/specials/bewaarnummer-2026/"><!-- edition-analytics:start --><script src="/edition-analytics.js?v=2" data-page-type="special" data-edition=""></script><!-- edition-analytics:end --></head><body><a class="skip" href="#inhoud">Ga naar inhoud</a><header class="site-head"><a class="brand" href="#cover"><span class="sun">☀</span> POSITIEF <b>NIEUWS</b></a><span class="head-center">BEWAARNUMMER 2026</span><div class="head-actions"><div class="page-marker" hidden><span>Verhaal</span><b id="current-story"></b><span>/ 16</span></div><button aria-label="Tekst kleiner" class="size-btn" id="smaller">A−</button><button aria-label="Tekst groter" class="size-btn" id="larger">A+</button><button aria-expanded="false" aria-controls="drawer" class="menu-btn" id="menu-open">INHOUD ☰</button></div></header><div class="read-progress"><span id="reading-progress"></span></div>
 <main id="magazine"><section class="cover grained" id="cover"><div class="cover-grid">
   <span class="cover-sun" aria-hidden="true">✷</span>
